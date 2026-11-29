@@ -4,7 +4,7 @@ import {resolve} from 'node:path';
 import {normalizeWebsite} from '../src/components.mjs';
 export const root=fileURLToPath(new URL('../',import.meta.url));
 export async function readData() {
-  const names=['site','categories','tools','ui','pages'];
+  const names=['site','categories','tools','tags','ui','pages'];
   return Object.fromEntries(await Promise.all(names.map(async name=>[name,JSON.parse(await readFile(resolve(root,'data',name+'.json'),'utf8'))])));
 }
 export function validateData(data) {
@@ -16,8 +16,8 @@ export function validateData(data) {
   const url=(v,label)=>{try {const u=new URL(v);if(!['https:','http:'].includes(u.protocol)||u.username||u.password||!u.hostname.includes('.'))throw new Error();}catch{fail(`${label}: expected public HTTP(S) URL`);}};
   const slug=v=>typeof v==='string'&&/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(v);
   const date=(value,label)=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(value)||!Number.isFinite(Date.parse(value))||new Date(value).toISOString().slice(0,10)!==value)fail(`${label}: invalid date`);};
-  const {site,categories,tools,ui,pages}=data;
-  if(!site||!Array.isArray(categories)||!Array.isArray(tools)||!ui||!pages)throw new Error('Expected site, categories, tools, ui and pages');
+  const {site,categories,tools,tags=[],ui,pages}=data;
+  if(!site||!Array.isArray(categories)||!Array.isArray(tools)||!Array.isArray(tags)||!ui||!pages)throw new Error('Expected site, categories, tools, tags, ui and pages');
   url(site.url,'site.url');if(site.url.endsWith('/'))fail('site.url: omit trailing slash');
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(site.contactEmail))fail('site.contactEmail: invalid email');
   date(site.updatedAt,'site.updatedAt');
@@ -67,7 +67,31 @@ export function validateData(data) {
     }
   }
   for(const [key,value] of Object.entries(ui))localized(value,`ui.${key}`);
-  const referencedKeys=['allTools','submit','search','heroTitle','searchResults','noResults','prepared','downloaded','duplicate','invalidUrl','priceFree','priceFreemium','pricePaid','priceContact Sales','priceUnknown','legalUpdatedAt','legalReferences','useCases','useCaseSource','pricingDetails','limitations','selectionNotes','comparisonSubject','comparisonPricing','comparisonUseCases','comparisonLimits','comparisonUnavailable','comparisonScroll'];
+  const tagSlugs=new Set(),seenAliases=new Set();
+  for(const tag of tags){
+    const label=`tag ${tag?.slug}`;
+    if(!slug(tag?.slug)||tagSlugs.has(tag.slug))fail(`${label}: invalid or duplicate slug`);
+    if(expected.includes(tag.slug))fail(`${label}: slug cannot collide with canonical category`);
+    tagSlugs.add(tag.slug);
+    for(const field of ['name','description','guide'])localized(tag[field],`${label}.${field}`);
+    if(!Array.isArray(tag.matchTags)||!tag.matchTags.every(nonempty))fail(`${label}.matchTags: expected array of nonempty strings`);
+    const localAliases=new Set();
+    for(const alias of Array.isArray(tag.matchTags)?tag.matchTags:[]){
+      const norm=String(alias).trim().toLowerCase();
+      if(localAliases.has(norm))fail(`${label}.matchTags: duplicate alias "${alias}"`);
+      if(seenAliases.has(norm))fail(`${label}.matchTags: alias "${alias}" already claimed by another tag`);
+      localAliases.add(norm);seenAliases.add(norm);
+    }
+    if(tag.toolSlugs!==undefined&&(!Array.isArray(tag.toolSlugs)||!tag.toolSlugs.every(nonempty)))fail(`${label}.toolSlugs: expected array of tool slugs`);
+    const explicitSlugs=new Set();
+    for(const toolSlug of Array.isArray(tag.toolSlugs)?tag.toolSlugs:[]){
+      if(!slugs.has(toolSlug))fail(`${label}.toolSlugs: unknown tool "${toolSlug}"`);
+      if(explicitSlugs.has(toolSlug))fail(`${label}.toolSlugs: duplicate tool "${toolSlug}"`);
+      explicitSlugs.add(toolSlug);
+    }
+    if(!localAliases.size&&!explicitSlugs.size)fail(`${label}: require at least one matchTags alias or toolSlugs entry`);
+  }
+  const referencedKeys=['allTools','tags','tag','allTags','popularTags','browseByTag','tagsIntro','tagGuide','relatedTags','relatedCategories','categoriesCount','submit','search','heroTitle','searchResults','noResults','prepared','downloaded','duplicate','invalidUrl','priceFree','priceFreemium','pricePaid','priceContact Sales','priceUnknown','legalUpdatedAt','legalReferences','useCases','useCaseSource','pricingDetails','limitations','selectionNotes','comparisonSubject','comparisonPricing','comparisonUseCases','comparisonLimits','comparisonUnavailable','comparisonScroll'];
   for(const key of referencedKeys)if(!ui[key])fail(`ui.${key}: missing`);
   for(const key of ['privacy-policy','disclaimer']){
     const page=pages[key];
@@ -84,7 +108,7 @@ export function validateData(data) {
   for(const ad of site.ads||[]){if(typeof ad.enabled!=='boolean')fail('ad.enabled: boolean required');if(!expected.includes(ad.afterCategory))fail('ad.afterCategory: unknown category');if(!['advertisement','sponsored'].includes(ad.type))fail('ad.type: expected advertisement or sponsored');url(ad.url,'ad.url');for(const f of ['title','description','cta'])localized(ad[f],`ad.${f}`);}
   for(const partner of site.partnerLinks||[]){url(partner.url,'partner.url');for(const f of ['title','description'])localized(partner[f],`partner.${f}`);}
   if(errors.length)throw new Error('Content validation failed:\n- '+errors.join('\n- '));
-  return {tools:tools.filter(t=>t.status==='published').length,categories:categories.length};
+  return {tools:tools.filter(t=>t.status==='published').length,categories:categories.length,tags:tags.length};
 }
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)) {
   try {console.log('Data valid:',validateData(await readData()));}catch(error){console.error(error.message);process.exitCode=1;}

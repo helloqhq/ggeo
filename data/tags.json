@@ -1,0 +1,379 @@
+[
+  {
+    "slug": "share-of-voice",
+    "name": {
+      "en": "Share of Voice",
+      "zh": "声量份额"
+    },
+    "description": {
+      "en": "GEO tools that measure how frequently your brand is mentioned or recommended in AI answers relative to named competitors.",
+      "zh": "衡量品牌在 AI 搜索回答中被提及或推荐的占比，并与同行竞品进行声量对比的 GEO 工具。"
+    },
+    "guide": {
+      "en": "Share-of-voice tracking helps teams move beyond single-brand mention counts to see relative standing across shared prompt sets. When evaluating tools, check whether share metrics cover both mentions and citations, how sampling frequency and multi-run variance are handled, and whether competitor sets can be segmented by topic or region.",
+      "zh": "声量份额指标适合用来评估品牌在同类问题中的相对曝光，而非只看单一提及次数。选型时可重点对比工具是否同时统计品牌提及与来源引用、同一提示词的采样频次与波动处理方式，以及是否支持按主题或地区拆分竞品对比维度。"
+    },
+    "matchTags": [
+      "Share of voice",
+      "Competitor share of voice"
+    ],
+    "toolSlugs": []
+  },
+  {
+    "slug": "prompt-tracking",
+    "name": {
+      "en": "Prompt Tracking",
+      "zh": "提示词追踪"
+    },
+    "description": {
+      "en": "GEO tools focused on recurring prompt monitoring, custom buyer queries, and day-to-day changes in AI-generated answers.",
+      "zh": "围绕自定义业务提示词定期采样、持续监测 AI 回答内容及品牌展现变化的 GEO 工具。"
+    },
+    "guide": {
+      "en": "Prompt tracking tools run predefined questions on a schedule to record how models frame answers over time. Compare supported AI engines, daily versus weekly refresh cadences, whether full response snapshots and citations are preserved, and how prompt quotas scale with your team size.",
+      "zh": "提示词追踪工具按固定周期执行预设问题，以记录不同模型对品牌的表述变化。对比时应关注支持的 AI 引擎范围、每日或每周刷新频率、是否留存完整回答快照与引用记录，以及提示词额度如何随套餐扩展。"
+    },
+    "matchTags": [
+      "Prompt tracking",
+      "Prompt monitoring",
+      "Custom prompts",
+      "Daily prompts"
+    ],
+    "toolSlugs": []
+  },
+  {
+    "slug": "ai-crawlers",
+    "name": {
+      "en": "AI Crawler Analytics",
+      "zh": "AI 爬虫与日志"
+    },
+    "description": {
+      "en": "Tools that inspect robots.txt permissions, server logs, and bot telemetry to show how AI crawlers and answer fetchers access your site.",
+      "zh": "分析服务端日志、robots.txt 权限与抓取请求，识别 AI 爬虫和实时检索机器人访问行为的工具。"
+    },
+    "guide": {
+      "en": "Server logs and crawler telemetry show whether bots such as GPTBot, ClaudeBot, or PerplexityBot actually reach your pages, which status codes they receive, and how CDN or WAF rules affect indexing. Pay attention to whether a tool inspects live server logs, CDN edge telemetry, or static robots.txt configuration, as each answers a different operational question.",
+      "zh": "爬虫日志与访问遥测能够核实主流 AI 爬虫和检索机器人是否顺利抓到页面、返回何种状态码以及是否被 CDN 或防火墙拦截。选型时需区分基于实时服务端日志、边缘节点遥测与静态 robots.txt 规则检测的差异。"
+    },
+    "matchTags": [
+      "AI crawler access",
+      "AI crawler logs",
+      "Crawler analytics",
+      "AI crawler analytics",
+      "AI crawlers",
+      "AI bot logs"
+    ],
+    "toolSlugs": []
+  },
+  {
+    "slug": "brand-mentions",
+    "name": {
+      "en": "Brand Mentions",
+      "zh": "品牌提及监测"
+    },
+    "description": {
+      "en": "GEO tools that detect when and how AI assistants name your brand, products, or entities across generated responses.",
+      "zh": "识别 AI 助手在生成回答中何时提及品牌、产品或实体，并记录呈现位置的 GEO 工具。"
+    },
+    "guide": {
+      "en": "Brand mentions measure whether an AI answer names your brand even when no clickable link is included. Look at how each tool separates unlinked brand mentions from explicit URL citations, whether it tracks position within lists, and how it handles brand name variants or disambiguation.",
+      "zh": "品牌提及关注模型是否在文本回答中点出品牌名称，即使回答并未附带外链。评估时建议查看工具是否把无链接提及与显式 URL 引用分开统计、是否记录列表排序位置，以及如何处理品牌别名或简称歧义。"
+    },
+    "matchTags": [
+      "Brand mentions",
+      "Brand monitoring",
+      "Mention tracking"
+    ],
+    "toolSlugs": []
+  },
+  {
+    "slug": "ai-referrals",
+    "name": {
+      "en": "AI Referral Traffic",
+      "zh": "AI 引荐流量"
+    },
+    "description": {
+      "en": "Web analytics and attribution tools that isolate human visits, landing pages, and conversions arriving from AI assistants.",
+      "zh": "识别来自 ChatGPT、Perplexity 等 AI 助手的真人访客会话，并追踪落地页与转化表现的流量分析工具。"
+    },
+    "guide": {
+      "en": "AI referral analytics relies on HTTP referrers, UTM parameters, and session classification to separate human clicks from automated bot requests. Check how tools group AI referrer domains, handle missing referrers from mobile apps, and connect AI sessions to downstream goals without invasive tracking.",
+      "zh": "AI 引荐分析通常结合 Referrer 来源、UTM 标识与会话识别，区分真实用户点击和机器请求。选型时可考察工具对已知 AI 来源域名的覆盖度、移动端或无来源访问的归类说明，以及与现有转化目标分析的衔接方式。"
+    },
+    "matchTags": [
+      "AI referrals",
+      "AI referral traffic",
+      "AI referral analytics",
+      "Referral tracking"
+    ],
+    "toolSlugs": []
+  },
+  {
+    "slug": "open-source",
+    "name": {
+      "en": "Open Source",
+      "zh": "开源与自托管"
+    },
+    "description": {
+      "en": "Open-source and self-hosted GEO tools, CLI auditors, and monitoring pipelines you can inspect, customize, and run in your own environment.",
+      "zh": "支持代码审查、本地部署或自有基础设施运行的开源与自托管 GEO 工具、命令行检查器与监测项目。"
+    },
+    "guide": {
+      "en": "Open-source and self-hosted GEO tools offer transparent methodology, custom model API routing, and full ownership over prompt datasets and raw logs. Before adopting one, verify its software license, required model API keys or database dependencies, and whether it targets technical site readiness checks or recurring answer sampling.",
+      "zh": "开源与自托管工具的优势在于采样逻辑透明、可自配模型 API 并把原始提示词与日志留在自有环境中。使用前建议核对开源协议、所需外部模型密钥或数据库依赖，以及该工具侧重于技术就绪度审计还是长期回答监测。"
+    },
+    "matchTags": [
+      "Open source",
+      "Self-hosted"
+    ],
+    "toolSlugs": []
+  },
+  {
+    "slug": "content-workflow",
+    "name": {
+      "en": "Content Workflows",
+      "zh": "内容工作流"
+    },
+    "description": {
+      "en": "Platforms combining AI search insights with structured content production, refresh pipelines, brand rules, and editorial approval.",
+      "zh": "将 AI 搜索洞察与内容更新流程、品牌规范和人工审核相结合的 GEO 内容生产工作流平台。"
+    },
+    "guide": {
+      "en": "Content workflow tools bridge monitoring and execution by turning citation or visibility findings into page updates and new assets. Evaluate how each platform enforces brand governance, supports human-in-the-loop review before publishing, and integrates with your existing CMS.",
+      "zh": "内容工作流类工具把监控发现转化为具体的页面改写与内容生产任务。选型时重点看产品是否具备品牌知识库约束、发布前人工审核机制，以及能否顺畅对接团队现有的内容管理系统。"
+    },
+    "matchTags": [
+      "Content workflow",
+      "Content workflows",
+      "Content automation",
+      "Content engine",
+      "Content studio"
+    ],
+    "toolSlugs": []
+  },
+  {
+    "slug": "ai-readiness",
+    "name": {
+      "en": "AI Readiness",
+      "zh": "AI 就绪度"
+    },
+    "description": {
+      "en": "Diagnostic and audit tools that assess whether pages, structured data, and discovery files are accessible and legible to AI systems.",
+      "zh": "检查网站页面结构、结构化数据、发现文件及抓取可读性的 AI 就绪度诊断工具。"
+    },
+    "guide": {
+      "en": "AI readiness checks focus on technical and structural prerequisites—such as clean HTML rendering, schema markup, crawler permissions, and machine-readable summaries. Distinguish deterministic technical validators from LLM-based heuristic audits depending on whether you need repeatable CI checks or editorial feedback.",
+      "zh": "AI 就绪度诊断关注网站是否具备被 AI 准确读取和解析的技术前提，如原始 HTML 可读性、Schema 标记、爬虫访问权限与站点摘要文件。可结合团队需求区分确定性规则检查与基于大模型的语义评估。"
+    },
+    "matchTags": [
+      "AI readiness",
+      "Citation readiness",
+      "GEO readiness",
+      "AI readiness audit",
+      "Agent readiness"
+    ],
+    "toolSlugs": []
+  },
+  {
+    "slug": "prompt-research",
+    "name": {
+      "en": "Prompt Research",
+      "zh": "提示词研究"
+    },
+    "description": {
+      "en": "Tools for discovering real buyer questions, conversational query patterns, and high-intent prompt topics worth monitoring.",
+      "zh": "用于挖掘真实买家提问、对话式搜索习惯与高意图提示词主题的 GEO 研究工具。"
+    },
+    "guide": {
+      "en": "Prompt research helps teams build representative test sets instead of guessing how buyers ask AI assistants for recommendations. Check whether suggestions are derived from search datasets, persona modeling, or live follow-up query expansion, and whether exported prompts feed directly into tracking.",
+      "zh": "提示词研究能帮助团队建立贴近真实购买路径的问题库，避免仅凭主观臆测设定监控词。对比时可关注问题来源（搜索数据、用户画像或追问扩展）以及是否支持直接导入持续追踪。"
+    },
+    "matchTags": [
+      "Prompt research",
+      "Buyer questions"
+    ],
+    "toolSlugs": []
+  },
+  {
+    "slug": "citation-gaps",
+    "name": {
+      "en": "Citation Gaps",
+      "zh": "引用缺口分析"
+    },
+    "description": {
+      "en": "GEO tools that pinpoint third-party domains and topics where competitors earn AI citations while your brand is absent.",
+      "zh": "识别竞品获得 AI 引用而自身品牌缺位的第三方域名、页面及主题机会的 GEO 分析工具。"
+    },
+    "guide": {
+      "en": "Citation gap analysis reveals which external publications, directories, documentation pages, or comparison articles AI engines rely on for answers in your category. Look for tools that separate owned-site citations from third-party outreach targets and track gap closure over time.",
+      "zh": "引用缺口分析能够定位 AI 引擎在回答行业问题时优先参考的第三方媒体、目录或评测页面。选型时可看重工具是否区分官网自引与外部来源渠道，并提供长期变化跟踪。"
+    },
+    "matchTags": [
+      "Citation gaps",
+      "Citation share"
+    ],
+    "toolSlugs": []
+  },
+  {
+    "slug": "sentiment",
+    "name": {
+      "en": "Sentiment Analysis",
+      "zh": "情感分析"
+    },
+    "description": {
+      "en": "GEO monitoring tools that classify the tone, framing, and brand sentiment expressed inside AI-generated answers.",
+      "zh": "评估 AI 回答在介绍或对比品牌时所呈现的语气倾向、正面度与叙事 framing 的监测工具。"
+    },
+    "guide": {
+      "en": "Appearing frequently in AI answers does not guarantee favorable positioning. Sentiment features help spot recurring caveats, outdated claims, or negative comparisons. Review whether tools expose the underlying answer excerpts behind sentiment labels so teams can verify context.",
+      "zh": "曝光频次高并不等于品牌表述正面。情感分析功能有助于及时发现模型回答中的顾虑点、过时描述或不利对比；建议优先考察是否保留原文片段以便团队人工复核语境。"
+    },
+    "matchTags": [
+      "Sentiment",
+      "Brand sentiment"
+    ],
+    "toolSlugs": []
+  },
+  {
+    "slug": "content-briefs",
+    "name": {
+      "en": "Content Briefs & Gaps",
+      "zh": "内容简报与缺口"
+    },
+    "description": {
+      "en": "Tools that translate AI visibility findings into structured editorial briefs, missing subtopics, and page-level improvement checklists.",
+      "zh": "基于 AI 回答曝光与引用差距生成结构化内容简报、缺失主题清单与页面优化建议的工具。"
+    },
+    "guide": {
+      "en": "Content briefs turn raw visibility data into concrete outlines for writers and editors—highlighting unanswered buyer questions, supporting facts, and schema opportunities. Compare how tools ground brief recommendations in cited pages rather than generic keyword density.",
+      "zh": "内容简报工具把监测数据拆解成可供编辑直接执行的写作大纲、缺失论点与结构化建议。选型时可关注大纲是否基于真实被引页面的证据拆解，而非沿用传统关键词堆砌逻辑。"
+    },
+    "matchTags": [
+      "Content briefs",
+      "Content gaps"
+    ],
+    "toolSlugs": []
+  },
+  {
+    "slug": "mcp",
+    "name": {
+      "en": "MCP & API",
+      "zh": "MCP 与 API"
+    },
+    "description": {
+      "en": "GEO tools offering Model Context Protocol (MCP) servers or programmatic APIs to integrate visibility, audit, and log data into agent workflows.",
+      "zh": "提供 Model Context Protocol（MCP）服务或可编程 API，便于将 GEO 监测、审计或日志数据接入自动化与 Agent 工作流的工具。"
+    },
+    "guide": {
+      "en": "MCP endpoints and APIs let teams query visibility metrics, raw citations, or technical audit checks directly from coding agents, BI dashboards, or internal automations. Check authentication requirements, rate limits, pricing model (subscription vs. pay-per-call), and whether read-only analytics or live checks are exposed.",
+      "zh": "MCP 与 API 接口支持将品牌曝光、原始引用或页面诊断能力直接接入 AI 编程助手、BI 看板或内部脚本。评估时需核对认证方式、调用限额、计费模式（订阅制或按次计费）以及开放的数据粒度。"
+    },
+    "matchTags": [
+      "MCP",
+      "API and MCP",
+      "MCP data",
+      "MCP export"
+    ],
+    "toolSlugs": []
+  },
+  {
+    "slug": "llms-txt",
+    "name": {
+      "en": "llms.txt",
+      "zh": "llms.txt"
+    },
+    "description": {
+      "en": "Dedicated checkers, validators, and generators for creating and verifying root /llms.txt and /llms-full.txt discovery files.",
+      "zh": "专注检查、验证或生成网站根目录 /llms.txt 与 /llms-full.txt 规范文件的实用工具。"
+    },
+    "guide": {
+      "en": "llms.txt tools verify file availability, plain-text content types, Markdown heading and link structure, absolute URLs, and crawler accessibility—or help generate initial files from your sitemap. Compare browser-based single-page checkers against CLI validators if you want automated checks in CI.",
+      "zh": "llms.txt 工具主要用于验证根目录文件是否存在、MIME 类型是否为纯文本、Markdown 标题与链接结构是否规范，或从站点地图生成初始文件。需要纳入持续集成流水线时可优先选择命令行验证器，临时排查则适合免注册网页检查器。"
+    },
+    "matchTags": [
+      "llms.txt",
+      "llms.txt generator",
+      "llms.txt validation"
+    ],
+    "toolSlugs": []
+  },
+  {
+    "slug": "chinese-ai-search",
+    "name": {
+      "en": "Chinese AI Search",
+      "zh": "中文 AI 搜索"
+    },
+    "description": {
+      "en": "GEO platforms built to monitor brand visibility, citations, and sentiment across Chinese AI assistants such as DeepSeek, Doubao, Qwen, and Yuanbao.",
+      "zh": "专门监测品牌在 DeepSeek、豆包、千问、元宝等中文主流 AI 助手与搜索应用中的曝光、引用及舆情的 GEO 平台。"
+    },
+    "guide": {
+      "en": "Visibility patterns on domestic Chinese AI assistants differ significantly from English-language models in both citation sources and commercial card formats. When comparing platforms, verify which domestic apps and web interfaces are covered, whether collection uses API or real-interface sampling, and whether e-commerce or app-specific answer cards are tracked.",
+      "zh": "中文 AI 助手的引用生态与商业卡片形态与海外英文模型差异较大。选型时应重点核验覆盖的具体中文应用范围、采集方式（API 调用或真实界面采集）、是否包含信源溯源与电商/APP 内专属卡片监测。"
+    },
+    "matchTags": [
+      "Chinese AI search",
+      "Chinese AI models",
+      "Chinese AI platforms"
+    ],
+    "toolSlugs": []
+  },
+  {
+    "slug": "cli",
+    "name": {
+      "en": "CLI Tools",
+      "zh": "命令行工具"
+    },
+    "description": {
+      "en": "Command-line GEO utilities and zero-dependency auditors designed for terminal workflows, local verification, and CI/CD pipelines.",
+      "zh": "面向终端工作流、本地验证与 CI/CD 持续集成流水线的命令行 GEO 检查与审计工具。"
+    },
+    "guide": {
+      "en": "CLI tools make technical GEO checks—such as robots.txt crawler access, llms.txt validation, JSON-LD parsing, and Markdown negotiation—repeatable across deployments without manual browser inspection. Review supported runtimes (such as Node.js), machine-readable JSON output flags, and network assumptions before wiring them into CI.",
+      "zh": "命令行工具可将爬虫权限检测、llms.txt 校验、JSON-LD 解析与 Markdown 协商等技术检查固化到日常开发与发布流程中。接入 CI 前建议确认运行环境要求、是否支持结构化 JSON 输出以及本地/外部网络依赖。"
+    },
+    "matchTags": [
+      "CLI"
+    ],
+    "toolSlugs": []
+  },
+  {
+    "slug": "multi-location",
+    "name": {
+      "en": "Multi-Location Local",
+      "zh": "多门店本地 GEO"
+    },
+    "description": {
+      "en": "Local GEO software built for multi-location brands, franchises, and regional teams managing store-level AI discovery.",
+      "zh": "面向多门店品牌、连锁机构与区域团队，管理门店级本地搜索与 AI 推荐曝光的本地 GEO 软件。"
+    },
+    "guide": {
+      "en": "Multi-location platforms address city-by-city prompt variations, store listing consistency, local structured data, and branch-level reputation signals. Evaluate whether a product focuses on consumer AI answer monitoring per location, listing and review synchronization, or both.",
+      "zh": "多门店本地 GEO 需要同时应对分城市/商圈的提示词差异、门店信息一致性、本地结构化数据与分支口碑信号。选型时应明确产品侧重于分门店 AI 回答监测，还是门店资料与评价同步治理。"
+    },
+    "matchTags": [
+      "Multi-location"
+    ],
+    "toolSlugs": []
+  },
+  {
+    "slug": "enterprise",
+    "name": {
+      "en": "Enterprise GEO",
+      "zh": "企业级 GEO"
+    },
+    "description": {
+      "en": "Enterprise-grade GEO platforms offering cross-team governance, brand compliance workflows, custom integrations, and large-scale monitoring.",
+      "zh": "面向中大型企业团队，提供跨部门品牌合规治理、定制集成与大规模 AI 搜索监测的企业级 GEO 平台。"
+    },
+    "guide": {
+      "en": "Enterprise GEO deployments typically require role-based approvals, approved knowledge bases, multi-market prompt scale, and security or procurement review. Check vendor documentation for governance controls, supported integrations, and custom contract scope.",
+      "zh": "企业级 GEO 方案通常要求具备权限审批、受控品牌知识库、多市场大规模采样及合规采购支持。评估时建议重点核对治理工作流、现有系统集成能力以及定制化合同范围。"
+    },
+    "matchTags": [
+      "Enterprise",
+      "Enterprise GEO"
+    ],
+    "toolSlugs": []
+  }
+]

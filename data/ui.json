@@ -3,6 +3,46 @@
     "en": "All tools",
     "zh": "全部工具"
   },
+  "tags": {
+    "en": "Tags",
+    "zh": "标签"
+  },
+  "tag": {
+    "en": "Topic tag",
+    "zh": "聚合标签"
+  },
+  "allTags": {
+    "en": "All tags",
+    "zh": "全部标签"
+  },
+  "popularTags": {
+    "en": "Popular tags",
+    "zh": "热门标签"
+  },
+  "browseByTag": {
+    "en": "Browse by tag",
+    "zh": "按标签发现工具"
+  },
+  "tagsIntro": {
+    "en": "Curated capability topics across all eight GEO categories. Each tag gathers verified tools sharing a specific workflow or technical focus.",
+    "zh": "按具体能力维度整理的工具主题入口，跨越八大 GEO 分类，聚合具备相同技术特征或工作流的工具。"
+  },
+  "tagGuide": {
+    "en": "About this tag",
+    "zh": "选型与使用说明"
+  },
+  "relatedTags": {
+    "en": "Related tags",
+    "zh": "相关标签"
+  },
+  "relatedCategories": {
+    "en": "Categories covered",
+    "zh": "涉及分类"
+  },
+  "categoriesCount": {
+    "en": "categories",
+    "zh": "个分类"
+  },
   "submit": {
     "en": "Submit a tool",
     "zh": "提交工具"

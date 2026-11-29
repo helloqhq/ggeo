@@ -7,12 +7,15 @@ import {once} from 'node:events';
 import {runInNewContext} from 'node:vm';
 import {readData,validateData,root} from '../scripts/validate-data.mjs';
 import {createRenderer} from '../src/templates.mjs';
-import {card,escapeHtml,icon,normalizeWebsite} from '../src/components.mjs';
+import {card,escapeHtml,icon,normalizeWebsite,MIN_TAG_INDEX_TOOLS,resolveTagIndex} from '../src/components.mjs';
 const original=await readData(),clone=()=>structuredClone(original);
 const read=path=>readFile(resolve(root,'dist',path),'utf8');
-test('content validates with all eight canonical categories',()=>{
-  assert.equal(validateData(original).tools,original.tools.filter(t=>t.status==='published').length);
+test('content validates with all eight canonical categories and curated tags',()=>{
+  const summary=validateData(original);
+  assert.equal(summary.tools,original.tools.filter(t=>t.status==='published').length);
   assert.equal(original.categories.length,8);
+  assert.equal(summary.tags,original.tags.length);
+  assert.ok(original.tags.length>=18);
 });
 test('GA4 waits for consent and only loads once on production content pages',async()=>{
   const source=(await readFile(resolve(root,'src/analytics.mjs'),'utf8')).replace(/^import .*;\n/m,''),measurementId='G-TEST12345';
@@ -202,7 +205,7 @@ async function htmlFiles(dir='') {
   }return files;
 }
 test('every generated page has one H1, valid structured data, language metadata and working internal links',async()=>{
-  const files=await htmlFiles();assert.equal(files.length,2*(1+original.categories.length+original.tools.filter(t=>t.status==='published').length+1+1+4)+2);
+  const files=await htmlFiles();assert.equal(files.length,2*(1+original.categories.length+1+original.tags.length+original.tools.filter(t=>t.status==='published').length+1+1+4)+2);
   for(const file of files){
     const html=await read(file);assert.equal((html.match(/<h1[ >]/g)||[]).length,1,file);
     assert.equal((html.match(/src="\/assets\/analytics\.mjs"/g)||[]).length,1,file);
@@ -222,7 +225,7 @@ test('every generated page has one H1, valid structured data, language metadata 
   }
 });
 test('directory pages do not advertise products for sale or unsupported reviews',async()=>{
-  const allowedTypes=new Set(['WebSite','Organization','ItemList','ListItem','BreadcrumbList']);
+  const allowedTypes=new Set(['WebSite','Organization','CollectionPage','ItemList','ListItem','BreadcrumbList']);
   const check=(value,file)=>{
     if(!value||typeof value!=='object')return;
     for(const type of [value['@type']||[]].flat())assert.ok(allowedTypes.has(type),`${file}: unsupported schema type ${type}`);
@@ -258,6 +261,81 @@ test('root homepage is the canonical English entry point',async()=>{
   assert.ok(sitemap.includes('<loc>https://ggeo.ai/</loc>'));
   assert.ok(!sitemap.includes('<loc>https://ggeo.ai/en/</loc>'));
   assert.ok(sitemap.includes('<xhtml:link rel="alternate" hreflang="zh-CN" href="https://ggeo.ai/zh/"/>'));
+});
+test('curated tags validate strictly, enforce thin-content threshold and keep card tags static',async()=>{
+  for(const mutate of [
+    d=>d.tags[1].slug=d.tags[0].slug,
+    d=>d.tags[0].slug='ai-visibility',
+    d=>delete d.tags[0].name.zh,
+    d=>delete d.tags[0].guide.en,
+    d=>d.tags[1].matchTags.push(d.tags[0].matchTags[0].toLowerCase()),
+    d=>d.tags[0].toolSlugs=['not-a-known-tool'],
+    d=>{d.tags[0].matchTags=[];d.tags[0].toolSlugs=[];}
+  ]){
+    const data=clone();mutate(data);assert.throws(()=>validateData(data));
+  }
+
+  const thin=clone();
+  thin.tags.push({
+    slug:'thin-test-tag',
+    name:{en:'Thin Test',zh:'测试弱标签'},
+    description:{en:'Thin test tag.',zh:'测试弱标签简介。'},
+    guide:{en:'Thin test guide.',zh:'测试弱标签指南。'},
+    matchTags:['NonexistentUniquePhraseXYZ'],
+    toolSlugs:[thin.tools.find(t=>t.status==='published').slug]
+  });
+  const firstTool=thin.tools.find(t=>t.status==='published');
+  firstTool.tags.en[0]='NonexistentUniquePhraseXYZ';
+  assert.doesNotThrow(()=>validateData(thin));
+  const thinRenderer=createRenderer(thin);
+  assert.ok(thinRenderer.render('en','tag','thin-test-tag').includes('noindex,follow'));
+  assert.ok(!thinRenderer.render('en','tags').includes('/tags/thin-test-tag/'));
+  assert.ok(!thinRenderer.render('en','tool',firstTool.slug).includes('/tags/thin-test-tag/'));
+
+  const published=original.tools.filter(t=>t.status==='published');
+  const tagIndex=resolveTagIndex(original.tags,published);
+  const sitemap=await read('sitemap.xml');
+  for(const lang of ['en','zh']){
+    const hubHtml=await read(`${lang}/tags/index.html`);
+    assert.ok(hubHtml.includes('index,follow'));
+    assert.ok(hubHtml.includes('CollectionPage'));
+    const enHub=await read('en/tags/index.html'),zhHub=await read('zh/tags/index.html');
+    assert.ok(enHub.includes('hreflang="zh-CN" href="https://ggeo.ai/zh/tags/"'));
+    assert.ok(zhHub.includes('hreflang="en" href="https://ggeo.ai/en/tags/"'));
+    const homeHtml=await read(`${lang}/index.html`);
+    assert.ok(homeHtml.includes(`href="/${lang}/tags/"`));
+    assert.ok(homeHtml.includes('popular-tags'));
+  }
+  assert.ok(sitemap.includes('<loc>https://ggeo.ai/en/tags/</loc>'));
+  assert.ok(sitemap.includes('<loc>https://ggeo.ai/zh/tags/</loc>'));
+
+  for(const entry of tagIndex.allEntries){
+    assert.ok(entry.tools.length>=MIN_TAG_INDEX_TOOLS,`${entry.tag.slug}: expected >= ${MIN_TAG_INDEX_TOOLS} tools`);
+    assert.ok(sitemap.includes(`<loc>https://ggeo.ai/en/tags/${entry.tag.slug}/</loc>`));
+    assert.ok(sitemap.includes(`<loc>https://ggeo.ai/zh/tags/${entry.tag.slug}/</loc>`));
+    const enPage=await read(`en/tags/${entry.tag.slug}/index.html`);
+    const zhPage=await read(`zh/tags/${entry.tag.slug}/index.html`);
+    assert.ok(enPage.includes('index,follow'));
+    assert.ok(zhPage.includes('index,follow'));
+    assert.ok(enPage.includes(`hreflang="zh-CN" href="https://ggeo.ai/zh/tags/${entry.tag.slug}/"`));
+    assert.ok(zhPage.includes(`hreflang="en" href="https://ggeo.ai/en/tags/${entry.tag.slug}/"`));
+    for(const m of enPage.matchAll(/<div class="tags">([\s\S]*?)<\/div>/g))assert.ok(!/<a\b/.test(m[1]),'tool card tags stay unlinked spans');
+    for(const tool of entry.tools){
+      assert.ok(enPage.includes(`/en/tools/${tool.slug}/`),`${entry.tag.slug}: missing ${tool.slug}`);
+      assert.ok(zhPage.includes(`/zh/tools/${tool.slug}/`),`${entry.tag.slug}: missing zh ${tool.slug}`);
+    }
+  }
+
+  const openSourceTool=published.find(t=>t.tags.en.some(tag=>tag.toLowerCase()==='open source'));
+  const openSourceHtml=await read(`en/tools/${openSourceTool.slug}/index.html`);
+  assert.ok(openSourceHtml.includes('<a class="tag-link" href="/en/tags/open-source/">'));
+});
+test('search matches curated topic tag names across languages',async()=>{
+  const source=(await readFile(resolve(root,'src/app.mjs'),'utf8')).replace(/^import .*;\n/m,'');
+  const results={},status={};
+  const document={body:{dataset:{language:'zh',page:'search'}},querySelectorAll:()=>[],querySelector:()=>({}),getElementById:id=>id==='search-results'?results:status};
+  await runInNewContext(`(async()=>{${source}})()`,{document,location:{search:'?q='+encodeURIComponent('开源与自托管')},URLSearchParams,fetch:async()=>({ok:true,json:async()=>original}),card,e:escapeHtml,icon,normalizeWebsite});
+  assert.ok(results.innerHTML.includes('/zh/tools/elmo/'));
 });
 test('static server returns real 404s, correct MIME types and redirects without losing queries',async()=>{
   let stderr='';
