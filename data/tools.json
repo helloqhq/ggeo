@@ -43211,5 +43211,300 @@
     "status": "published",
     "featuredOrder": 227,
     "sponsored": false
+  },
+  {
+    "slug": "prench",
+    "name": "PRENCH",
+    "website": "https://prench.app/",
+    "category": "ai-visibility",
+    "logo": null,
+    "description": {
+      "en": "AI visibility assessment platform that tests owner-confirmed non-branded buyer questions in Google Gemini and builds PDF reports and an Opportunity Map.",
+      "zh": "AI 曝光评估平台，基于商家确认的非品牌买家问题检测 Google Gemini 回答中的提及、引用与竞品实体，并生成可下载报告与机会地图。"
+    },
+    "tags": {
+      "en": [
+        "Brand mentions",
+        "Buyer questions",
+        "No subscription"
+      ],
+      "zh": [
+        "品牌提及",
+        "买家提问",
+        "无订阅"
+      ]
+    },
+    "features": {
+      "en": [
+        "Drafts a business profile from public website pages or manual entry without a website for owner confirmation before testing",
+        "Generates editable non-branded buyer discovery questions and records business appearances, mentions, citations and recurring entities in Gemini answers",
+        "Builds a four-part Opportunity Map (Strengthen, Build, Expand, Compete) alongside savable and PDF-downloadable baseline reports",
+        "Supports optional manual upload of Google Search Console XLSX/CSV exports and GA4 Reports snapshot CSVs for separate search and referral context"
+      ],
+      "zh": [
+        "读取公开网页或无官网手动录入生成企业画像草稿，并在检测前由商家审核确认",
+        "生成可编辑的非品牌买家发现问题，记录 Google Gemini 回答中的企业曝光、提及、引用来源与反复出现的其他实体",
+        "提供强化、建设、拓展、竞争四类机会地图，并支持保存基线报告与导出 PDF",
+        "支持手动上传 Google Search Console 导出的 XLSX/CSV 与 GA4 报告快照 CSV，补充独立的搜索与引荐背景"
+      ]
+    },
+    "audience": {
+      "en": "Small and medium businesses, SEO agencies, digital marketing agencies, web development agencies and independent consultants—currently focused on users in India—seeking on-demand AI visibility baselines for themselves or authorized clients.",
+      "zh": "面向中小企业、SEO 代理商、数字营销机构、建站服务商与独立顾问（当前主要服务印度地区用户），用于为自身或获授权客户按需建立 AI 曝光基线评估。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Run an owner-confirmed baseline check on non-branded buyer discovery questions to inspect whether a business appears in Google Gemini answers, which competing entities and citations surface instead, and how observations map into Strengthen, Build, Expand or Compete priorities.",
+          "zh": "先确认企业服务与覆盖地区，再针对非品牌买家发现问题运行基线检测，查看企业是否在 Google Gemini 回答中出现、哪些替代实体与来源被提及或引用，并通过强化、建设、拓展、竞争四类机会地图梳理优先事项。"
+        },
+        "summary": {
+          "en": "Owner-confirmed non-branded buyer question baseline and Opportunity Map in Gemini.",
+          "zh": "基于商家确认的非品牌买家问题建立 Gemini 曝光基线与机会地图。"
+        },
+        "sourceUrls": [
+          "https://prench.app/how-it-works",
+          "https://prench.app/what-we-measure",
+          "https://prench.app/opportunity-map",
+          "https://prench.app/faq"
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      {
+        "description": {
+          "en": "Prepare client-facing PDF AI visibility reports for authorized agency accounts—even for businesses without a website—and optionally pair saved baselines with manually uploaded Google Search Console and GA4 CSV/XLSX exports as separate search and referral context.",
+          "zh": "为获授权的代理商客户（包括暂无官网的企业）生成并导出可分享的 PDF 报告，并可按需手动上传 Google Search Console 与 GA4 导出文件，将搜索展示与引荐流量作为独立背景对照分析。"
+        },
+        "summary": {
+          "en": "Client PDF reports (including no-website businesses) with optional manual GSC/GA4 upload context.",
+          "zh": "生成客户 PDF 报告（支持无官网企业），可选手动上传 GSC/GA4 导出作对照。"
+        },
+        "sourceUrls": [
+          "https://prench.app/faq",
+          "https://prench.app/what-we-measure",
+          "https://app.prench.app/privacy"
+        ],
+        "verifiedAt": "2026-12-01"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Free entry provides a one-time, non-replenishing lifetime allowance rather than an ongoing free tier: eligible accounts created on or after 13 November 2026 (00:00 IST) receive 5 successful free reports over the account lifetime (planned as 50 non-expiring complimentary credits at 10 credits per complete AI Visibility Report; eligible older exempt accounts receive 200 lifetime credits). Failed report generation and reopening or downloading saved reports do not consume credits.",
+          "zh": "免费入口为一次性终身额度而非持续免费档：2026 年 11 月 13 日 00:00（印度标准时间）及之后创建的合格账号终身包含 5 份成功生成的免费报告（规划中的积分体系对应一次性 50 永久积分、不自动补充，每份完整报告消耗 10 积分；早期豁免账号为 200 终身积分）。报告生成失败及重复打开或下载已保存报告不扣积分。"
+        },
+        "summary": {
+          "en": "One-time free allowance: 5 lifetime reports (planned 50 non-expiring credits, 10/report); no replenishment.",
+          "zh": "一次性免费额度：终身 5 份报告（规划 50 永久积分、每份 10 积分），不自动补充。"
+        },
+        "sourceUrls": [
+          "https://prench.app/pricing",
+          "https://prench.app/how-credits-work",
+          "https://prench.app/terms",
+          "https://app.prench.app/privacy"
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      {
+        "description": {
+          "en": "Planned prepaid credit packages—no monthly subscription or auto-renewal—are priced in INR including applicable GST at ₹2,000 for 200 credits (20 full reports, ₹10/credit standard), ₹6,500 for 1,000 credits (100 full reports, 35% savings) and ₹11,000 for 2,000 credits (200 full reports, 45% savings), each valid for 1 year from manual activation. These packages are marked Coming Soon and are not yet available for purchase; current paid PRENCH Professional amounts are unpublished and arranged via manual admin payment links.",
+          "zh": "规划中的预付积分包无月度订阅与自动续费，以印度卢比（INR，含适用 GST）计价：200 积分 ₹2,000（约 20 份完整报告，标准单价 ₹10/积分）、1,000 积分 ₹6,500（约 100 份，省 35%）、2,000 积分 ₹11,000（约 200 份，省 45%），自人工激活起有效期 1 年。当前标注为即将推出、尚未开放购买；现行付费 PRENCH Professional 价格未公开，需人工审核后由管理员提供付款链接。"
+        },
+        "summary": {
+          "en": "Planned INR prepaid packs (incl. GST, 1-yr validity, Coming Soon): ₹2,000/200, ₹6,500/1,000, ₹11,000/2,000 credits; current Professional pricing unpublished.",
+          "zh": "规划预付积分包（INR 含 GST，1 年有效，未开售）：₹2,000/200、₹6,500/1,000、₹11,000/2,000 积分；现行 Professional 价格未公开。"
+        },
+        "sourceUrls": [
+          "https://prench.app/pricing",
+          "https://prench.app/how-credits-work",
+          "https://prench.app/terms",
+          "https://app.prench.app/privacy"
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      {
+        "description": {
+          "en": "Purchased credits cannot be redeemed for cash or transferred and are non-refundable whether wholly or partially unused, except for duplicate payments, unactivated or unfulfilled purchases, or legally required refunds. Optional Professional Assistance advisory services are separate from software access and quoted individually.",
+          "zh": "已购积分不可提现或转让，无论全部或部分未使用均不予自愿退款，重复扣款、未激活、服务无法履约及法定退款情形除外。可选的专业咨询协助服务独立于软件费用，按需求单独报价。"
+        },
+        "summary": {
+          "en": "Credits non-transferable and non-refundable except errors/statutory law; advisory quoted separately.",
+          "zh": "积分不可转让且原则上不退款（扣款错误或法定情形除外）；咨询服务另行报价。"
+        },
+        "sourceUrls": [
+          "https://prench.app/pricing",
+          "https://prench.app/refund-and-cancellation-policy",
+          "https://prench.app/terms"
+        ],
+        "verifiedAt": "2026-12-01"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "PRENCH currently uses Google Gemini only for its AI visibility observations; the official FAQ explicitly states that results do not establish visibility across ChatGPT, Claude or other AI systems.",
+          "zh": "PRENCH 当前仅使用 Google Gemini 执行 AI 曝光观测；官方常见问题明确说明，其结果不代表品牌在 ChatGPT、Claude 或其他 AI 系统中的可见性。"
+        },
+        "summary": {
+          "en": "Google Gemini only; does not assess ChatGPT, Claude or other engines.",
+          "zh": "当前仅测 Google Gemini，不覆盖 ChatGPT、Claude 等其他引擎。"
+        },
+        "sourceUrls": [
+          "https://prench.app/faq",
+          "https://app.prench.app/privacy"
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      {
+        "description": {
+          "en": "Services are currently intended for users based in India with INR credit pricing; access outside India may face third-party geographical restrictions. Paid credit packages are not yet purchasable, and initial payment verification and credit activation are manual.",
+          "zh": "服务当前主要面向印度地区用户并以 INR 定价，印度以外地区的访问可能受第三方技术提供方地域限制。预付积分包尚未开放购买，初期付款核验与积分激活均需人工处理。"
+        },
+        "summary": {
+          "en": "India-focused (INR); non-India geo limits possible; credit packs not yet live, manual activation.",
+          "zh": "面向印度市场（INR），海外可能受限；积分包未开售，初期人工审核激活。"
+        },
+        "sourceUrls": [
+          "https://prench.app/pricing",
+          "https://prench.app/faq",
+          "https://prench.app/terms"
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      {
+        "description": {
+          "en": "The platform operates as a controlled pilot without automated recurring progress intelligence or live Report 2 deeper Search Console and Analytics generation; GSC and GA4 integration is manual XLSX/CSV upload only with no OAuth or API syncing.",
+          "zh": "产品当前处于受控试点阶段，尚未上线自动持续进度分析及第二阶段深度搜索与流量洞察；GSC 与 GA4 仅支持手动上传 XLSX/CSV，不支持 OAuth 或 API 自动同步。"
+        },
+        "summary": {
+          "en": "Controlled pilot; no automated recurring monitoring; GSC/GA4 manual CSV/XLSX upload only.",
+          "zh": "受控试点阶段，无自动持续监测；GSC/GA4 仅支持手动上传文件。"
+        },
+        "sourceUrls": [
+          "https://prench.app/how-it-works",
+          "https://prench.app/what-we-measure",
+          "https://app.prench.app/privacy"
+        ],
+        "verifiedAt": "2026-12-01"
+      },
+      {
+        "description": {
+          "en": "Unsaved anonymous and Professional runs become cleanup-eligible after 37 days (30-day resume window plus 7-day grace) unless explicitly saved as a baseline with Google sign-in; automated account/business deletion and long-term authenticated-data retention rules are not yet implemented (deletion requests go to connect@prench.app).",
+          "zh": "未显式通过 Google 登录保存为基线的检测记录（含匿名与 PRENCH Professional 检测）在 30 天续作期加 7 天宽限期后（第 37 天）进入清理；自助账号／企业删除与已登录数据长期保留规则尚未上线，需发邮件至 connect@prench.app 申请删除。"
+        },
+        "summary": {
+          "en": "Unsaved runs expire on day 37; no self-serve deletion yet (email connect@prench.app).",
+          "zh": "未保存记录第 37 天可清理；暂无自助删除，需邮件联系申请。"
+        },
+        "sourceUrls": [
+          "https://app.prench.app/privacy",
+          "https://prench.app/faq"
+        ],
+        "verifiedAt": "2026-12-01"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Both PRENCH and CheckAIVisibility offer non-subscription AI visibility checks, but they differ in engine scope, workflow and live checkout: PRENCH focuses on owner-confirmed profiles, editable non-branded buyer questions, Opportunity Map guidance and optional manual GSC/GA4 uploads—currently in Google Gemini only for India-focused users, with a one-time 5-report free allowance and INR credit packs not yet purchasable—whereas CheckAIVisibility offers a live $9 one-time Stripe report across OpenAI, Claude and Gemini (90 answers plus a 30-day re-check) alongside on-site AI readiness checks.",
+          "zh": "PRENCH 与 CheckAIVisibility 均提供非订阅制 AI 曝光检测，但引擎覆盖、流程与在线购买状态不同：PRENCH 强调商家确认画像、可编辑非品牌买家问题、机会地图以及可选手动上传 GSC/GA4，目前仅检测 Google Gemini 且主要面向印度用户（一次性 5 份免费报告，INR 预付积分包尚未开售）；CheckAIVisibility 则已支持免注册 Stripe 一次性 $9 购买，单次覆盖 OpenAI、Claude 与 Gemini 三引擎（90 份回答及 30 天后复查）并附带站内 AI 就绪度检查。"
+        },
+        "alternativeSlug": "checkaivisibility",
+        "sourceUrls": [
+          "https://prench.app/how-it-works",
+          "https://prench.app/pricing",
+          "https://prench.app/faq",
+          "https://checkaivisibility.app/pricing"
+        ],
+        "verifiedAt": "2026-12-01"
+      }
+    ],
+    "platforms": [
+      "Gemini"
+    ],
+    "pricing": "Paid",
+    "sources": [
+      {
+        "label": {
+          "en": "PRENCH official homepage",
+          "zh": "PRENCH 官方首页"
+        },
+        "url": "https://prench.app/"
+      },
+      {
+        "label": {
+          "en": "PRENCH How It Works",
+          "zh": "PRENCH 工作原理"
+        },
+        "url": "https://prench.app/how-it-works"
+      },
+      {
+        "label": {
+          "en": "PRENCH What We Measure",
+          "zh": "PRENCH 测量口径"
+        },
+        "url": "https://prench.app/what-we-measure"
+      },
+      {
+        "label": {
+          "en": "PRENCH Opportunity Map",
+          "zh": "PRENCH 机会地图"
+        },
+        "url": "https://prench.app/opportunity-map"
+      },
+      {
+        "label": {
+          "en": "PRENCH Pricing",
+          "zh": "PRENCH 定价页"
+        },
+        "url": "https://prench.app/pricing"
+      },
+      {
+        "label": {
+          "en": "PRENCH How Credits Work",
+          "zh": "PRENCH 额度规则"
+        },
+        "url": "https://prench.app/how-credits-work"
+      },
+      {
+        "label": {
+          "en": "PRENCH FAQ",
+          "zh": "PRENCH 常见问题"
+        },
+        "url": "https://prench.app/faq"
+      },
+      {
+        "label": {
+          "en": "PRENCH Terms and Conditions",
+          "zh": "PRENCH 服务条款"
+        },
+        "url": "https://prench.app/terms"
+      },
+      {
+        "label": {
+          "en": "PRENCH Refund & Cancellation Policy",
+          "zh": "PRENCH 退款与取消政策"
+        },
+        "url": "https://prench.app/refund-and-cancellation-policy"
+      },
+      {
+        "label": {
+          "en": "PRENCH Pilot Privacy and Data Handling",
+          "zh": "PRENCH 试点隐私与数据处理说明"
+        },
+        "url": "https://app.prench.app/privacy"
+      },
+      {
+        "label": {
+          "en": "CheckAIVisibility pricing comparison evidence",
+          "zh": "CheckAIVisibility 定价选型比较依据"
+        },
+        "url": "https://checkaivisibility.app/pricing"
+      }
+    ],
+    "verifiedAt": "2026-12-01",
+    "status": "published",
+    "featuredOrder": 228,
+    "sponsored": false
   }
 ]

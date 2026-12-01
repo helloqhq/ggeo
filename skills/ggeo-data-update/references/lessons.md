@@ -63,8 +63,8 @@
 ### L-09 ego-browser 任务空间收尾用 finish({keep:[]})，keep 不接受 false
 - 症状：`task.finish({keep:false})` 抛 TypeError（keep 须为 "all" 或非空标签数组）；脚本间 JS 变量不共享。
 - 根因：ego lite API 约定 keep 为 "all" 或 Page 标签数组；任务空间/标签跨调用持久，但脚本变量不持久。
-- 修复／预防：收尾先 `await page.close()` 再单独脚本 `await task.finish({keep:[]})`；跨调用用 `taskSpace(<spaceId>)` 恢复并 `(await task.pages())[0]` 取回标签；导航与测量拆成两次调用，evaluate 内不要触发 location.href 跳转。Page 没有 `getByText`/`goBack`，点击用 evaluate 内 `el.click()`；evaluate 回调不能引用 Node 变量，需作为第二参数传入；慢站 `page.goto` 超时但「navigation committed」时直接继续读取，不重开空间。第三轮 guzu.ai 首页 20 秒超时后同为 committed，继续读取成功；任务空间若在两次校验之间被回收，用同一目标名重新 `taskSpace()` 建空间即可，不要卡在旧 id 上重试。Gmail 等 SPA 的 `goto` 与 `reload` 等待 load 均会超时，重载超时后标题已更新、snapshot 即可读到邮件正文，不必反复重试导航。Gmail 的「View entire message」会在受管弹窗中打开独立文档，原页面的 `waitForFunction` 可能超时；直接检查 `task.page("p2")` 的标题与正文即可，读完关闭该弹窗。第六轮旧 TaskSpace 被回收后按同一目标名新建空间并记录新 ID；移动端截图前若用默认 `scrollIntoView`，平滑滚动会让截图仍停在页首，应传 `behavior: "instant"`、等待 `scrollY` 达到目标，并先处理遮挡的 Cookie banner。2026-11-28 轮中文清理后的两张移动端截图再次遇到默认滚动停页首；既然 DOM 已确认对比容器和滚动能力，最终未重复消耗时间截图，改用 DOM 几何检查完成复核。
-- 记录：首次 2026-11-17 · 最近 2026-11-28 · 命中 8 次 · [轮次记录](../../../docs/research/2026-11-28-geo-sites.md)
+- 修复／预防：收尾先 `await page.close()` 再单独脚本 `await task.finish({keep:[]})`；跨调用用 `taskSpace(<spaceId>)` 恢复并 `(await task.pages())[0]` 取回标签；导航与测量拆成两次调用，evaluate 内不要触发 location.href 跳转。Page 没有 `getByText`/`goBack`，点击用 evaluate 内 `el.click()`；evaluate 回调不能引用 Node 变量，需作为第二参数传入；慢站 `page.goto` 超时但「navigation committed」时直接继续读取，不重开空间。第三轮 guzu.ai 首页 20 秒超时后同为 committed，继续读取成功；任务空间若在两次校验之间被回收，用同一目标名重新 `taskSpace()` 建空间即可，不要卡在旧 id 上重试。Gmail 等 SPA 的 `goto` 与 `reload` 等待 load 均会超时，重载超时后标题已更新、snapshot 即可读到邮件正文，不必反复重试导航；若 Gmail 离线 Service Worker 导致 `/sync/` 请求反复 60 秒超时，可先执行 `await page.cdp("Network.setBypassServiceWorker", { bypass: true })` 再导航，无需清理 Cookie 或存储。Gmail 的「View entire message」会在受管弹窗中打开独立文档，原页面的 `waitForFunction` 可能超时；直接检查 `task.page("p2")` 的标题与正文即可，读完关闭该弹窗。第六轮旧 TaskSpace 被回收后按同一目标名新建空间并记录新 ID；移动端截图前若用默认 `scrollIntoView`，平滑滚动会让截图仍停在页首，应传 `behavior: "instant"`、等待 `scrollY` 达到目标，并先处理遮挡的 Cookie banner。2026-11-28 轮中文清理后的两张移动端截图再次遇到默认滚动停页首；既然 DOM 已确认对比容器和滚动能力，最终未重复消耗时间截图，改用 DOM 几何检查完成复核。
+- 记录：首次 2026-11-17 · 最近 2026-12-01 · 命中 9 次 · [轮次记录](../../../docs/data-updates/2026-12-01-prench-submission.md)
 
 ### L-12 定价页默认展示年付折算价，需切到月付再读
 - 症状：Honeyb 定价页默认勾选 Annual，卡片显示 $23/$63/$159「每月」并注明每年账单，直接读取会把年付折算价当成标准月价；切到 Monthly 后为 $29/$79/$199。SEOcrawl 定价页另有币种选择器，切换后金额随之变化。
@@ -136,7 +136,7 @@
 - 症状：完成官网核验后直接回复申请人，可能遗漏 JSON 写入、研究记录或最终验证，导致回复中的“已收录”与实际目录状态不一致。
 - 根因：邮件沟通与代码/数据修改属于不同工作流，浏览器标签页不会自动反映本地构建结果。
 - 修复／预防：邮件提交按“读信→查重→官网核验→写入数据与研究记录→validate/build/test→本地预览→回复”的顺序执行；回复前确认实际 slug、分类、featuredOrder、验证结果与预览状态，不在写入和验证前承诺已上线。
-- 记录：首次 2026-11-27 · 最近 2026-11-27 · 命中 1 次 · [审核记录](../../../docs/research/2026-11-27-geo-sites.md)
+- 记录：首次 2026-11-27 · 最近 2026-12-01 · 命中 2 次 · [审核记录](../../../docs/data-updates/2026-12-01-prench-submission.md)
 
 ### L-22 搜索摘要中的旧价格不覆盖当前官网定价
 - 症状：Sway 的搜索结果摘要仍显示 from $79，当前官方定价页的 Starter 为 $99 USD/月。
@@ -147,8 +147,8 @@
 ### L-23 折叠 FAQ 答案可能不在 innerText
 - 症状：Agent Monitor 的 `innerText` 未包含 Free 方案细节，初看只有卡片，容易误判免费档缺少配额或与 14 天试用冲突。
 - 根因：FAQ 使用 `<details>` 或折叠容器，隐藏答案通常不参与 `innerText`，但仍存在于 DOM `textContent`。
-- 修复／预防：价格与条款冲突核验时，除可见卡片外读取 `document.body.textContent` 或 ego 的 `fullText`，定位隐藏 FAQ 的完整答案；以官方完整文本和条款优先级判断，不凭缺失输出推断产品没有该说明。
-- 记录：首次 2026-11-28 · 最近 2026-11-28 · 命中 1 次 · [轮次记录](../../../docs/research/2026-11-28-geo-sites.md)
+- 修复／预防：价格与条款冲突核验时，除可见卡片外读取 `document.body.textContent` 或 ego 的 `fullText`，定位隐藏 FAQ 的完整答案；以官方完整文本和条款优先级判断，不凭缺失输出推断产品没有该说明。2026-12-01 审核 PRENCH 时，`prench.app/faq` 的折叠答案仅出现在 `textContent` 与 FAQ JSON-LD 中，据此核实当前仅测 Google Gemini，避免了误采来信中的 ChatGPT／Perplexity 说法。
+- 记录：首次 2026-11-28 · 最近 2026-12-01 · 命中 2 次 · [审核记录](../../../docs/data-updates/2026-12-01-prench-submission.md)
 
 ### L-24 页面只显示 $ 时从官方 JSON-LD 核对币种
 - 症状：MentionedOn 与 SoRank 页面金额只显示 `$`，无法仅凭视觉符号确定是 USD 还是其他美元区币种。
