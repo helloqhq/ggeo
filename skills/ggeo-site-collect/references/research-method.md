@@ -49,6 +49,6 @@
 
 ## 查重细节
 
-本站 `src/components.mjs` 的 `normalizeWebsite` 以小写 hostname 去掉 `www.`，拼接去掉尾斜杠的 pathname；忽略协议、端口、query 与 fragment。先按此规则对全量记录去重，再做产品身份检查，因为 `/en/`、`/product/`、新域名和旧域名可能是同一产品但不会被该函数视为相同。
+本站 `src/components.mjs` 的 `normalizeWebsite` 以小写 hostname 去掉 `www.`，拼接去掉尾斜杠的 pathname；忽略协议、端口、query 与 fragment。先按此规则对全量记录去重，对通过初筛的候选同时跟随 HTTP 重定向获取最终落点 URL 并再次执行 `normalizeWebsite` 查重，再做产品身份检查，因为 `/en/`、`/product/`、新域名和旧域名重定向可能是同一产品但不会被静态字符串匹配识别。
 
 将最终官方地址、品牌别名及重定向与已有记录比较。不要仅凭同域名合并不同产品，也不要把同一产品每个功能页当成新工具。已有 `hidden` 的原因不明时保留状态并报告；更新已有记录沿用 slug，避免破坏固定 URL。

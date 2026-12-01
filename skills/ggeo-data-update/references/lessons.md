@@ -63,8 +63,8 @@
 ### L-09 ego-browser 任务空间收尾用 finish({keep:[]})，keep 不接受 false
 - 症状：`task.finish({keep:false})` 抛 TypeError（keep 须为 "all" 或非空标签数组）；脚本间 JS 变量不共享。
 - 根因：ego lite API 约定 keep 为 "all" 或 Page 标签数组；任务空间/标签跨调用持久，但脚本变量不持久。
-- 修复／预防：收尾先 `await page.close()` 再单独脚本 `await task.finish({keep:[]})`；跨调用用 `taskSpace(<spaceId>)` 恢复并 `(await task.pages())[0]` 取回标签；导航与测量拆成两次调用，evaluate 内不要触发 location.href 跳转。Page 没有 `getByText`/`goBack`，点击用 evaluate 内 `el.click()`；evaluate 回调不能引用 Node 变量，需作为第二参数传入；慢站 `page.goto` 超时但「navigation committed」时直接继续读取，不重开空间。第三轮 guzu.ai 首页 20 秒超时后同为 committed，继续读取成功；任务空间若在两次校验之间被回收，用同一目标名重新 `taskSpace()` 建空间即可，不要卡在旧 id 上重试。Gmail 等 SPA 的 `goto` 与 `reload` 等待 load 均会超时，重载超时后标题已更新、snapshot 即可读到邮件正文，不必反复重试导航；若 Gmail 离线 Service Worker 导致 `/sync/` 请求反复 60 秒超时，可先执行 `await page.cdp("Network.setBypassServiceWorker", { bypass: true })` 再导航，无需清理 Cookie 或存储。Gmail 的「View entire message」会在受管弹窗中打开独立文档，原页面的 `waitForFunction` 可能超时；直接检查 `task.page("p2")` 的标题与正文即可，读完关闭该弹窗。第六轮旧 TaskSpace 被回收后按同一目标名新建空间并记录新 ID；移动端截图前若用默认 `scrollIntoView`，平滑滚动会让截图仍停在页首，应传 `behavior: "instant"`、等待 `scrollY` 达到目标，并先处理遮挡的 Cookie banner。2026-11-28 轮中文清理后的两张移动端截图再次遇到默认滚动停页首；既然 DOM 已确认对比容器和滚动能力，最终未重复消耗时间截图，改用 DOM 几何检查完成复核。
-- 记录：首次 2026-11-17 · 最近 2026-12-01 · 命中 9 次 · [轮次记录](../../../docs/data-updates/2026-12-01-prench-submission.md)
+- 修复／预防：收尾先 `await page.close()` 再单独脚本 `await task.finish({keep:[]})`；跨调用用 `taskSpace(<spaceId>)` 恢复并 `(await task.pages())[0]` 取回标签；多步核验中间勿提前调 `finish({keep:"all"})`，否则标签控制权交还用户后后续无法操作；`Page` 无 `setViewportSize` 方法，切换移动/桌面视口用 `await page.cdp("Emulation.setDeviceMetricsOverride", ...)` 与 `clearDeviceMetricsOverride`；导航与测量拆成两次调用，evaluate 内不要触发 location.href 跳转。Page 没有 `getByText`/`goBack`，点击用 evaluate 内 `el.click()`；evaluate 回调不能引用 Node 变量，需作为第二参数传入；慢站 `page.goto` 超时但「navigation committed」时直接继续读取，不重开空间。第三轮 guzu.ai 首页 20 秒超时后同为 committed，继续读取成功；任务空间若在两次校验之间被回收，用同一目标名重新 `taskSpace()` 建空间即可，不要卡在旧 id 上重试。Gmail 等 SPA 的 `goto` 与 `reload` 等待 load 均会超时，重载超时后标题已更新、snapshot 即可读到邮件正文，不必反复重试导航；若 Gmail 离线 Service Worker 导致 `/sync/` 请求反复 60 秒超时，可先执行 `await page.cdp("Network.setBypassServiceWorker", { bypass: true })` 再导航，无需清理 Cookie 或存储。Gmail 的「View entire message」会在受管弹窗中打开独立文档，原页面的 `waitForFunction` 可能超时；直接检查 `task.page("p2")` 的标题与正文即可，读完关闭该弹窗。第六轮旧 TaskSpace 被回收后按同一目标名新建空间并记录新 ID；移动端截图前若用默认 `scrollIntoView`，平滑滚动会让截图仍停在页首，应传 `behavior: "instant"`、等待 `scrollY` 达到目标，并先处理遮挡的 Cookie banner。2026-11-28 轮中文清理后的两张移动端截图再次遇到默认滚动停页首；既然 DOM 已确认对比容器和滚动能力，最终未重复消耗时间截图，改用 DOM 几何检查完成复核。2026-12-01 轮使用 CDP 视口覆盖一次性完成桌面端与 390×844 移动端共 16 个详情页与搜索/分类检查。
+- 记录：首次 2026-11-17 · 最近 2026-12-01 · 命中 10 次 · [轮次记录](../../../docs/research/2026-12-01-geo-sites.md)
 
 ### L-12 定价页默认展示年付折算价，需切到月付再读
 - 症状：Honeyb 定价页默认勾选 Annual，卡片显示 $23/$63/$159「每月」并注明每年账单，直接读取会把年付折算价当成标准月价；切到 Monthly 后为 $29/$79/$199。SEOcrawl 定价页另有币种选择器，切换后金额随之变化。
@@ -161,3 +161,9 @@
 - 根因：多个页面的 `body.textContent` 被同时拼接，单次输出超过工具上下文预算。
 - 修复／预防：每个文件只抽需要的短语，设置前后文宽度并分批读取；优先保存本地源后按标题或关键词 Grep 定位。不要把多个长页面一次性返回。
 - 记录：首次 2026-11-28 · 最近 2026-11-28 · 命中 1 次 · [轮次记录](../../../docs/research/2026-11-28-geo-sites.md)
+
+### L-26 滚动数字组件 Shadow DOM 价格改查静态 SSR 与打包常量
+- 症状：Asky 定价页在真实浏览器中 `innerText` 仅显示 `€ /month`，`number-flow-react` 的 `shadowRoot.textContent` 也只返回 `0123456789` 滚轮字模；Recometric 点击年付按钮后未在预期卡片容器提取到年付金额。
+- 根因：滚动动画数字组件把各位数位字模全部放在 Shadow DOM 内并用样式遮罩，纯文本提取看不到当前显示数字；部分 SPA 切换态的卡片选择范围需紧跟切换器 DOM。
+- 修复／预防：先核查静态 SSR HTML 与同页官方 JSON-LD `Offer`（`price` 与 `priceCurrency`），再从对应 Next.js/Vite 定价脚本 chunk 或紧邻切换器的价格卡片文本中核对标准月价与年付总额。
+- 记录：首次 2026-12-01 · 最近 2026-12-01 · 命中 1 次 · [轮次记录](../../../docs/research/2026-12-01-geo-sites.md)

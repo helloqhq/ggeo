@@ -5,7 +5,7 @@ description: 维护 ggeo.ai 的双语 GEO 工具目录 JSON，核验官网、功
 
 # ggeo.ai 数据维护
 
-在当前 ggeo.ai 项目执行；以 `package.json` 的 `name: ggeo-ai` 和 `data/tools.json` 确认项目根目录。先读取 `GLOSSARY.md`、[数据约定](references/data-contract.md)与[经验库](references/lessons.md)，再读取本次涉及的 JSON。经验库中的预防措施先行应用，执行中留意其是否仍然有效。只修改请求涉及的资料；不得覆盖其他编辑尚未完成的更改。编辑 JSON 时保留文件既有排版（含紧凑内联对象），避免整体重序列化产生无关 diff；改完用 `git diff` 复核只有目标字段变化。
+在当前 ggeo.ai 项目执行；以 `package.json` 的 `name: ggeo-ai` 和 `data/tools.json` 确认项目根目录。先读取 `GLOSSARY.md`、[数据约定](references/data-contract.md)与[经验库](references/lessons.md)，再读取本次涉及的 JSON。经验库中的预防措施先行应用，执行中留意其是否仍然有效。只修改请求涉及的资料；不得覆盖其他编辑尚未完成的更改。编辑 JSON 时保留文件既有排版（含紧凑内联对象），追加新条目优先采用尾部精确拼接而非整文件重序列化，避免产生无关 diff；改完用 `git diff` 复核既有条目零误删且只有目标字段变化。
 
 ## 核验和录入
 
