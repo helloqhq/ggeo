@@ -12825,14 +12825,14 @@
     },
     "features": {
       "en": [
-        "Ask 6 default AI assistants (ChatGPT, Perplexity, Gemini, Claude, Google AI Overviews and AI Mode) your tracked buyer questions in 53 markets, with Grok optional on paid plans.",
+        "Ask 5 default AI assistants (ChatGPT, Perplexity, Claude, Google AI Overviews and AI Mode) your tracked buyer questions in 53 markets, with Gemini weekly on Starter (optional on Pro and Agency) and Grok optional on paid plans.",
         "Show which brands are named, which third-party sources are cited, and how each mention reads (positive, neutral or negative), with the raw answer attached.",
         "Grade the site A–D on AI readiness and generate fix files such as llms.txt, robots.txt and schema markup, applied via GitHub pull request, WordPress plugin or Cloudflare add-on.",
         "Separate AI-referred visits, orders and revenue from the analytics 'direct' bucket with one line of tracking code.",
         "Query results from ChatGPT, Claude and other MCP clients via API and MCP server; four free checks work without an account."
       ],
       "zh": [
-        "在 53 个市场向 6 个默认 AI 助手（ChatGPT、Perplexity、Gemini、Claude、Google AI Overviews 与 AI Mode）提出所追踪的买家问题，付费套餐可选加 Grok。",
+        "在 53 个市场向 5 个默认 AI 助手（ChatGPT、Perplexity、Claude、Google AI Overviews 与 AI Mode）提出所追踪的买家问题；Gemini 在 Starter 每周追踪、在 Pro 与 Agency 可选，Grok 在付费套餐可选。",
         "展示哪些品牌被提及、引用了哪些第三方来源，以及每次提及的情感倾向（正面、中性或负面），并附原始回答。",
         "按 A–D 评级网站 AI 准备度并生成 llms.txt、robots.txt、结构化数据等修复文件，可经 GitHub PR、WordPress 插件或 Cloudflare 附加组件应用。",
         "用一行跟踪代码把 AI 引荐的访问、订单与收入从统计工具的“直接访问”中区分出来。",
@@ -12929,58 +12929,72 @@
         "url": "https://promvia.app/pricing"
       }
     ],
-    "verifiedAt": "2026-11-16",
+    "verifiedAt": "2026-12-02",
     "status": "published",
     "featuredOrder": 93,
     "sponsored": false,
     "pricingDetails": [
       {
         "description": {
-          "en": "Free plan: €0 with no time limit and no card, 1 website and 5 tracked questions. The first check asks all 6 default assistants once; afterwards Perplexity checks automatically once a month, plus 1 self-started Perplexity check a day after verifying site ownership. Site check runs monthly and up to 3 times a day on demand. No API/MCP access.",
-          "zh": "免费套餐：0 欧元，无时间限制且无需绑卡，含 1 个网站与 5 个追踪问题。首次检查覆盖全部 6 个默认助手各一次；此后 Perplexity 每月自动检查一次，验证网站所有权后每天可手动发起 1 次 Perplexity 检查。站点检查每月自动运行，每天最多手动 3 次。不含 API/MCP 访问。"
+          "en": "Free plan: €0 with no time limit and no card, 1 website and 5 tracked questions. The first check asks all 5 default assistants once; since 1 December 2026, Perplexity checks automatically once a week, plus 1 self-started Perplexity check a day after verifying site ownership. Site check runs monthly and up to 3 times a day on demand. No API/MCP access.",
+          "zh": "免费套餐：0 欧元，无时间限制且无需绑卡，含 1 个网站与 5 个追踪问题。首次检查覆盖全部 5 个默认助手各一次；自 2026 年 12 月 1 日起，Perplexity 每周自动检查一次，验证网站所有权后每天可手动发起 1 次 Perplexity 检查。站点检查每月自动运行，每天最多手动 3 次。不含 API/MCP 访问。"
         },
         "summary": {
-          "en": "Free: 1 site, 5 questions; all 6 engines on first check, then Perplexity monthly.",
-          "zh": "免费版：1 站点、5 问题；首查覆盖 6 引擎，此后仅 Perplexity 每月一查。"
+          "en": "Free: 1 site, 5 questions; 5 default engines on first check, then Perplexity weekly.",
+          "zh": "免费版：1 站点、5 问题；首查覆盖 5 个默认引擎，此后仅 Perplexity 每周一次。"
         },
         "sourceUrls": [
           "https://promvia.app/pricing",
           "https://promvia.app/"
         ],
-        "verifiedAt": "2026-11-16"
+        "verifiedAt": "2026-12-02"
       },
       {
         "description": {
-          "en": "Starter: €49/month or €529/year (10% off), excl. VAT. 1 website, 25 tracked questions (up to 75 with fewer assistants). Weekly automatic checks on ChatGPT, Perplexity and Gemini; all 6 default assistants on self-started checks; trend check every 3 days on 10 chosen questions or daily checks on low-cost assistants instead. Read-only API/MCP with 2,000 requests/month; 1 AI coaching plan a month.",
-          "zh": "Starter：每月 49 欧元或每年 529 欧元（9 折），不含增值税。1 个网站、25 个追踪问题（减少助手时最多 75 个）。ChatGPT、Perplexity、Gemini 每周自动检查；手动检查覆盖全部 6 个默认助手；可选 10 个问题每 3 天趋势检查，或改为低成本助手每日检查。只读 API/MCP 每月 2,000 次请求；每月 1 份 AI 辅导计划。"
+          "en": "Lite: €19/month or €205/year (10% off), excl. VAT, for businesses and professionals. 1 website and 15 tracked questions on a fixed set of 3 AI assistants (ChatGPT, Perplexity and Google AI Overviews), checked automatically every week plus self-started checks on those three. Monthly automatic Site check, 15-page deep site scan, top 3 cited pages with 1 drafted outreach message, and no-code fixes (WordPress, Cloudflare, Shopify structured data). No choosing assistants, trend checks, teammates, AI coaching, API/MCP, white-label reports, expansion packs or top-ups.",
+          "zh": "Lite：每月 19 欧元或每年 205 欧元（9 折），不含增值税，面向企业与专业人士。1 个网站与 15 个追踪问题，固定覆盖 3 个 AI 助手（ChatGPT、Perplexity 与 Google AI Overviews），每周自动检查并可手动发起同三引擎检查。含每月自动站点检查、15 页深度扫描、前 3 个被引页面与 1 封外联草稿及免代码修复（WordPress、Cloudflare、Shopify 结构化数据）；不支持自选助手、趋势检查、团队席位、AI 辅导计划、API/MCP、白标报告、扩展包或加油包。"
         },
         "summary": {
-          "en": "Starter €49/mo (€529/yr, excl. VAT): 1 site, 25 questions, 3 engines weekly.",
-          "zh": "Starter 每月 49 欧元（年付 529 欧元，不含 VAT）：1 站点、25 问题、3 引擎周检。"
+          "en": "Lite €19/mo (€205/yr, excl. VAT): 1 site, 15 questions, 3 fixed engines weekly.",
+          "zh": "Lite 每月 19 欧元（年付 205 欧元，不含 VAT）：1 站点、15 问题、3 个固定引擎周检。"
         },
         "sourceUrls": [
           "https://promvia.app/pricing"
         ],
-        "verifiedAt": "2026-11-16"
+        "verifiedAt": "2026-12-02"
       },
       {
         "description": {
-          "en": "Pro: €199/month or €2,149/year (10% off), excl. VAT. 5 websites, 100 tracked questions (up to 300 with fewer assistants), all 6 default assistants. Daily checks on Perplexity, Gemini, AI Overviews and AI Mode; weekly deep check on ChatGPT and Claude. Adds content plans, drafts and page rewrites, and read/write API/MCP with 10,000 requests/month.",
-          "zh": "Pro：每月 199 欧元或每年 2,149 欧元（9 折），不含增值税。5 个网站、100 个追踪问题（减少助手时最多 300 个），覆盖全部 6 个默认助手。Perplexity、Gemini、AI Overviews 与 AI Mode 每日检查；ChatGPT 与 Claude 每周深度检查。增加内容计划、草稿与页面改写，读写 API/MCP 每月 10,000 次请求。"
+          "en": "Starter: €49/month or €529/year (10% off), excl. VAT. 1 website, 25 tracked questions (up to 75 with fewer assistants). Weekly automatic checks on ChatGPT, Perplexity and Gemini; all 5 default assistants on self-started checks (or your choice); trend check every 3 days on 10 chosen questions or daily checks on Perplexity, AI Overviews and Google AI Mode instead. Read-only API/MCP with 2,000 requests/month; 1 AI coaching plan a month; 1 teammate.",
+          "zh": "Starter：每月 49 欧元或每年 529 欧元（9 折），不含增值税。1 个网站、25 个追踪问题（减少助手时最多 75 个）。ChatGPT、Perplexity、Gemini 每周自动检查；手动检查覆盖全部 5 个默认助手（或自选组合）；可选 10 个问题每 3 天趋势检查，或改为 Perplexity、AI Overviews 与 Google AI Mode 每日检查。只读 API/MCP 每月 2,000 次请求；每月 1 份 AI 辅导计划；1 个团队席位。"
         },
         "summary": {
-          "en": "Pro €199/mo (€2,149/yr, excl. VAT): 5 sites, 100 questions, daily checks on 4 engines.",
-          "zh": "Pro 每月 199 欧元（年付 2,149 欧元，不含 VAT）：5 站点、100 问题、4 引擎日检。"
+          "en": "Starter €49/mo (€529/yr, excl. VAT): 1 site, 25 questions, 3 engines weekly (5 default on manual).",
+          "zh": "Starter 每月 49 欧元（年付 529 欧元，不含 VAT）：1 站点、25 问题、3 引擎周检（手动覆盖 5 个默认引擎）。"
         },
         "sourceUrls": [
           "https://promvia.app/pricing"
         ],
-        "verifiedAt": "2026-11-16"
+        "verifiedAt": "2026-12-02"
       },
       {
         "description": {
-          "en": "Agency: €499/month or €5,389/year (10% off), excl. VAT. 15 websites, 250 tracked questions (up to 750 with fewer assistants), white-label client reports and bulk CSV export; read/write API/MCP with 50,000 requests/month. Add-ons: +50 questions €79/month and +5 sites €59/month on Pro and Agency; white-label reports €29/month on Starter and Pro; a €129 top-up adds 450+ full checks in a month. Yearly discount applies to plans, not add-on packs. Beyond 30 websites or 450 questions on all 6 assistants, pricing is individual.",
-          "zh": "Agency：每月 499 欧元或每年 5,389 欧元（9 折），不含增值税。15 个网站、250 个追踪问题（减少助手时最多 750 个），含白标客户报告与批量 CSV 导出；读写 API/MCP 每月 50,000 次请求。加购：Pro 与 Agency 可加 50 问题每月 79 欧元、5 站点每月 59 欧元；Starter 与 Pro 白标报告每月 29 欧元；129 欧元加油包当月增加 450 次以上完整检查。年付折扣仅适用于套餐本身，不含加购包。超过 30 个网站或全 6 助手 450 个问题时单独报价。"
+          "en": "Pro: €199/month or €2,149/year (10% off), excl. VAT. 5 websites, 100 tracked questions (up to 300 with fewer assistants), all 5 default assistants (Gemini and Grok optional). Daily checks on Perplexity, Google AI Overviews and Google AI Mode; weekly deep check on ChatGPT and Claude (plus Gemini and Grok if added). Adds content plans, drafts and page rewrites, 4 teammates, and read/write API/MCP with 10,000 requests/month.",
+          "zh": "Pro：每月 199 欧元或每年 2,149 欧元（9 折），不含增值税。5 个网站、100 个追踪问题（减少助手时最多 300 个），覆盖全部 5 个默认助手（Gemini 与 Grok 可选）。Perplexity、Google AI Overviews 与 Google AI Mode 每日检查；ChatGPT 与 Claude 每周深度检查（若加选 Gemini 与 Grok 亦为周度深度检查）。增加内容计划、草稿与页面改写、4 个团队席位，读写 API/MCP 每月 10,000 次请求。"
+        },
+        "summary": {
+          "en": "Pro €199/mo (€2,149/yr, excl. VAT): 5 sites, 100 questions, 3 engines daily + 2 weekly.",
+          "zh": "Pro 每月 199 欧元（年付 2,149 欧元，不含 VAT）：5 站点、100 问题、3 引擎日检加 2 引擎周检。"
+        },
+        "sourceUrls": [
+          "https://promvia.app/pricing"
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      {
+        "description": {
+          "en": "Agency: €499/month or €5,389/year (10% off), excl. VAT. 15 websites, 250 tracked questions (up to 750 with fewer assistants), all 5 default assistants (same daily/weekly cadence as Pro; Gemini and Grok optional), white-label client reports, unlimited teammates and bulk CSV export; read/write API/MCP with 50,000 requests/month. Add-ons: +50 questions €79/month and +5 sites €59/month on Pro and Agency; white-label reports €29/month on Starter and Pro; a €129 top-up adds 450+ full checks on the 5 default assistants in a month (Starter, Pro, Agency; Lite has none). Yearly discount applies to plans, not add-on packs. Beyond 30 websites or 450 questions on all 5 default assistants, pricing is individual.",
+          "zh": "Agency：每月 499 欧元或每年 5,389 欧元（9 折），不含增值税。15 个网站、250 个追踪问题（减少助手时最多 750 个），覆盖全部 5 个默认助手（日检/周检节奏同 Pro，Gemini 与 Grok 可选），含白标客户报告、不限团队席位与批量 CSV 导出；读写 API/MCP 每月 50,000 次请求。加购：Pro 与 Agency 可加 50 问题每月 79 欧元、5 站点每月 59 欧元；Starter 与 Pro 白标报告每月 29 欧元；129 欧元加油包当月增加 450 次以上 5 个默认助手完整检查（Starter、Pro、Agency 可购，Lite 不支持）。年付折扣仅适用于套餐本身，不含加购包。超过 30 个网站或全 5 默认助手 450 个问题时单独报价。"
         },
         "summary": {
           "en": "Agency €499/mo (€5,389/yr, excl. VAT): 15 sites, 250 questions, white-label; packs +50 questions €79/mo, +5 sites €59/mo.",
@@ -12989,7 +13003,21 @@
         "sourceUrls": [
           "https://promvia.app/pricing"
         ],
-        "verifiedAt": "2026-11-16"
+        "verifiedAt": "2026-12-02"
+      },
+      {
+        "description": {
+          "en": "One-time AI visibility report: €9 paid once, excl. VAT, for businesses and professionals. 15 questions asked on 6 AI assistants for one site, delivered as a PDF with brand mentions, citations, recommended competitors, cited sources and Fix list. Limited to one report per site every 30 days; upgrading to Lite or Starter within 30 days deducts the €9 from the first invoice.",
+          "zh": "单次 AI 可见性报告：一次性收费 9 欧元，不含增值税，面向企业与专业人士。为单个站点在 6 个 AI 助手上测试 15 个问题并生成 PDF 报告，含品牌提及、引用、竞品推荐、被引来源与修复清单。每个站点每 30 天限购 1 份；30 天内升级至 Lite 或 Starter 套餐可从首期账单抵扣该费用。"
+        },
+        "summary": {
+          "en": "One-time report €9 (excl. VAT): 15 questions on 6 engines as PDF; credited to Lite/Starter within 30 days.",
+          "zh": "单次报告 9 欧元（不含 VAT）：6 引擎测 15 问题输出 PDF；30 天内升 Lite/Starter 可抵扣。"
+        },
+        "sourceUrls": [
+          "https://promvia.app/pricing"
+        ],
+        "verifiedAt": "2026-12-02"
       }
     ],
     "limitations": [
@@ -13009,23 +13037,23 @@
       },
       {
         "description": {
-          "en": "Microsoft Copilot is not tracked (no public answer API); Meta AI is announced as coming soon. Grok is optional on paid plans only. The free plan's monthly check pauses after three emails with no sign-in, and its Google AI question suggestions are a locked preview.",
-          "zh": "不追踪 Microsoft Copilot（无公开回答 API）；Meta AI 标注为即将支持。Grok 仅付费套餐可选。免费套餐的月度检查在连续三封邮件未登录后暂停，Google AI 问题建议在免费版为锁定预览。"
+          "en": "Microsoft Copilot is not tracked (no public answer API); Meta AI is announced as coming soon. Default tracking covers 5 assistants (Gemini is weekly on Starter and optional on Pro/Agency; Grok is optional on paid plans only; Lite uses 3 fixed assistants). The free plan's weekly check pauses after three monthly summary emails with no sign-in (or stops if emails are turned off), and its Google AI question suggestions are a locked preview.",
+          "zh": "不追踪 Microsoft Copilot（无公开回答 API）；Meta AI 标注为即将支持。默认追踪覆盖 5 个助手（Gemini 在 Starter 为周检、在 Pro 与 Agency 为可选；Grok 仅付费套餐可选；Lite 固定为 3 个助手）。免费套餐的每周检查在连续三封月度摘要邮件未登录后暂停（关闭摘要邮件亦停止），Google AI 问题建议在免费与 Lite 版为锁定预览。"
         },
         "summary": {
-          "en": "No Copilot tracking; Grok paid-only; free monthly check pauses without sign-in.",
-          "zh": "不追踪 Copilot；Grok 仅付费可选；免费版不登录会暂停月检。"
+          "en": "No Copilot; Gemini/Grok optional on Pro/Agency; free weekly check pauses without sign-in.",
+          "zh": "不追踪 Copilot；Pro/Agency 上 Gemini/Grok 可选；免费版不登录会暂停周检。"
         },
         "sourceUrls": [
           "https://promvia.app/pricing",
           "https://promvia.app/"
         ],
-        "verifiedAt": "2026-11-16"
+        "verifiedAt": "2026-12-02"
       },
       {
         "description": {
-          "en": "Automatic and self-started checks share a monthly allowance (about 196 checks on Starter, 891 on Pro, 2,196 on Agency); at least 80/20/19 self-started full checks per month respectively. AI-referred traffic reporting requires installing the tracking code, and paid plans are sold to businesses and professionals, not private consumers.",
-          "zh": "自动与手动检查共享每月额度（Starter 约 196 次、Pro 约 891 次、Agency 约 2,196 次），其中每月至少可手动发起 80/20/19 次完整检查。AI 引荐流量报告需安装跟踪代码；付费套餐面向企业与专业人士销售，不面向个人消费者。"
+          "en": "Automatic and self-started checks share a monthly allowance (about 126 checks on Lite's 3 fixed engines, 278 on Starter, 939 on Pro, 2,317 on Agency on 5 default assistants); at least 51/75/100/218 self-started checks per month respectively. AI-referred traffic reporting requires installing the tracking code, and paid plans and one-time reports are sold to businesses and professionals, not private consumers.",
+          "zh": "自动与手动检查共享每月额度（Lite 按 3 个固定引擎约 126 次，Starter、Pro、Agency 按 5 个默认助手分别约 278、939、2,317 次），其中每月至少可手动发起 51/75/100/218 次检查。AI 引荐流量报告需安装跟踪代码；付费套餐与单次报告仅面向企业与专业人士销售，不面向个人消费者。"
         },
         "summary": {
           "en": "Shared monthly check allowance; traffic tracking needs a code snippet; B2B only.",
@@ -13035,19 +13063,19 @@
           "https://promvia.app/pricing",
           "https://promvia.app/"
         ],
-        "verifiedAt": "2026-11-16"
+        "verifiedAt": "2026-12-02"
       }
     ],
     "selectionNotes": [
       {
         "description": {
-          "en": "Pick the tier by check cadence and coverage: Free suits a first look with one site and Perplexity-only follow-up; Starter fits weekly monitoring of 25 questions on three assistants; Pro adds daily checks on four assistants plus content plans and drafts for up to 5 sites; Agency adds white-label client reports for up to 15 sites. Fewer or cheaper assistants trade engine coverage for up to three times the question count.",
-          "zh": "按检查频率与覆盖选套餐：免费版适合单站点初探，后续仅 Perplexity 复查；Starter 适合三个助手上 25 个问题的周度监测；Pro 增加四个助手每日检查及内容计划与草稿，最多 5 个站点；Agency 增加白标客户报告，最多 15 个站点。选择更少或更便宜的助手可用引擎覆盖换取最多三倍的问题数量。"
+          "en": "Pick the tier by check cadence and coverage: the €9 one-time report tests 15 questions on 6 engines; Free suits a first look with 5 questions and weekly Perplexity follow-up; Lite (€19/mo) tracks 15 questions weekly on 3 fixed engines; Starter (€49/mo) covers 25 questions across 3 weekly engines plus 5 default engines on manual checks; Pro (€199/mo) adds daily checks on Perplexity, AI Overviews and AI Mode with weekly deep checks on ChatGPT and Claude plus content drafts for 5 sites; Agency (€499/mo) adds white-label reports for 15 sites. Fewer or cheaper assistants trade coverage for up to three times the question count.",
+          "zh": "按检查频率与覆盖选方案：9 欧元单次报告可在 6 引擎测试 15 个问题；免费版适合单站点 5 问题初探，后续由 Perplexity 每周复查；Lite（19 欧元/月）固定 3 引擎周检 15 问题；Starter（49 欧元/月）支持 3 引擎周检 25 问题及手动 5 默认引擎检查；Pro（199 欧元/月）增加 Perplexity、AI Overviews 与 AI Mode 日检、ChatGPT 与 Claude 周度深度检查及内容草稿（最多 5 站点）；Agency（499 欧元/月）增加白标客户报告（最多 15 站点）。选择更少或更便宜的助手可用引擎覆盖换取最多三倍的问题数量。"
         },
         "sourceUrls": [
           "https://promvia.app/pricing"
         ],
-        "verifiedAt": "2026-11-16"
+        "verifiedAt": "2026-12-02"
       }
     ]
   },
@@ -45097,6 +45125,288 @@
     "verifiedAt": "2026-12-01",
     "status": "published",
     "featuredOrder": 236,
+    "sponsored": false
+  },
+  {
+    "slug": "operato-ai",
+    "name": "Operato AI",
+    "category": "ai-visibility",
+    "website": "https://operato-ai.com",
+    "logo": null,
+    "description": {
+      "en": "Weekly AI visibility tracking across ChatGPT, Gemini, Perplexity, Claude and Google AI answers with competitor ranking, cited sources, readiness checks and optional weekly article drafts.",
+      "zh": "每周监测品牌在 ChatGPT、Gemini、Perplexity、Claude 与 Google AI 回答中的曝光表现，提供竞品排名、引用来源、网站就绪度检查及可选周更文章草稿。"
+    },
+    "tags": {
+      "en": [
+        "Brand monitoring",
+        "Share of voice",
+        "AI readiness"
+      ],
+      "zh": [
+        "品牌监测",
+        "声量份额",
+        "AI 就绪度"
+      ]
+    },
+    "features": {
+      "en": [
+        "Weekly tracking of buyer questions across Google AI Overviews, Google AI Mode, Gemini and Perplexity (plus ChatGPT and Claude on Mini/Starter or as Solo add-ons), segmented by target country.",
+        "Side-by-side competitor visibility ranking, full raw AI answers with brand highlighting, and cited source pages with mention counts.",
+        "Free one-time AI Readiness Score (0–100) checking AI crawler access, page readability and structured data, with downloadable robots.txt and llms.txt fix files.",
+        "Optional My writer agent drafting one article a week for lost buyer questions, pushed as drafts to WordPress or Webflow and paired with read-only Google Search Console indexing metrics.",
+        "One-line cookie-less AI referral visit counter, read-only Claude connector for stored account results, and ChatGPT Ads spend, click and conversion tracking."
+      ],
+      "zh": [
+        "按目标国家/地区每周追踪买家问题在 Google AI Overviews、Google AI Mode、Gemini 与 Perplexity 中的表现（Mini 与 Starter 含 ChatGPT 与 Claude，Solo 可按月加购）。",
+        "提供竞品并排可见度排名、高亮品牌的完整原始 AI 回答，以及被引用来源网站和具体页面的出现次数统计。",
+        "提供免注册单次 AI 就绪度评分（0–100 分），检测 AI 爬虫权限、页面可读性与结构化数据，并可下载现成 robots.txt 与 llms.txt 修复文件。",
+        "可选 My writer agent 每周针对竞品胜出的买家问题撰写一篇草稿，支持发送至 WordPress 或 Webflow，并可连接只读 Google Search Console 查看收录与点击。",
+        "支持一行无 Cookie 的 AI 引荐访客统计代码、只读 Claude 账户数据连接器，以及 ChatGPT Ads 花费、点击与转化数据追踪。"
+      ]
+    },
+    "audience": {
+      "en": "Small and medium businesses, online shops and local service companies selling in English or French markets that want weekly AI answer monitoring and guided fixes.",
+      "zh": "面向英语或法语市场、希望以周度节奏监测 AI 回答曝光并按清单推进修复的中小企业、电商与本地服务商家。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Track non-branded buyer questions every week by country to monitor whether AI assistants name your brand or competitors, inspect raw answers and receive weekly email summaries.",
+          "zh": "按目标国家/地区每周追踪非品牌买家问题，查看各 AI 助手是否提及自身或竞品、调阅原始回答并接收每周邮件摘要。"
+        },
+        "summary": {
+          "en": "Weekly country-level buyer-question tracking with competitor rank and email reports.",
+          "zh": "按国家每周追踪买家问题、竞品排名与邮件周报。"
+        },
+        "sourceUrls": [
+          "https://operato-ai.com/",
+          "https://operato-ai.com/product",
+          "https://operato-ai.com/pricing"
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      {
+        "description": {
+          "en": "Identify which review sites, directories, forums and articles AI assistants cite when answering category prompts, alongside a prioritized action checklist and downloadable robots.txt or llms.txt files.",
+          "zh": "定位 AI 助手回答行业问题时依赖的评价站、目录、论坛与文章页面，并获取按优先级排列的修复清单及可下载的 robots.txt、llms.txt 文件。"
+        },
+        "summary": {
+          "en": "Surface cited third-party sources and prioritized technical or listing fixes.",
+          "zh": "排查被引第三方来源并按清单实施技术与收录修复。"
+        },
+        "sourceUrls": [
+          "https://operato-ai.com/product",
+          "https://operato-ai.com/ai-visibility-checker"
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      {
+        "description": {
+          "en": "Draft one weekly article targeting a question where competitors appear instead of you, send it to WordPress or Webflow as an unpublished draft and track Google Search Console indexing and AI referral visits.",
+          "zh": "针对竞品被推荐而自身缺席的问题每周生成一篇未发布草稿推送至 WordPress 或 Webflow，并结合 Google Search Console 收录数据与 AI 引荐访客统计验证成效。"
+        },
+        "summary": {
+          "en": "Draft weekly gap articles to WordPress or Webflow and track GSC and AI visits.",
+          "zh": "每周生成竞品缺口草稿至 WordPress 或 Webflow 并追踪收录与 AI 来访。"
+        },
+        "sourceUrls": [
+          "https://operato-ai.com/product",
+          "https://operato-ai.com/integrations"
+        ],
+        "verifiedAt": "2026-12-02"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Solo: $9/month (month-to-month, USD, no annual contract) for 1 brand, 10 tracked questions, 1 seat and 4 AI assistants (Google AI Overviews, Google AI Mode, Gemini, Perplexity), with weekly scans, competitor analysis, cited sources, AI readiness check and AI referral counter. Free trial is available on Solo once per person and requires a payment card; add-ons cost +$10/month each for ChatGPT, Claude and My writer agent (1 article/week).",
+          "zh": "Solo：每月 9 美元（按月计费、无长期合约，美元计价），含 1 个品牌、10 个追踪问题、1 个团队席位与 4 个 AI 助手（Google AI Overviews、Google AI Mode、Gemini、Perplexity），提供周度扫描、竞品分析、引用来源、AI 就绪度检查与 AI 引荐访客统计。支持单人限一次的免费试用（需绑定支付卡）；ChatGPT、Claude 与 My writer agent（每周 1 篇）各可按每月 10 美元加购。"
+        },
+        "summary": {
+          "en": "Solo $9/mo (USD, monthly): 1 brand, 10 questions, 4 engines; ChatGPT/Claude/writer +$10/mo each; card trial.",
+          "zh": "Solo 每月 9 美元（月付）：1 品牌、10 问题、4 引擎；ChatGPT/Claude/写作代理各 +10 美元/月；绑卡试用。"
+        },
+        "sourceUrls": [
+          "https://operato-ai.com/pricing",
+          "https://operato-ai.com/terms"
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      {
+        "description": {
+          "en": "Mini: $39/month (month-to-month, USD) for 1 brand, 20 tracked questions, 1 seat and all 6 AI assistants (adds ChatGPT and Claude), without free trial. My writer agent (1 article/week) is optional at +$10/month.",
+          "zh": "Mini：每月 39 美元（按月计费，美元计价），含 1 个品牌、20 个追踪问题、1 个席位与全部 6 个 AI 助手（纳入 ChatGPT 与 Claude），不含免费试用；可选加购 My writer agent（每周 1 篇，每月 10 美元）。"
+        },
+        "summary": {
+          "en": "Mini $39/mo (USD, monthly): 1 brand, 20 questions, all 6 engines, no trial; writer +$10/mo.",
+          "zh": "Mini 每月 39 美元（月付）：1 品牌、20 问题、全 6 引擎，无试用；写作代理 +10 美元/月。"
+        },
+        "sourceUrls": [
+          "https://operato-ai.com/pricing"
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      {
+        "description": {
+          "en": "Starter: $99/month (month-to-month, USD; pricing page shows 50% off the first month promotion before list price resumes) for 1 brand, 50 tracked questions, unlimited team seats, all 6 AI assistants, 1 extra scan per month and My writer agent (1 article/week) included, without free trial.",
+          "zh": "Starter：每月 99 美元（按月计费，美元计价；定价页标注首月半价促销，期满后按原价续订），含 1 个品牌、50 个追踪问题、不限团队席位、全部 6 个 AI 助手、每月 1 次额外扫描及内置 My writer agent（每周 1 篇），不含免费试用。"
+        },
+        "summary": {
+          "en": "Starter $99/mo (USD, monthly; 50% off 1st month promo): 1 brand, 50 questions, 6 engines, writer, unlimited seats.",
+          "zh": "Starter 每月 99 美元（首月半价促销）：1 品牌、50 问题、全 6 引擎、含写作代理、不限席位。"
+        },
+        "sourceUrls": [
+          "https://operato-ai.com/pricing",
+          "https://operato-ai.com/terms"
+        ],
+        "verifiedAt": "2026-12-02"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Solo ($9/mo) includes only 4 assistants; ChatGPT and Claude cost +$10/month each on Solo. Free trial is offered on Solo only, requires a payment card (auto-converts unless cancelled) and is limited to once per person; the no-account AI Readiness Score is a one-time diagnostic.",
+          "zh": "Solo（9 美元/月）仅含 4 个助手，ChatGPT 与 Claude 需各加 10 美元/月。免费试用仅限 Solo 套餐且需绑定支付卡（到期未取消将自动扣费），每人限一次；免登录 AI 就绪度评分为单次诊断。"
+        },
+        "summary": {
+          "en": "Solo excludes ChatGPT/Claude (+$10/mo each); trial on Solo only with payment card.",
+          "zh": "Solo 不含 ChatGPT/Claude（各 +10 美元/月）；仅 Solo 含绑卡试用。"
+        },
+        "sourceUrls": [
+          "https://operato-ai.com/pricing",
+          "https://operato-ai.com/terms"
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      {
+        "description": {
+          "en": "Weekly visibility scores come from one sampled answer per question and assistant each week (directional over multi-week trends), and Microsoft Copilot is not tracked due to no official answer API. Google AI Overviews and AI Mode are read from country search results via DataForSEO, and tracked questions are shared across selected countries.",
+          "zh": "每周可见度评分基于每题每助手单次采样回答（适合多周趋势参考），因缺乏官方公开回答接口而不追踪 Microsoft Copilot。Google AI Overviews 与 AI Mode 经 DataForSEO 读取指定国家搜索结果页，所追踪问题在所选国家/地区间共享额度。"
+        },
+        "summary": {
+          "en": "One weekly sample per engine/question; no Copilot tracking; questions shared across countries.",
+          "zh": "每周每题每引擎采样 1 次；不追踪 Copilot；跨国共享问题额度。"
+        },
+        "sourceUrls": [
+          "https://operato-ai.com/",
+          "https://operato-ai.com/pricing",
+          "https://operato-ai.com/privacy"
+        ],
+        "verifiedAt": "2026-12-02"
+      },
+      {
+        "description": {
+          "en": "All plans are limited to 1 brand with weekly refresh (Starter adds 1 extra scan/month, no daily monitoring). Automated draft publishing supports WordPress and Webflow only (Shopify, Wix, GitHub and HubSpot are coming soon); the AI referral counter excludes Google AI answers (counted as Google Search), the Claude connector is read-only, and account data is retained 400 days after subscription ends unless deletion is requested.",
+          "zh": "所有套餐均限 1 个品牌且为周度刷新（Starter 每月多 1 次额外扫描，无每日监测）。文章草稿推送仅支持 WordPress 与 Webflow（Shopify、Wix、GitHub、HubSpot 标注即将上线）；AI 引荐计数器不含 Google AI 搜索来访（归入 Google 搜索），Claude 连接器为只读，退订后账户数据默认保留 400 天（可申请提前删除）。"
+        },
+        "summary": {
+          "en": "1 brand/weekly cadence only; drafts limited to WordPress/Webflow; 400-day post-cancel retention.",
+          "zh": "限 1 品牌周检；仅支持推送 WordPress/Webflow；退订后数据默认保留 400 天。"
+        },
+        "sourceUrls": [
+          "https://operato-ai.com/pricing",
+          "https://operato-ai.com/product",
+          "https://operato-ai.com/integrations",
+          "https://operato-ai.com/privacy"
+        ],
+        "verifiedAt": "2026-12-02"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Both Operato AI and Promvia AI monitor ChatGPT, Gemini, Perplexity, Claude and Google AI answers with readiness checks, drafting and AI visit snippets: Operato AI offers a lower paid entry at $9/mo (Solo, 4 engines, 10 questions) and $39/mo (Mini, 6 engines, 20 questions) month-to-month plus WordPress/Webflow drafts and ChatGPT Ads tracking, but runs weekly scans with 1 brand per plan and a card-required trial; Promvia AI offers a permanent Free tier (5 questions, weekly Perplexity), €19/mo Lite (3 fixed engines) and daily checks on Pro/Agency (€199/€499/mo, 5/15 sites) with GitHub PR/Cloudflare fixes and an API/MCP server.",
+          "zh": "Operato AI 与 Promvia AI 均覆盖 ChatGPT、Gemini、Perplexity、Claude 与 Google AI 回答并配备就绪度检查、内容草稿与 AI 来访统计：Operato AI 入门门槛更低（Solo 每月 9 美元测 4 引擎 10 题，Mini 每月 39 美元测全 6 引擎 20 题，按月付无年约），支持 WordPress/Webflow 推送及 ChatGPT Ads 投放追踪，但全系限 1 品牌周检且试用需绑卡；Promvia AI 则提供长期免费版（5 题，后续 Perplexity 周检）、19 欧元/月 Lite（3 固定引擎）及 Pro/Agency 日检（199/499 欧元/月，5/15 站点）并含 GitHub PR/Cloudflare 修复与 API/MCP。"
+        },
+        "alternativeSlug": "promvia-ai",
+        "sourceUrls": [
+          "https://operato-ai.com/pricing",
+          "https://operato-ai.com/product",
+          "https://operato-ai.com/integrations",
+          "https://promvia.app/",
+          "https://promvia.app/pricing"
+        ],
+        "verifiedAt": "2026-12-02"
+      }
+    ],
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity",
+      "Claude",
+      "Google AI Overviews",
+      "Google AI Mode"
+    ],
+    "pricing": "Paid",
+    "sources": [
+      {
+        "label": {
+          "en": "Operato AI homepage and FAQ",
+          "zh": "Operato AI 官方首页与常见问题"
+        },
+        "url": "https://operato-ai.com/"
+      },
+      {
+        "label": {
+          "en": "Operato AI product overview",
+          "zh": "Operato AI 产品功能介绍"
+        },
+        "url": "https://operato-ai.com/product"
+      },
+      {
+        "label": {
+          "en": "Operato AI plans and pricing",
+          "zh": "Operato AI 套餐与定价"
+        },
+        "url": "https://operato-ai.com/pricing"
+      },
+      {
+        "label": {
+          "en": "Operato AI integrations",
+          "zh": "Operato AI CMS 集成说明"
+        },
+        "url": "https://operato-ai.com/integrations"
+      },
+      {
+        "label": {
+          "en": "Operato AI free AI visibility checker",
+          "zh": "Operato AI 免费就绪度检查器"
+        },
+        "url": "https://operato-ai.com/ai-visibility-checker"
+      },
+      {
+        "label": {
+          "en": "Operato AI Terms of Service",
+          "zh": "Operato AI 服务条款"
+        },
+        "url": "https://operato-ai.com/terms"
+      },
+      {
+        "label": {
+          "en": "Operato AI Privacy Policy",
+          "zh": "Operato AI 隐私政策"
+        },
+        "url": "https://operato-ai.com/privacy"
+      },
+      {
+        "label": {
+          "en": "Promvia AI homepage comparison evidence",
+          "zh": "Promvia AI 首页选型比较依据"
+        },
+        "url": "https://promvia.app/"
+      },
+      {
+        "label": {
+          "en": "Promvia AI pricing comparison evidence",
+          "zh": "Promvia AI 定价选型比较依据"
+        },
+        "url": "https://promvia.app/pricing"
+      }
+    ],
+    "verifiedAt": "2026-12-02",
+    "status": "published",
+    "featuredOrder": 237,
     "sponsored": false
   }
 ]
