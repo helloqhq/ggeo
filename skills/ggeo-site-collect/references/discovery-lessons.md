@@ -29,8 +29,8 @@
 ### D-01 优先复核上轮遗留候选，泛词查询易饱和
 - 症状／观察：8 分类的泛词定向查询（prompts/competitors/citations/ai-traffic/content-geo）多返回已收录工具；本轮真正合格候选主要来自上轮遗留候选复核（Gracker、xSeek）与榜单/博客线索及中文检索。
 - 原因：通用「best GEO tools」类查询被既有头部产品占满，新合格产品更多藏在垂直场景词、榜单与上一轮未完成核验的候选里。
-- 策略调整：每轮先复核上轮记录中「暂缓/下轮候选」清单；用垂直/场景词（如 cybersecurity、local business、free GEO audit、backlink agent）与中文查询扩展，而非原样重复泛词；连续两批扩展无新合格候选即按方法结束，不以无关站点补数。第二轮中文查询（豆包/DeepSeek 品牌监测）贡献 4 条合格中的 2 条，国内平台监测方向值得每轮保留至少一条中文查询；引用日志/AI 爬虫方向两轮均只出暂缓或免费单点工具。第三轮泛词查询继续被已收录工具占满，新增合格候选多数来自上一轮遗留（Qvery、Hall、Cheers）与竞品博客清单，中文泛词本轮无新增。第四轮合格候选仍全部来自垂直词（free GEO audit suite、local business AI visibility、share of voice 竞品追踪）、上轮遗留复核（Raccoon AI、透镜GEO）与榜单线索，泛词未做；免费审计套件词一次带出一批候选，适合下轮复用。第五轮泛词仍主要返回文章或已收录产品，新增主要来自具体产品名查询和 audit/local、citation/traffic 分组核验；下轮继续优先垂直词与具体候选复核。第六轮三条泛词继续承担扩面作用，合格新增主要来自具体产品名、官网条款定向查询和子代理线索复核；达到 6 个后停止，未以无关产品补数。第七轮三条泛词与中文查询仍主要承担扩面，7 个新增来自遗留候选、免费/固定范围审计、具体产品名和并行子代理的本地 GEO／AI 流量线索；Needle 搜索服务报错后保持未核验，未凭记忆补录。2026-11-28 轮四条泛词与中文查询继续承担扩面，6 个新增主要来自 API 计费、AI 爬虫日志、本地 GEO 行动清单、免费单页审计与具体产品名复核；达到 6 个后停止，Salience 因核心保留期冲突暂缓。2026-12-01 轮聚焦 prompts/local-geo/citations/content-geo/competitors 缺口垂直词与搜索引文线索，取得 8 个主体清晰且证据完整的新增后停止，Salience 保留期冲突未消解维持暂缓。2026-12-03 轮结合垂直场景检索与 GitHub `awesome-geo`/`awesome-open-geo` 精选列表补充 15 个工具（含 8 个商业 SaaS、1 个混合插件与 6 个开源项目）。
-- 记录：首次 2026-11-17 · 最近 2026-12-03 · 命中 10 次 · [搜集记录](../../../docs/research/2026-12-03-geo-sites.md)
+- 策略调整：每轮先复核上轮记录中「暂缓/下轮候选」清单；用垂直/场景词（如 cybersecurity、local business、free GEO audit、backlink agent）与中文查询扩展，而非原样重复泛词；连续两批扩展无新合格候选即按方法结束，不以无关站点补数。第二轮中文查询（豆包/DeepSeek 品牌监测）贡献 4 条合格中的 2 条，国内平台监测方向值得每轮保留至少一条中文查询；引用日志/AI 爬虫方向两轮均只出暂缓或免费单点工具。第三轮泛词查询继续被已收录工具占满，新增合格候选多数来自上一轮遗留（Qvery、Hall、Cheers）与竞品博客清单，中文泛词本轮无新增。第四轮合格候选仍全部来自垂直词（free GEO audit suite、local business AI visibility、share of voice 竞品追踪）、上轮遗留复核（Raccoon AI、透镜GEO）与榜单线索，泛词未做；免费审计套件词一次带出一批候选，适合下轮复用。第五轮泛词仍主要返回文章或已收录产品，新增主要来自具体产品名查询和 audit/local、citation/traffic 分组核验；下轮继续优先垂直词与具体候选复核。第六轮三条泛词继续承担扩面作用，合格新增主要来自具体产品名、官网条款定向查询和子代理线索复核；达到 6 个后停止，未以无关产品补数。第七轮三条泛词与中文查询仍主要承担扩面，7 个新增来自遗留候选、免费/固定范围审计、具体产品名和并行子代理的本地 GEO／AI 流量线索；Needle 搜索服务报错后保持未核验，未凭记忆补录。2026-11-28 轮四条泛词与中文查询继续承担扩面，6 个新增主要来自 API 计费、AI 爬虫日志、本地 GEO 行动清单、免费单页审计与具体产品名复核；达到 6 个后停止，Salience 因核心保留期冲突暂缓。2026-12-01 轮聚焦 prompts/local-geo/citations/content-geo/competitors 缺口垂直词与搜索引文线索，取得 8 个主体清晰且证据完整的新增后停止，Salience 保留期冲突未消解维持暂缓。2026-12-03 轮结合垂直场景检索与 GitHub `awesome-geo`/`awesome-open-geo` 精选列表补充 15 个工具（含 8 个商业 SaaS、1 个混合插件与 6 个开源项目）。2026-12-04 轮延续缺口分类垂直检索、上轮备用/暂缓复核（Alhena、Meteoria、Searchstack、NGINX Markdown for Agents）及 `RankSpotAI/awesome-geo-tools` 线索，在 `local-geo`、`prompts`、`competitors`、`citations`、`content-geo`、`geo-audit` 与 `ai-traffic` 七个分类新增 15 个工具。
+- 记录：首次 2026-11-17 · 最近 2026-12-04 · 命中 11 次 · [搜集记录](../../../docs/research/2026-12-04-geo-sites.md)
 
 ### D-02 子产品收录看独立产品页+独立定价+清晰 GEO 核心
 - 症状／观察：Leapd Alex 有独立产品页与定价但母体是通用 AI 业务构建器；AI Rank Lab 是营销全家桶（GEO 仅一模块、INR-only 扣款）；SEOmator GEO Audit 是边界清晰的独立免费子工具。
@@ -52,8 +52,8 @@
 ### D-05 法律页缺失、模板化或无主体的候选先暂缓
 - 症状／观察：Sellm 产品与定价真实但 /terms、/privacy 渲染为 404；TopCited 条款为通用模板、无公司主体、联系邮箱在另一域名；新榜智汇主体清晰但仅「申请演示」且未找到产品法律页。
 - 原因：缺少可追溯的运营主体或条款时，无法完成风险筛选；与 SatelliteAI 先例一致。
-- 策略调整：产品功能与定价真实但法律页/主体缺失或模板化时记「暂缓（下轮候选）」并写明缺口，下轮优先复核；主体清晰、仅隐私政策为集团共用（如搜极星）时可收录并把缺口写入 limitations。第三轮新增两类同型缺口：Guzu 页脚法律链接指向 `#`，ZeroRank 条款有加州管辖但全文无运营主体名称，Raccoon AI 只有集团法律页——均按暂缓处理。第四轮细化为两条分支：运营主体可追溯而条款正文模板化/缺失时，看实体证据强度——GeoRankNow（about 有公司名+CIN 但法律页只返回首页外壳）维持暂缓；透镜GEO（无独立法律页但页脚 ICP 备案主体明确）与 Raccoon AI（集团法律页+产品专属定价页补齐）按搜极星先例收录并把缺口写入 limitations；Siftly（terms 缺失且无注册主体，仅 YC 背景与具名创始人）暂缓。第四轮复核确认 Guzu、ZeroRank 缺口未消除，维持暂缓。第五轮 iGEO 只找到 Developer Terms，BrandVisibility.ai 无清晰法律主体，GeoRankNow 法律页仍为首页外壳，Orbator 缺主体与管辖地，Mettle 条款无主体且隐私仍称 private beta，均维持暂缓。本轮进一步区分：Lumina 的运营个人、imprint 与隐私足够追溯，且明确无商业意图，缺独立 ToS 可披露后收录；ToolsPivot 无法律公司名/运营地址且站点质量信号异常，维持暂缓；Juma 的父条款没有清楚覆盖免费免注册子产品，不能仅凭集团条款放行。2026-12-01 轮命中更多同型缺陷：Xtrusio 隐私页残留 `[your registered legal entity and address]` 占位符，LocalHQ 条款保留 WordPress 主题模板（`provided by (“Company”)`），Bloomiro、Attrifast、Slynnk、WhyIQ、Searcherries、Mentionova 仅写“where X operates”而缺具体注册公司名与注册地，均按暂缓处理。2026-12-03 轮按 D-05 暂缓缺注册实体或法域的 `AEOVisor`、`AEOProof`、`Forzeo`、`Meev`、`Peak Answer`、`LLMAudit` 及 `/terms` 404 的 `Alhena`；而 `Localo` 条款实际位于 `/regulations`（`LOCALO sp. z o.o.`），核实页脚实际链接后通过收录。
-- 记录：首次 2026-11-18 · 最近 2026-12-03 · 命中 12 次 · [搜集记录](../../../docs/research/2026-12-03-geo-sites.md)
+- 策略调整：产品功能与定价真实但法律页/主体缺失或模板化时记「暂缓（下轮候选）」并写明缺口，下轮优先复核；主体清晰、仅隐私政策为集团共用（如搜极星）时可收录并把缺口写入 limitations。第三轮新增两类同型缺口：Guzu 页脚法律链接指向 `#`，ZeroRank 条款有加州管辖但全文无运营主体名称，Raccoon AI 只有集团法律页——均按暂缓处理。第四轮细化为两条分支：运营主体可追溯而条款正文模板化/缺失时，看实体证据强度——GeoRankNow（about 有公司名+CIN 但法律页只返回首页外壳）维持暂缓；透镜GEO（无独立法律页但页脚 ICP 备案主体明确）与 Raccoon AI（集团法律页+产品专属定价页补齐）按搜极星先例收录并把缺口写入 limitations；Siftly（terms 缺失且无注册主体，仅 YC 背景与具名创始人）暂缓。第四轮复核确认 Guzu、ZeroRank 缺口未消除，维持暂缓。第五轮 iGEO 只找到 Developer Terms，BrandVisibility.ai 无清晰法律主体，GeoRankNow 法律页仍为首页外壳，Orbator 缺主体与管辖地，Mettle 条款无主体且隐私仍称 private beta，均维持暂缓。本轮进一步区分：Lumina 的运营个人、imprint 与隐私足够追溯，且明确无商业意图，缺独立 ToS 可披露后收录；ToolsPivot 无法律公司名/运营地址且站点质量信号异常，维持暂缓；Juma 的父条款没有清楚覆盖免费免注册子产品，不能仅凭集团条款放行。2026-12-01 轮命中更多同型缺陷：Xtrusio 隐私页残留 `[your registered legal entity and address]` 占位符，LocalHQ 条款保留 WordPress 主题模板（`provided by (“Company”)`），Bloomiro、Attrifast、Slynnk、WhyIQ、Searcherries、Mentionova 仅写“where X operates”而缺具体注册公司名与注册地，均按暂缓处理。2026-12-03 轮按 D-05 暂缓缺注册实体或法域的 `AEOVisor`、`AEOProof`、`Forzeo`、`Meev`、`Peak Answer`、`LLMAudit` 及 `/terms` 404 的 `Alhena`；而 `Localo` 条款实际位于 `/regulations`（`LOCALO sp. z o.o.`），核实页脚实际链接后通过收录。2026-12-04 轮复核 `Alhena` 页脚确认服务条款位于 `/tos`（`Helix3 Labs, Inc.`）而非 404 的 `/terms`，解除暂缓并收录；同时暂缓缺少注册实体或法域的 `llms-txt.io`、`GrowRanko`、`GEO Checker` 及存在模板化且加州法域与布拉格仲裁冲突的 `RankSpot`；`GeoStars` 服务条款位于应用子域 `app.geostars.com/agb?lang=en`，核验主体 `Suchhelden GmbH` 后通过收录。
+- 记录：首次 2026-11-18 · 最近 2026-12-04 · 命中 13 次 · [搜集记录](../../../docs/research/2026-12-04-geo-sites.md)
 
 ### D-06 已被收购或仅剩等待名单的遗留候选直接结清
 - 症状／观察：上一轮遗留候选 Hall（usehall.com）首页公告「Hall is now part of Tracksuit」（2026-07-21），只剩等待名单，无独立可购产品；Cheers 以人工代运营为主，FAQ 明说不适合只想买软件的团队。
@@ -64,8 +64,8 @@
 ### D-07 竞品厂商的对比/清单文章是稳定线索源，但只取名称
 - 症状／观察：本轮合格候选里多数先从厂商博客进入视野：3RD 的对比清单指向 Qvery、GEO 工具盘点指向 Guzu；Raccoon AI 的「Best AI Search Competitive Analysis Tools」与「Best AI Visibility Tools for Local Businesses」带来 SEOcrawl、ZeroRank、Elmo；Cheers 的行业文章带来 Limy 线索。
 - 原因：厂商为做对比页与 SEO 会系统盘点同类产品，覆盖比单次搜索结果更广；但这些文章的排名、功能描述与价格常偏向作者自身或已过时。
-- 策略调整：把此类文章当作候选名称来源，逐条回官网核验产品页、定价、法律页与主体；文章里的排名、优缺点与金额一律不采信。WebFetch 被截断或失败时改用 ego-browser 读原页或本地保存源（部分站点用 curl 完整 Chrome UA，见共享经验库 L-07）。第四轮 LLM Pulse 与 Cognizo 两篇文章带来的名字多数已收录（Trakkr、AIclicks、Conductor、Peec AI），仅 Genmark 为新合格候选——拿到名单先按 L-15 机械查重，再决定哪些值得核验。2026-12-03 轮复用 `trakkr-aisearch/awesome-geo`、`cloudapp-dev/awesome-open-geo` 与 `deeflect/awesome-geo` 批量提取工具清单并全量机械查重后，逐项核验官网/GitHub LICENSE 完成收录（如 `dualmark.dev` 对爬虫 403 时采用完整开源 GitHub 仓库入口）。
-- 记录：首次 2026-11-18 · 最近 2026-12-03 · 命中 3 次 · [搜集记录](../../../docs/research/2026-12-03-geo-sites.md)
+- 策略调整：把此类文章当作候选名称来源，逐条回官网核验产品页、定价、法律页与主体；文章里的排名、优缺点与金额一律不采信。WebFetch 被截断或失败时改用 ego-browser 读原页或本地保存源（部分站点用 curl 完整 Chrome UA，见共享经验库 L-07）。第四轮 LLM Pulse 与 Cognizo 两篇文章带来的名字多数已收录（Trakkr、AIclicks、Conductor、Peec AI），仅 Genmark 为新合格候选——拿到名单先按 L-15 机械查重，再决定哪些值得核验。2026-12-03 轮复用 `trakkr-aisearch/awesome-geo`、`cloudapp-dev/awesome-open-geo` 与 `deeflect/awesome-geo` 批量提取工具清单并全量机械查重后，逐项核验官网/GitHub LICENSE 完成收录（如 `dualmark.dev` 对爬虫 403 时采用完整开源 GitHub 仓库入口）。2026-12-04 轮发现第三方榜单的协议元数据可能过时或失真（如 `RankSpotAI/awesome-geo-tools` 将 `alexpospekhov/searchstack-aeo` 标为 `none`，回源核验仓库 `LICENSE` 实为完整 MIT 协议），所有开源项目必须回源核验仓库实际 `LICENSE` 文件。
+- 记录：首次 2026-11-18 · 最近 2026-12-04 · 命中 4 次 · [搜集记录](../../../docs/research/2026-12-04-geo-sites.md)
 
 ### D-08 核心授权或服务状态冲突暂缓，非核心缺口透明披露
 - 症状／观察：Botric 自助付费产品真实，但条款只授予个人非商业使用，商业使用需书面许可，公开页未提供适用许可；GMBapi 的 API／MCP 可用性、套餐名称和免费档口径互相冲突。Surva 未公开独立退款政策、Maya 未公开 bundle 周期和文章交付周期，但核心产品、主体、能力与主要收费可核验。
@@ -88,11 +88,11 @@
 ### D-11 旧品牌域名重定向与个人登录自动化需二次筛选
 - 症状／观察：`darkvisitors.com` 在静态查重阶段未命中已收录的 `knownagents.com`（`known-agents`），HTTP 探测后才发现其 301 重定向至 Known Agents；开源项目 `OneGlanse` 使用 MIT 协议，但以反检测浏览器（Camoufox）配合用户个人消费端 AI 账号与住宅代理自动跑题。
 - 原因：品牌改名后旧域名常通过 HTTP 重定向保留入口，静态域名比对无法覆盖；开源 MIT 许可不豁免通过个人消费端会话自动化访问第三方平台所带来的服务条款授权边界。
-- 策略调整：初筛阶段对新域名先执行 HTTP 重定向探测，将最终落点 URL 再过一遍 `normalizeWebsite` 查重；对靠个人消费端登录态+代理自动化采集的开源工具与商业工具（如 Finseo）执行同等授权边界筛选，存疑时暂缓。
-- 记录：首次 2026-12-01 · 最近 2026-12-01 · 命中 1 次 · [搜集记录](../../../docs/research/2026-12-01-geo-sites.md)
+- 策略调整：初筛阶段对新域名先执行 HTTP 重定向探测，将最终落点 URL 再过一遍 `normalizeWebsite` 查重；对靠个人消费端登录态+代理自动化采集的开源工具与商业工具（如 Finseo）执行同等授权边界筛选，存疑时暂缓。2026-12-04 轮核查 `GEO Checker`（`geochecker.net`）隐私政策披露其浏览器扩展在嵌板内自动化操作用户已登录的第三方 AI 网页会话并绕过嵌入限制，叠加缺失注册主体信息，继续按本条与 D-05 暂缓。
+- 记录：首次 2026-12-01 · 最近 2026-12-04 · 命中 2 次 · [搜集记录](../../../docs/research/2026-12-04-geo-sites.md)
 
 ### D-12 多区域货币切换与 JSON-LD 多重价格冲突的处置
 - 症状／观察：`Loamly` 静态抓取定价页为 `$29/$89/$199`，浏览器会话切换为 `€29/€89/€199` 而页内估算器仍写 `$89.00/month`，JSON-LD 则保留旧版 `Free $0 / Pro $79 / Business $199`；`Forzeo` 卡片为 `$499/mo` 而 JSON-LD 为 `249`；`Localo` 英文版默认展示黑五七折促销价（原价 `$39/$69`）且条款页引用波兰语含税 PLN 价表。
 - 原因：IP/区域动态切币、未同步更新的结构化数据与限时促销叠加，使静态与真实浏览器的价格表述产生背离。
-- 策略调整：能在浏览器切换后明确区分常规价、促销期限与税费/地域表的（如 `Localo`）如实披露并收录；存在多处币种与套餐金额自相矛盾且单页无法消歧的（如 `Loamly`）先暂缓，记录具体冲突待复核。
-- 记录：首次 2026-12-03 · 最近 2026-12-03 · 命中 1 次 · [搜集记录](../../../docs/research/2026-12-03-geo-sites.md)
+- 策略调整：能在浏览器切换后明确区分常规价、促销期限与税费/地域表的（如 `Localo`）如实披露并收录；存在多处币种与套餐金额自相矛盾且单页无法消歧的（如 `Loamly`）先暂缓，记录具体冲突待复核。2026-12-04 轮复核 `Loamly` 定价页已新增 `From $990` 一次性情报报告，但监测套餐卡片仍标 `€29/€89/€199`、同页估算器仍显示 `GROW, $89.00/month`，币种冲突未消解，维持暂缓。
+- 记录：首次 2026-12-03 · 最近 2026-12-04 · 命中 2 次 · [搜集记录](../../../docs/research/2026-12-04-geo-sites.md)
