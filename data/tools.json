@@ -50724,5 +50724,269 @@
     "status": "published",
     "featuredOrder": 267,
     "sponsored": false
+  },
+  {
+    "slug": "weimpa",
+    "name": "Weimpa",
+    "category": "content-geo",
+    "website": "https://weimpa.com/",
+    "logo": null,
+    "description": {
+      "en": "Custom digital presence and market-intelligence service provider by Weimpa Inc. offering 1000&1 Pages, Markets, Launch, and the Radar URL-structure mapper for search and AI visibility.",
+      "zh": "Weimpa Inc. 提供的定制数字曝光与市场情报服务方案，通过 1000&1 Pages、Markets、Launch 与 Radar URL 结构图谱助力企业在搜索引擎与 AI 平台提升可见性。"
+    },
+    "tags": {
+      "en": [
+        "Managed GEO service",
+        "Content architecture",
+        "Market mapping"
+      ],
+      "zh": [
+        "定制 GEO 服务",
+        "内容架构",
+        "市场图谱"
+      ]
+    },
+    "features": {
+      "en": [
+        "1000&1 Pages turns validated buyer questions and approved company facts into structured discovery pages while reconciling published URLs, sitemaps, and internal links.",
+        "1000&1 Markets builds maintained industry participant directories and ecosystem relationship maps with source dates and inclusion rules (public showcase at demo1001.com).",
+        "1000&1 Launch and Enterprise pilots scope target buyer segments, alternatives, and testable site changes under a signed engagement before broader rollout.",
+        "Includes the standalone 1000&1 Radar web app (free demo up to 1,000 pages/run) to visualize public URL paths from sitemaps and shallow crawls."
+      ],
+      "zh": [
+        "1000&1 Pages 将买家核心问题与经核准的企业事实组织为结构化发现页面，并在上线后核对实际发布的 URL、站点地图与站内导航链接。",
+        "1000&1 Markets 构建可长期维护的行业参与者目录与生态关系图谱，记录来源日期与收录边界（公开示例见 demo1001.com）。",
+        "1000&1 Launch 与企业试点（Enterprise）在全面投入前先围绕目标受众、替代方案与可测试改版制定合同验证范围。",
+        "配套独立在线工具 1000&1 Radar（免费演示每次最多扫描 1,000 页），用于可视化公开站点地图与浅层抓取的 URL 路径结构。"
+      ]
+    },
+    "audience": {
+      "en": "B2B companies, vertical operators, and enterprise teams seeking consultation-led content architecture, living industry directories, and market mapping rather than a self-serve GEO SaaS.",
+      "zh": "需要定制内容架构、行业目录建设与市场图谱规划，而非单纯采购自助 GEO 监测软件的企业团队与垂直行业服务商。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Structure verified answers around buyer questions and business identity using 1000&1 Pages and Knowledge workflows, then verify released URLs, sitemaps, and two-way internal navigation.",
+          "zh": "围绕买家问题与可核验的企业主体信息规划 1000&1 Pages 内容架构，并在上线后核对实际发布的 URL、站点地图与双向内部导航。"
+        },
+        "summary": {
+          "en": "Custom buyer-answer page architecture and live link reconciliation.",
+          "zh": "定制买家问答页面架构与上线内链核对。"
+        },
+        "sourceUrls": [
+          "https://weimpa.com/",
+          "https://weimpa.com/products/pages/",
+          "https://weimpa.com/technology/knowledge/"
+        ],
+        "verifiedAt": "2026-12-06"
+      },
+      {
+        "description": {
+          "en": "Run a Launch market-opportunity assessment or maintain a 1000&1 Market directory organizing industry participants, roles, and dated evidence, paired with Radar URL-graph baselines before and after changes.",
+          "zh": "开展 1000&1 Launch 市场机会评估或维护记录行业参与者、生态角色与日期依据的 1000&1 Market 目录，并结合 Radar 对比改版前后的网站结构基线。"
+        },
+        "summary": {
+          "en": "Launch market validation, living industry directories, and Radar structure baselines.",
+          "zh": "Launch 市场验证、行业目录建设及 Radar 结构基线对比。"
+        },
+        "sourceUrls": [
+          "https://weimpa.com/products/",
+          "https://weimpa.com/products/markets/",
+          "https://weimpa.com/products/launch/",
+          "https://weimpa.com/products/radar/"
+        ],
+        "verifiedAt": "2026-12-06"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Core custom engagements (Pages, Markets, Launch, and Enterprise pilots) have no published rate card and are scoped by consultation and governed by a signed order or contract. Separately, the standalone 1000&1 Radar module offers a Free Demo (up to 1,000 pages/run, no AI interpretation), Early Access Member at $9.99/mo or $99/year, Design Partner at a $499 one-time deposit, and call-scoped Enterprise access.",
+          "zh": "核心定制服务项目（Pages、Markets、Launch 与企业试点）无公开标准价目表，需预约沟通并按签署的订单或合同定制报价与交付范围。独立配套模块 1000&1 Radar 另设免费演示版（单次限 1,000 页、不含 AI 解读）、抢先体验会员 $9.99/月或 $99/年、设计伙伴一次性预付 $499 及预约询价的企业试点。"
+        },
+        "summary": {
+          "en": "Custom contract quotes for Pages/Markets/Launch/Enterprise; Radar separate ($0 demo, $9.99/mo–$499).",
+          "zh": "Pages/Markets/Launch/Enterprise 按合同定制报价；Radar 另计（$0 演示，$9.99/月–$499）。"
+        },
+        "sourceUrls": [
+          "https://weimpa.com/solutions/enterprise/",
+          "https://weimpa.com/legal.html",
+          "https://weimpa.com/products/radar/pricing/"
+        ],
+        "verifiedAt": "2026-12-06"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Operated by Weimpa Inc. (Delaware C-Corp, Dubai operating team) as a consultation- and contract-led service provider rather than a self-serve GEO SaaS; published proof metrics focus on Google Search Console impressions/clicks and HTML link coverage, and Weimpa explicitly disclaims visibility or ranking guarantees.",
+          "zh": "由美国特拉华州 C 类公司 Weimpa Inc.（迪拜运营团队）运营，属于预约咨询与合同交付型服务商而非自助式 GEO SaaS；官网公开案例指标聚焦 Google Search Console 展示量/点击量与 HTML 链接覆盖度，且官方声明不保证曝光或排名结果。"
+        },
+        "summary": {
+          "en": "Consultation/contract-led service, not self-serve GEO SaaS; no ranking or visibility guarantees.",
+          "zh": "咨询与合同交付型服务，非自助 GEO SaaS；不作曝光或排名保证。"
+        },
+        "sourceUrls": [
+          "https://weimpa.com/team.html",
+          "https://weimpa.com/proof/",
+          "https://weimpa.com/legal.html"
+        ],
+        "verifiedAt": "2026-12-06"
+      },
+      {
+        "description": {
+          "en": "The only publicly runnable web tool, 1000&1 Radar, inspects sitemaps, shallow crawls, generic robots.txt, and HTTP 200/304 status to map home/hub/leaf URL paths; it does not automatically monitor AI brand mentions, AI citations, llms.txt, or AI-specific crawler directives (AI citation checks in Weimpa guides use a manual worksheet).",
+          "zh": "唯一可公开在线运行的工具 1000&1 Radar 仅基于站点地图、浅层抓取、通用 robots.txt 与首页 HTTP 200/304 状态绘制首页、枢纽与叶节点路径图，不自动监测 AI 品牌提及、AI 引用、llms.txt 或 AI 爬虫专项指令（指南中的 AI 引用检查采用人工表格方法）。"
+        },
+        "summary": {
+          "en": "Radar maps URL paths only; no automated AI mention, citation, llms.txt, or AI-bot checks.",
+          "zh": "Radar 仅绘制 URL 路径图；不含自动 AI 提及、引用、llms.txt 或 AI 爬虫检测。"
+        },
+        "sourceUrls": [
+          "https://weimpa.com/products/radar/",
+          "https://weimpa.com/products/radar/terms/",
+          "https://weimpa.com/blog/search-visibility/measure-ai-citations/"
+        ],
+        "verifiedAt": "2026-12-06"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Compared with WordLift (which packages automated knowledge-graph building, schema tools, and an early-access AI Visibility Monitor into published Business+ EUR 799/mo billed yearly and custom Enterprise SaaS plans), Weimpa centers on consultation-led page architecture (Pages), maintained industry directories (Markets), and market assessments (Launch) alongside its Radar URL-structure mapper.",
+          "zh": "与将知识图谱构建、Schema 工具与 AI 曝光监测打包在 SaaS 方案中的 WordLift（Business+ 799 欧元/月按年计费及 Enterprise 定制）相比，Weimpa 侧重以人工咨询与合同交付推动页面内容架构（Pages）、行业图谱目录（Markets）和市场验证（Launch），并辅以 Radar 结构映射工具。"
+        },
+        "alternativeSlug": "wordlift",
+        "sourceUrls": [
+          "https://weimpa.com/",
+          "https://weimpa.com/products/",
+          "https://wordlift.io/",
+          "https://wordlift.io/pricing/"
+        ],
+        "verifiedAt": "2026-12-06"
+      }
+    ],
+    "platforms": [],
+    "pricing": "Contact Sales",
+    "sources": [
+      {
+        "label": {
+          "en": "Weimpa homepage",
+          "zh": "Weimpa 官网首页"
+        },
+        "url": "https://weimpa.com/"
+      },
+      {
+        "label": {
+          "en": "Weimpa 1000&1 Products overview",
+          "zh": "Weimpa 1000&1 产品总览"
+        },
+        "url": "https://weimpa.com/products/"
+      },
+      {
+        "label": {
+          "en": "Weimpa 1000&1 Pages",
+          "zh": "Weimpa 1000&1 Pages 方案页"
+        },
+        "url": "https://weimpa.com/products/pages/"
+      },
+      {
+        "label": {
+          "en": "Weimpa 1000&1 Markets",
+          "zh": "Weimpa 1000&1 Markets 方案页"
+        },
+        "url": "https://weimpa.com/products/markets/"
+      },
+      {
+        "label": {
+          "en": "Weimpa 1000&1 Launch",
+          "zh": "Weimpa 1000&1 Launch 评估页"
+        },
+        "url": "https://weimpa.com/products/launch/"
+      },
+      {
+        "label": {
+          "en": "Weimpa 1000&1 Radar overview",
+          "zh": "Weimpa 1000&1 Radar 概览"
+        },
+        "url": "https://weimpa.com/products/radar/"
+      },
+      {
+        "label": {
+          "en": "Weimpa 1000&1 Radar pricing",
+          "zh": "Weimpa 1000&1 Radar 定价"
+        },
+        "url": "https://weimpa.com/products/radar/pricing/"
+      },
+      {
+        "label": {
+          "en": "Weimpa 1000&1 Radar terms",
+          "zh": "Weimpa 1000&1 Radar 术语与边界"
+        },
+        "url": "https://weimpa.com/products/radar/terms/"
+      },
+      {
+        "label": {
+          "en": "Weimpa Knowledge workflow",
+          "zh": "Weimpa Knowledge 架构流程"
+        },
+        "url": "https://weimpa.com/technology/knowledge/"
+      },
+      {
+        "label": {
+          "en": "Weimpa Enterprise pilot",
+          "zh": "Weimpa 企业试点说明"
+        },
+        "url": "https://weimpa.com/solutions/enterprise/"
+      },
+      {
+        "label": {
+          "en": "Weimpa Proof and case metrics",
+          "zh": "Weimpa 公开案例与验证数据"
+        },
+        "url": "https://weimpa.com/proof/"
+      },
+      {
+        "label": {
+          "en": "Weimpa Team and entity info",
+          "zh": "Weimpa 团队与公司主体"
+        },
+        "url": "https://weimpa.com/team.html"
+      },
+      {
+        "label": {
+          "en": "Weimpa Legal and privacy",
+          "zh": "Weimpa 法律声明与隐私条款"
+        },
+        "url": "https://weimpa.com/legal.html"
+      },
+      {
+        "label": {
+          "en": "Weimpa AI citation check worksheet",
+          "zh": "Weimpa AI 引用检查方法指南"
+        },
+        "url": "https://weimpa.com/blog/search-visibility/measure-ai-citations/"
+      },
+      {
+        "label": {
+          "en": "WordLift platform comparison evidence",
+          "zh": "WordLift 官网平台选型比较依据"
+        },
+        "url": "https://wordlift.io/"
+      },
+      {
+        "label": {
+          "en": "WordLift pricing comparison evidence",
+          "zh": "WordLift 定价选型比较依据"
+        },
+        "url": "https://wordlift.io/pricing/"
+      }
+    ],
+    "verifiedAt": "2026-12-06",
+    "status": "published",
+    "featuredOrder": 268,
+    "sponsored": false
   }
 ]

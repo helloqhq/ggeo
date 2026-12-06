@@ -11,7 +11,7 @@
 | `prompts` | `GEO prompt tracking research tools` | `GEO 提示词 监控 研究 工具` | 管理、研究或持续采样业务问题 |
 | `competitors` | `AI search competitor share of voice tools` | `AI 搜索 竞品 声量 对比 工具` | 在相同样本下比较品牌与竞品 |
 | `geo-audit` | `generative engine optimization audit tools` | `GEO 网站 诊断 工具` | 发现影响 AI 抓取、理解或发现的网站问题 |
-| `content-geo` | `GEO AEO content optimization software` | `生成式引擎优化 内容优化 工具` | 有明确 AI 搜索优化用途的内容工作流 |
+| `content-geo` | `GEO AEO content optimization software` | `生成式引擎优化 内容优化 工具` | 有明确 AI 搜索优化用途的内容工作流，或面向 AI 搜索可见性的定制内容架构／市场图谱服务方案 |
 | `ai-traffic` | `AI referral traffic crawler analytics tools` | `AI 来源流量 爬虫 分析 工具` | 测量 AI 来源访问或区分 AI 爬虫行为 |
 | `local-geo` | `local business AI search visibility tools` | `本地企业 AI 搜索曝光 工具` | 支持门店、位置或当地竞品的 AI 曝光分析 |
 
@@ -24,7 +24,7 @@
 每个候选至少保留以下事实及对应的来源 URL，写简短摘要而非整页复制：
 
 - **身份与官网**：产品名称、官方域名、最终跳转地址、是否更名／被并购／已停运。官网与官方文档或官方账号是否互相印证；仿冒域名或仅跳到停放／售域页不通过。
-- **GEO 相关性**：哪项明确能力对应哪一主要分类，证据在功能页、文档还是更新公告；仅宣称“AI 驱动”不通过。
+- **GEO 相关性**：哪项明确能力对应哪一主要分类，证据在功能页、文档还是更新公告；仅宣称“AI 驱动”不通过。若为面向 AI 搜索可见性的定制内容架构／市场图谱服务商，需核验公开方案说明、真实案例或配套辅助工具证据，并在 `tags` 中以 `"Managed GEO service"` / `"定制 GEO 服务"` 标注其服务形态。
 - **录入事实**：功能、支持平台、价格模式及限制。官方资料冲突时优先当前直接说明；无法解决的字段删去未经证实部分或使用约定的 Unknown／空数组，不能由搜索摘要补全。
 - **详情证据**：按 `useCases`、`pricingDetails`、`limitations`、`selectionNotes` 记录具体任务、金额／币种／账期／计费单位、套餐／集成前提及选型取舍。逐条有官方 URL 和事实核验日，URL 同时列在该记录 `sources`；点名比较时核对并保留双方官方依据。价格、场景和限制同时准备完整 description 与简短双语 summary，摘要保留关键账期及限制，不含显示编号或“依据”等前缀。说明是既有证据归纳还是本轮复核，缺口用空数组或有依据的待确认说明，不由搜索摘要推测用途、价格或能力。页面动态价格或地区币种不清时，用真实浏览器核对所选周期和配置；未确认则不录入金额。
 - **运营与风险**：可找到的服务条款、隐私说明、公司／项目维护者与联系渠道；是否存在有证据支持的高风险行为，证据来自哪里。
