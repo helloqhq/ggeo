@@ -52774,5 +52774,1783 @@
     "status": "published",
     "featuredOrder": 278,
     "sponsored": false
+  },
+  {
+    "slug": "clixera",
+    "name": "Clixera Ai",
+    "website": "https://clixera.ca/",
+    "category": "local-geo",
+    "logo": null,
+    "description": {
+      "en": "Local SEO and AI search visibility software for small and multi-location businesses, comparing Google Maps, reviews, listings, and ChatGPT/Gemini/Google AI Overviews mentions against local competitors.",
+      "zh": "面向本地与多门店企业的本地 SEO 及 AI 搜索曝光软件，将 Google 地图、评价、商家列表与 ChatGPT、Gemini、Google AI Overviews 提及率同当地竞品对比并生成优先任务清单。"
+    },
+    "tags": {
+      "en": [
+        "Brand mentions",
+        "Multi-location",
+        "Local SEO"
+      ],
+      "zh": [
+        "品牌提及监测",
+        "多门店本地 GEO",
+        "本地 SEO"
+      ]
+    },
+    "features": {
+      "en": [
+        "Checks whether ChatGPT, Gemini, and Google AI Overviews name a local business alongside classic Maps and listing signals",
+        "Benchmarks visibility gaps against chosen local competitors and converts findings into prioritized Growth Hub tasks",
+        "Offers DIY plans (Business Pro / Pro Plus) as well as done-for-you execution support (Business Pro Max)"
+      ],
+      "zh": [
+        "同步检查 ChatGPT、Gemini 与 Google AI Overviews 是否点名推荐本地商家，并结合地图、商家列表和评价信号分析",
+        "围绕选定本地竞品对比曝光差距，将问题转化为 Growth Hub 中的优先级改进任务",
+        "兼顾自助执行套餐（Business Pro / Pro Plus）与代执行托管套餐（Business Pro Max）"
+      ]
+    },
+    "audience": {
+      "en": "Local service businesses, multi-location brands, agencies, and Business Improvement Areas seeking combined Maps, review, and AI answer gap tracking.",
+      "zh": "需要把地图排名、评价列表与 AI 回答曝光差距整合到同一行动清单的本地服务商、多门店品牌、代理机构及商业促进区。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Run a free baseline analysis asking ChatGPT and Gemini customer-style local questions to see whether your business or local competitors are named, then track follow-up Growth Hub tasks.",
+          "zh": "通过免费分析向 ChatGPT 与 Gemini 模拟买家提问，核对本地商家与竞争对手谁被点名推荐，并在 Growth Hub 中持续跟进整改任务。"
+        },
+        "summary": {
+          "en": "Benchmark local ChatGPT/Gemini mentions against competitors and track Growth Hub fixes.",
+          "zh": "对比本地商家与竞品在 ChatGPT/Gemini 中的推荐情况并跟进整改。"
+        },
+        "sourceUrls": [
+          "https://clixera.ca/pricing",
+          "https://clixera.ca/ai-search-visibility"
+        ],
+        "verifiedAt": "2026-12-08"
+      },
+      {
+        "description": {
+          "en": "Combine Google Business Profile, citation listings, review health, and AIO/GEO citation scores in one workflow, with optional done-for-you execution on Business Pro Max.",
+          "zh": "在同一工作流中统筹 Google 商家资料、目录列表、评价健康度与 AIO/GEO 引用分，并在 Business Pro Max 套餐中选择代执行。"
+        },
+        "summary": {
+          "en": "Unify Maps, reviews, listings, and AIO/GEO scoring with optional managed execution.",
+          "zh": "整合地图、评价、目录列表与 AIO/GEO 评分并支持可选代执行。"
+        },
+        "sourceUrls": [
+          "https://clixera.ca/pricing",
+          "https://clixera.ca/terms"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Free business analysis ($0) plus a 7-day no-card trial via app.clixera.ca/try. Paid plans: Business Pro $39/month ($399/year), Business Pro Plus $79/month ($849/year, adding advanced AIO/GEO citations & scores, 2 team seats, and Google Ads ROAS tracking), and done-for-you Business Pro Max $299/month ($2,990/year); agencies and multi-location plans are quoted via contact. Pricing pages display $ without specifying USD or CAD (Terms cite a CAD $100 liability cap).",
+          "zh": "提供 $0 免费商家分析及 7 天免绑卡试用。付费套餐：Business Pro $39/月（$399/年）；Business Pro Plus $79/月（$849/年，含进阶 AIO/GEO 引用与评分、2 席位及 Google Ads 竞品投放分析）；代执行版 Business Pro Max $299/月（$2,990/年）；代理与多门店方案联系报价。定价页仅标注 $ 未注明 USD 或 CAD（条款责任上限引用 CAD $100）。"
+        },
+        "summary": {
+          "en": "Free check + 7d no-card trial; Pro $39/mo ($399/yr), Plus $79/mo ($849/yr), Max $299/mo ($2,990/yr); $ currency unstated.",
+          "zh": "免费分析+7天免卡试用；Pro $39/月（$399/年）、Plus $79/月、Max $299/月（币种未明）。"
+        },
+        "sourceUrls": [
+          "https://clixera.ca/pricing",
+          "https://clixera.ca/terms"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Operated by Aspire Digital Online Inc. (Ottawa, Canada); pricing displays $ without an explicit USD/CAD label. Clixera positions ChatGPT and Google AI Overview checks as part of competitor intelligence and Growth Hub rather than a standalone prompt-monitoring SKU, and Business Pro Max execution requires granting account access.",
+          "zh": "由加拿大渥太华 Aspire Digital Online Inc. 运营，定价仅写 $ 未明确标示加元或美元；其 ChatGPT 与 AI Overviews 监测嵌入在竞品分析与 Growth Hub 闭环中而非独立提示词库工具，且 Business Pro Max 代执行需授予对应平台账号权限。"
+        },
+        "summary": {
+          "en": "USD/CAD unstated; AI checks bundled into Growth Hub (not standalone prompt SKU); Max needs account access.",
+          "zh": "未标明美元/加元；AI 检测与 Growth Hub 绑定；代执行需账号授权。"
+        },
+        "sourceUrls": [
+          "https://clixera.ca/ai-search-visibility",
+          "https://clixera.ca/terms"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Choose Clixera Ai if you want local competitor analysis across Maps, reviews, listings, and AI mentions translated into Growth Hub action tasks (DIY or done-for-you); choose Local Falcon if you specifically need coordinate-based geo-grid rank scanning with shared credit pools starting at $24.99/month.",
+          "zh": "若希望将地图、评价、目录列表与 AI 提及整合为本地竞品差距及可执行任务清单（含可选代执行），可选 Clixera Ai；若侧重按地理坐标网格进行高密度扫描并按共享积分计费，可对照 Local Falcon（$24.99/月起）。"
+        },
+        "alternativeSlug": "local-falcon",
+        "sourceUrls": [
+          "https://clixera.ca/pricing",
+          "https://clixera.ca/ai-search-visibility",
+          "https://www.localfalcon.com/",
+          "https://www.localfalcon.com/pricing"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Google AI Overviews"
+    ],
+    "pricing": "Freemium",
+    "sources": [
+      {
+        "label": {
+          "en": "Clixera Ai pricing",
+          "zh": "Clixera Ai 定价页"
+        },
+        "url": "https://clixera.ca/pricing"
+      },
+      {
+        "label": {
+          "en": "Clixera Ai AI search visibility",
+          "zh": "Clixera Ai AI 搜索可见性页"
+        },
+        "url": "https://clixera.ca/ai-search-visibility"
+      },
+      {
+        "label": {
+          "en": "Clixera Ai Terms of Service",
+          "zh": "Clixera Ai 服务条款"
+        },
+        "url": "https://clixera.ca/terms"
+      },
+      {
+        "label": {
+          "en": "Local Falcon official homepage",
+          "zh": "Local Falcon 官网"
+        },
+        "url": "https://www.localfalcon.com/"
+      },
+      {
+        "label": {
+          "en": "Local Falcon pricing",
+          "zh": "Local Falcon 定价页"
+        },
+        "url": "https://www.localfalcon.com/pricing"
+      }
+    ],
+    "verifiedAt": "2026-12-08",
+    "status": "published",
+    "featuredOrder": 279,
+    "sponsored": false
+  },
+  {
+    "slug": "gmbapi",
+    "name": "GMBapi",
+    "website": "https://gmbapi.com/",
+    "category": "local-geo",
+    "logo": null,
+    "description": {
+      "en": "Google-first local SEO and multi-location AI visibility platform combining Google Business Profile management, local-IP AI answer tracking across ChatGPT, Google AI Mode/Overviews, Gemini, and Perplexity, citation sync, and built-in API/MCP access.",
+      "zh": "以 Google 商家资料（GBP）为核心的多门店本地 SEO 与 AI 曝光监测平台，结合城市级本地 IP 在 ChatGPT、Google AI Mode/Overviews、Gemini 与 Perplexity 追踪门店及品牌推荐、引用来源同步，并全套餐内置 API 与 MCP 接口。"
+    },
+    "tags": {
+      "en": [
+        "Multi-location",
+        "Brand mentions",
+        "API and MCP"
+      ],
+      "zh": [
+        "多门店本地 GEO",
+        "品牌提及监测",
+        "API 与 MCP"
+      ]
+    },
+    "features": {
+      "en": [
+        "Generates 10 prompts per location from Google Business Profile data and tracks answers weekly or monthly from city-level local IPs",
+        "Separates country-level Brand AI Visibility Tracking from location-level Local AI Visibility Tracking with automatic competitor discovery",
+        "Includes white-label reporting, API and MCP access in every plan, plus Apple Maps and citation sync on Pro"
+      ],
+      "zh": [
+        "基于每家门店的 Google Business Profile 自动生成 10 条提问词，并从城市级本地 IP 按周或按月采样 AI 回答",
+        "区分国家级品牌 AI 曝光与门店级本地 AI 曝光，自动识别 AI 回答中的竞品并拆分模型与引用 URL",
+        "全套餐标配白标报表与 API/MCP 接口，Pro 版增加 Apple Maps 与多目录引用同步"
+      ]
+    },
+    "audience": {
+      "en": "Multi-location retail or service chains, local SEO agencies, and developers integrating GBP management with local AI visibility data via API or MCP.",
+      "zh": "需要按门店监测本地 AI 推荐并同步治理 GBP 与外部目录的连锁品牌、本地 SEO 代理机构及需通过 API/MCP 接入数据的开发团队。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Monitor city-level AI recommendations for individual store branches using GBP-derived prompts run from local IP addresses, and compare branch outliers across ChatGPT, Gemini, Perplexity, AI Overviews, and AI Mode.",
+          "zh": "依托各门店 GBP 资料生成本地化提问，从本地 IP 监测单店与全连锁在 ChatGPT、Gemini、Perplexity、AI Overviews 与 AI Mode 中的推荐份额与排名差异。"
+        },
+        "summary": {
+          "en": "Track per-branch local AI recommendations from local IPs across five AI surfaces.",
+          "zh": "按本地 IP 分门店追踪五大 AI 平台的本地推荐份额与排名。"
+        },
+        "sourceUrls": [
+          "https://gmbapi.com/product/local-ai-visibility-tracking/",
+          "https://gmbapi.com/pricing/"
+        ],
+        "verifiedAt": "2026-12-08"
+      },
+      {
+        "description": {
+          "en": "Isolate third-party directories, review sites, and city guides cited per AI assistant (excluding own and competitor domains) and query visibility/citation data directly through the built-in MCP server or Partner API.",
+          "zh": "过滤自有与竞品域名以定位各 AI 助手依赖的第三方目录与本地媒体信源，并通过内置 MCP 或 Partner API 将监测数据接入内部工作流。"
+        },
+        "summary": {
+          "en": "Identify per-model local citation sources and export metrics via API or MCP.",
+          "zh": "按模型提取第三方本地引用来源并通过 API 或 MCP 导出数据。"
+        },
+        "sourceUrls": [
+          "https://gmbapi.com/product/local-ai-visibility-tracking/",
+          "https://gmbapi.com/frequently-asked-questions/"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "14-day no-card trial (Complete features; bulk edits/posts 1/day). Tiered per-location pricing (displayed with $ without explicit USD/EUR label): Complete is $14/month per location (1–50), $12 (51–100), $9 (101–200), $7 (201–500), or $140/year (1–50 & 51–100), $90/year (101–200), $70/year (201–500); Pro is $38/month (1–50), $32.50 (51–100), $27 (101–200), $22 (201–500), or $320/year (1–50), $380/year (51–100), $270/year (101–200), $220/year (201–500); Enterprise (500+) is custom quoted.",
+          "zh": "14 天免卡试用（含 Complete 功能，批量编辑每日限 1 次）。按门店阶梯计价（仅标 $ 未注明 USD 或 EUR）：Complete 每门店月付 $14（1–50 家）、$12（51–100）、$9（101–200）、$7（201–500），年付为 $140/年（1–100 档显示值）、$90/年（101–200）、$70/年（201–500）；Pro 每门店月付 $38（1–50）、$32.50（51–100）、$27（101–200）、$22（201–500），年付为 $320/$380/$270/$220/年；500+ 门店企业版联系报价。"
+        },
+        "summary": {
+          "en": "14d no-card trial; Complete $14–$7/loc/mo ($140–$70/yr), Pro $38–$22/loc/mo ($320–$220/yr); $ currency unstated.",
+          "zh": "14天免卡试用；Complete 每店 $14–$7/月，Pro 每店 $38–$22/月（年付享2个月减免，$ 币种未明）。"
+        },
+        "sourceUrls": [
+          "https://gmbapi.com/pricing/"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Operated by GMBapi.com B.V. (Netherlands, KvK 98224131, governed by Dutch law); pricing uses $ without stating USD or EUR, and the 51–100 annual toggle displays $380/yr on Pro versus $320/yr for 1–50. Complete includes single-brand and single-location AI tracking, while Expanded AI Visibility, Apple Maps Sync, and Citation Sync require Pro; costs scale per physical location.",
+          "zh": "由荷兰 GMBapi.com B.V. 运营（适用荷兰法律），定价页仅显示 $ 未注明 USD 或 EUR，且 Pro 档 51–100 门店年付切换显示 $380/年（高于 1–50 档的 $320/年）。Complete 仅含单品牌与单门店 AI 监测，扩展 AI 可见度、Apple Maps 与目录引用同步需升级 Pro，且总费用随门店数叠加。"
+        },
+        "summary": {
+          "en": "USD/EUR unstated; Complete covers single brand/location AI tracking; Expanded AI & citations need Pro.",
+          "zh": "未注明 USD/EUR；基础版限单品牌与单门店 AI 监测；扩展 AI 与目录同步需 Pro。"
+        },
+        "sourceUrls": [
+          "https://gmbapi.com/pricing/",
+          "https://gmbapi.com/eula/",
+          "https://gmbapi.com/privacy-policy-gmbapi/"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Choose GMBapi when managing multi-location Google Business Profiles and tracking per-branch local-IP AI recommendations with built-in API and MCP access; choose Localo if you want an individual-location GBP AI optimization agent at a flat per-profile price ($39/month single or $69/month for 10 profiles) rather than scheduled multi-LLM local prompt monitoring.",
+          "zh": "需要统筹多门店 GBP 治理并通过本地 IP 追踪分店 AI 推荐、同时接入 API/MCP 时可选 GMBapi；若侧重单店或 10 店规模的 GBP 优化与 AI 助手代执行而非定时多模型本地提示词采样，可对照 Localo（单店常规 $39/月、Pro 10 常规 $69/月）。"
+        },
+        "alternativeSlug": "localo",
+        "sourceUrls": [
+          "https://gmbapi.com/pricing/",
+          "https://gmbapi.com/product/local-ai-visibility-tracking/",
+          "https://localo.com/",
+          "https://localo.com/pricing"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "platforms": [
+      "ChatGPT",
+      "Google AI Overviews",
+      "Google AI Mode",
+      "Gemini",
+      "Perplexity"
+    ],
+    "pricing": "Paid",
+    "sources": [
+      {
+        "label": {
+          "en": "GMBapi Local AI Visibility Tracking",
+          "zh": "GMBapi 本地 AI 可见度追踪页"
+        },
+        "url": "https://gmbapi.com/product/local-ai-visibility-tracking/"
+      },
+      {
+        "label": {
+          "en": "GMBapi pricing",
+          "zh": "GMBapi 定价页"
+        },
+        "url": "https://gmbapi.com/pricing/"
+      },
+      {
+        "label": {
+          "en": "GMBapi FAQs",
+          "zh": "GMBapi 常见问题"
+        },
+        "url": "https://gmbapi.com/frequently-asked-questions/"
+      },
+      {
+        "label": {
+          "en": "GMBapi End-User License Agreement",
+          "zh": "GMBapi 最终用户许可协议"
+        },
+        "url": "https://gmbapi.com/eula/"
+      },
+      {
+        "label": {
+          "en": "GMBapi Privacy Policy",
+          "zh": "GMBapi 隐私政策"
+        },
+        "url": "https://gmbapi.com/privacy-policy-gmbapi/"
+      },
+      {
+        "label": {
+          "en": "Localo official homepage",
+          "zh": "Localo 官网"
+        },
+        "url": "https://localo.com/"
+      },
+      {
+        "label": {
+          "en": "Localo pricing",
+          "zh": "Localo 定价页"
+        },
+        "url": "https://localo.com/pricing"
+      }
+    ],
+    "verifiedAt": "2026-12-08",
+    "status": "published",
+    "featuredOrder": 280,
+    "sponsored": false
+  },
+  {
+    "slug": "shoptank",
+    "name": "Shoptank",
+    "website": "https://shoptank.io/",
+    "category": "competitors",
+    "logo": null,
+    "description": {
+      "en": "Ecommerce and Shopify AI visibility tracker that monitors shopper prompts across ChatGPT and Claude, ranks recommended competitors, logs cited web sources, and drafts action fixes with API and MCP access on higher tiers.",
+      "zh": "面向电商与 Shopify 品牌的 AI 曝光及竞品追踪平台，围绕买家购物提问监测 ChatGPT 与 Claude 的推荐排名、竞争对手对比及引用来源，并在高阶套餐开放 API 与 MCP 接口。"
+    },
+    "tags": {
+      "en": [
+        "Brand mentions",
+        "Citation share",
+        "MCP"
+      ],
+      "zh": [
+        "品牌提及监测",
+        "引用份额",
+        "MCP"
+      ]
+    },
+    "features": {
+      "en": [
+        "Monitors shopper-intent queries across ChatGPT and Claude and records which competitors and web sources each answer cites",
+        "Provides native product-catalog tracking for Shopify stores (listed on Shopify App Store as Libautech: AEO & GEO Tracker)",
+        "Drafts suggested content or visibility fixes for manual review and opens REST API (Growth+) and MCP access (Scale+)"
+      ],
+      "zh": [
+        "按买家购物提问持续运行监测，记录 ChatGPT 与 Claude 回答中的品牌推荐顺序、竞品及引用网页来源",
+        "支持 Shopify 商品目录原生追踪（Shopify 应用商店名称为 Libautech: AEO & GEO Tracker）",
+        "自动生成待人工审核的优化建议草稿，并在 Growth 起开放 API、Scale 起开放 MCP 数据接入"
+      ]
+    },
+    "audience": {
+      "en": "Ecommerce brands, Shopify merchants, and retail marketing agencies comparing product recommendations and third-party sources in AI shopping answers.",
+      "zh": "关注 AI 购物回答中商品推荐排名与第三方引用渠道的电商品牌、Shopify 商家及电商营销代理团队。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Track commercial shopper questions across ChatGPT and Claude to see which competing stores or review sites appear instead of your brand and verify cited URLs.",
+          "zh": "追踪 ChatGPT 与 Claude 中的买家购物提问，排查被优先推荐的竞争品牌及高频被引用的评测或社区域名。"
+        },
+        "summary": {
+          "en": "Compare ecommerce brand rankings and cited sources across shopper prompts.",
+          "zh": "对比买家提问中的电商品牌推荐排名与引用来源。"
+        },
+        "sourceUrls": [
+          "https://shoptank.io/",
+          "https://shoptank.io/pricing"
+        ],
+        "verifiedAt": "2026-12-08"
+      },
+      {
+        "description": {
+          "en": "Sync Shopify catalogs for native SKU visibility checks and query competitor benchmarks programmatically via API (Growth) or MCP (Scale).",
+          "zh": "接入 Shopify 商品目录追踪商品提及表现，并通过 Growth 套餐的 API 或 Scale 套餐的 MCP 接口对接竞品数据。"
+        },
+        "summary": {
+          "en": "Monitor Shopify catalog AI mentions and pull data via API or MCP.",
+          "zh": "追踪 Shopify 目录曝光并通过 API 或 MCP 调用监测数据。"
+        },
+        "sourceUrls": [
+          "https://shoptank.io/pricing",
+          "https://shoptank.io/terms"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Free plan ($0 USD, no card): 3 tracked queries checked monthly plus 1 drafted fix. Paid plans (USD, 7-day free trial, 20% off annual): Starter $29/month ($23.20/mo annual; 30 queries, 120 checks/month, 1 brand), Growth $99/month ($79.20/mo annual; 150 queries, 600 checks/month up to daily, 3 domains, competitor tracking, API), Scale $299/month ($239.20/mo annual; 500 queries, 2,000 checks/month, 10 domains, seats, MCP), Agency $799/month ($639.20/mo annual; 2,000 queries, 8,000 checks/month, unlimited domains, white-label).",
+          "zh": "免费版 $0 USD（免绑卡，含 3 个每月检测提问词与 1 份建议草稿）。付费套餐（美元计价，7 天免费试用，年付享 8 折）：Starter $29/月（年付折 $23.20/月，30 词/120 次检测）；Growth $99/月（年付折 $79.20/月，150 词/600 次检测、3 域名、竞品追踪与 API）；Scale $299/月（年付折 $239.20/月，500 词/2,000 次检测、10 域名、团队席位与 MCP）；Agency $799/月（年付折 $639.20/月，2,000 词/8,000 次检测、不限域名与白标）。"
+        },
+        "summary": {
+          "en": "Free $0 (3 queries/mo); Starter $29, Growth $99, Scale $299, Agency $799/mo USD (20% off annual; 7d trial).",
+          "zh": "免费 $0（3 词/月）；Starter $29、Growth $99、Scale $299、Agency $799/月 USD（年付8折，7天试用）。"
+        },
+        "sourceUrls": [
+          "https://shoptank.io/pricing",
+          "https://shoptank.io/terms"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Operated by LibauAI SIA (Latvia, governed by Latvian law). Paid plans currently support ChatGPT and Claude only (Perplexity is on the roadmap); competitor tracking and API require Growth ($99/month) and MCP requires Scale ($299/month). Each query check against one engine uses one monthly check, so Starter's 120 checks cover roughly biweekly sweeps across two engines.",
+          "zh": "由拉脱维亚 LibauAI SIA 运营（适用拉脱维亚法律）。当前付费版仅覆盖 ChatGPT 与 Claude（Perplexity 仍在路线图中）；竞品追踪与 API 需 Growth（$99/月）起，MCP 需 Scale（$299/月）起；每次单引擎运行消耗 1 次检测额度，Starter 每月 120 次额度约对应双引擎每两周全扫一次。"
+        },
+        "summary": {
+          "en": "ChatGPT & Claude only (Perplexity roadmap); competitor tracking/API need Growth ($99/mo); MCP needs Scale ($299/mo).",
+          "zh": "仅测 ChatGPT 与 Claude；竞品追踪与 API 需 Growth（$99/月）；MCP 需 Scale（$299/月）。"
+        },
+        "sourceUrls": [
+          "https://shoptank.io/pricing",
+          "https://shoptank.io/terms"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Choose Shoptank for ecommerce and Shopify store visibility with a permanent $0 3-query starter tier and API/MCP access on Growth/Scale; choose Atyla if you need B2B tracking with daily ChatGPT/Perplexity/Gemini sampling, 95% confidence intervals, and DataForSEO-backed consumer answers starting at €89/month (excl. VAT).",
+          "zh": "电商及 Shopify 品牌希望以 $0 永久免费档起步并在 Growth/Scale 获取 API 与 MCP 接入时可选 Shoptank；B2B 团队若需要每日采样 ChatGPT/Perplexity/Gemini 及 95% 置信区间统计，可对照 Atyla（Starter €89/月，不含税）。"
+        },
+        "alternativeSlug": "atyla",
+        "sourceUrls": [
+          "https://shoptank.io/pricing",
+          "https://www.atyla.io/en/pricing",
+          "https://www.atyla.io/en/method"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "platforms": [
+      "ChatGPT",
+      "Claude"
+    ],
+    "pricing": "Freemium",
+    "sources": [
+      {
+        "label": {
+          "en": "Shoptank official homepage",
+          "zh": "Shoptank 官网"
+        },
+        "url": "https://shoptank.io/"
+      },
+      {
+        "label": {
+          "en": "Shoptank pricing",
+          "zh": "Shoptank 定价页"
+        },
+        "url": "https://shoptank.io/pricing"
+      },
+      {
+        "label": {
+          "en": "Shoptank Terms of Service",
+          "zh": "Shoptank 服务条款"
+        },
+        "url": "https://shoptank.io/terms"
+      },
+      {
+        "label": {
+          "en": "Shoptank Privacy Policy",
+          "zh": "Shoptank 隐私政策"
+        },
+        "url": "https://shoptank.io/privacy-policy"
+      },
+      {
+        "label": {
+          "en": "Atyla pricing",
+          "zh": "Atyla 定价依据"
+        },
+        "url": "https://www.atyla.io/en/pricing"
+      },
+      {
+        "label": {
+          "en": "Atyla methodology",
+          "zh": "Atyla 采样方法说明"
+        },
+        "url": "https://www.atyla.io/en/method"
+      }
+    ],
+    "verifiedAt": "2026-12-08",
+    "status": "published",
+    "featuredOrder": 281,
+    "sponsored": false
+  },
+  {
+    "slug": "aicw-ai-mentions",
+    "name": "AICW AI Mentions",
+    "website": "https://github.com/aichatwatch/aicw-ai-mentions",
+    "category": "competitors",
+    "logo": null,
+    "description": {
+      "en": "MIT-licensed open-source CLI and MCP server by AI Chat Watch that runs Markdown question templates across multiple AI models, extracts brand and competitor mention rankings plus cited domains, and serves local HTML/CSV reports.",
+      "zh": "由 AI Chat Watch 推出的 MIT 开源命令行与 MCP 服务器，按自定义 Markdown 问题模板并行询问多款 AI 模型，抽取品牌与竞品提及排名及引用域名并生成本地 HTML 与 CSV 报告。"
+    },
+    "tags": {
+      "en": [
+        "Open source",
+        "CLI",
+        "MCP"
+      ],
+      "zh": [
+        "开源与自托管",
+        "命令行工具",
+        "MCP"
+      ]
+    },
+    "features": {
+      "en": [
+        "Runs customizable {{SUBJECT}} Markdown prompt templates across multiple AI models via npx or global CLI",
+        "Generates local HTML dashboards with mention rankings, cited links, link domains, model filters, and CSV export",
+        "Exposes stdio and Streamable HTTP (/mcp) MCP tools plus an optional Agent Skill for Claude Code and Codex"
+      ],
+      "zh": [
+        "支持通过 npx 或全局命令运行自定义 {{SUBJECT}} Markdown 提问模板并跨模型采样",
+        "生成包含品牌提及排行、引用链接、引用域名、模型筛选与 CSV 导出的本地 HTML 报告",
+        "内置 stdio 与 Streamable HTTP（/mcp）MCP 服务及可选 Agent 技能文件"
+      ]
+    },
+    "audience": {
+      "en": "Developers, growth engineers, and SEO/GEO analysts who want reproducible local competitor mention and domain-citation benchmarks using their own API keys.",
+      "zh": "希望使用自有模型 API 密钥在本地复现竞品提及排行与引用域名统计的开发者、增长工程师与 GEO 分析人员。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Execute custom question templates for a company, product, or category across ChatGPT, Claude, Gemini, Perplexity, and Grok via OpenRouter or direct API keys and inspect mention rankings locally.",
+          "zh": "通过 OpenRouter 或直连模型密钥针对特定品牌或行业主题运行定制问题集，并在本地 HTML 看板对比多模型提及排名与引用链接。"
+        },
+        "summary": {
+          "en": "Run custom multi-model mention and domain-citation scans locally.",
+          "zh": "本地运行多模型品牌提及排行与引用域名扫描并导出报告。"
+        },
+        "sourceUrls": [
+          "https://github.com/aichatwatch/aicw-ai-mentions",
+          "https://aichatwatch.com/demo/aicw-ai-mentions/"
+        ],
+        "verifiedAt": "2026-12-08"
+      },
+      {
+        "description": {
+          "en": "Connect the local MCP server to Claude Code, Claude Desktop, Codex, or ChatGPT (over HTTPS tunnel) to trigger scans or query saved project reports inside an agent session.",
+          "zh": "将 stdio 或 Streamable HTTP MCP 服务接入 Claude Code、Codex 或 ChatGPT，在对话中直接发起扫描并读取历史项目数据。"
+        },
+        "summary": {
+          "en": "Trigger scans and inspect saved mention reports via stdio or HTTP MCP.",
+          "zh": "通过 stdio 或 HTTP MCP 在 AI 客户端触发扫描并检索报告。"
+        },
+        "sourceUrls": [
+          "https://github.com/aichatwatch/aicw-ai-mentions"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Free open-source software under the MIT License (Copyright 2026 AI Chat Watch); users supply and fund their own OpenRouter, OpenAI, Anthropic, or Perplexity API keys.",
+          "zh": "依据 MIT 协议免费开源（版权归 AI Chat Watch），软件本身无订阅费，用户需自行配置并承担 OpenRouter、OpenAI、Anthropic 或 Perplexity API 调用费用。"
+        },
+        "summary": {
+          "en": "Free MIT open-source CLI/MCP; user funds OpenRouter or direct model API keys.",
+          "zh": "MIT 协议免费开源；用户自备并承担 OpenRouter 或模型官方 API 费用。"
+        },
+        "sourceUrls": [
+          "https://github.com/aichatwatch/aicw-ai-mentions",
+          "https://raw.githubusercontent.com/aichatwatch/aicw-ai-mentions/main/LICENSE"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Requires Node.js 18+ and user-supplied API keys (primarily OpenRouter or direct OpenAI/Anthropic/Perplexity keys). Scans run locally on demand without built-in cloud scheduling, link verification is off by default, and HTTP MCP endpoints should only be exposed over trusted tunnels.",
+          "zh": "需 Node.js 18+ 运行环境与用户自有 API 密钥（默认通过 OpenRouter 或直连 OpenAI/Anthropic/Perplexity）；按需本地运行而非云端自动调度，链接可达性校验默认关闭，且 HTTP MCP 仅建议经受信任隧道暴露。"
+        },
+        "summary": {
+          "en": "Needs Node 18+ and BYOK API keys; local on-demand scans (no cloud scheduler); link check off by default.",
+          "zh": "需 Node 18+ 与自备密钥；本地按需运行无云端调度；链接校验默认关闭。"
+        },
+        "sourceUrls": [
+          "https://github.com/aichatwatch/aicw-ai-mentions",
+          "https://raw.githubusercontent.com/aichatwatch/aicw-ai-mentions/main/package.json"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Choose AICW AI Mentions (MIT) for a zero-database CLI and MCP server that exports portable HTML/CSV mention and citation-domain reports via OpenRouter; choose Prompt Clarity (AGPL-3.0) if you want a persistent Next.js + SQLite web dashboard with NextAuth login and built-in Cron scheduling.",
+          "zh": "需要免数据库、即用即走并支持 MCP 与 HTML/CSV 报告导出的 MIT 开源工具时可选 AICW AI Mentions；若需常驻型 Next.js 与 SQLite 网页看板及内置 Cron 定时任务，可对照 Prompt Clarity（AGPL-3.0）。"
+        },
+        "alternativeSlug": "prompt-clarity",
+        "sourceUrls": [
+          "https://github.com/aichatwatch/aicw-ai-mentions",
+          "https://raw.githubusercontent.com/aichatwatch/aicw-ai-mentions/main/LICENSE",
+          "https://github.com/promptclarity/promptclarity",
+          "https://raw.githubusercontent.com/promptclarity/promptclarity/main/LICENSE"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "platforms": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Perplexity",
+      "Grok"
+    ],
+    "pricing": "Free",
+    "sources": [
+      {
+        "label": {
+          "en": "AICW AI Mentions GitHub repository",
+          "zh": "AICW AI Mentions GitHub 仓库"
+        },
+        "url": "https://github.com/aichatwatch/aicw-ai-mentions"
+      },
+      {
+        "label": {
+          "en": "AICW AI Mentions MIT LICENSE",
+          "zh": "AICW AI Mentions MIT 许可协议"
+        },
+        "url": "https://raw.githubusercontent.com/aichatwatch/aicw-ai-mentions/main/LICENSE"
+      },
+      {
+        "label": {
+          "en": "AICW AI Mentions package.json",
+          "zh": "AICW AI Mentions package.json"
+        },
+        "url": "https://raw.githubusercontent.com/aichatwatch/aicw-ai-mentions/main/package.json"
+      },
+      {
+        "label": {
+          "en": "AICW AI Mentions live demo report",
+          "zh": "AICW AI Mentions 官方示例报告"
+        },
+        "url": "https://aichatwatch.com/demo/aicw-ai-mentions/"
+      },
+      {
+        "label": {
+          "en": "Prompt Clarity GitHub repository",
+          "zh": "Prompt Clarity 对比仓库"
+        },
+        "url": "https://github.com/promptclarity/promptclarity"
+      },
+      {
+        "label": {
+          "en": "Prompt Clarity AGPL-3.0 LICENSE",
+          "zh": "Prompt Clarity AGPL-3.0 协议"
+        },
+        "url": "https://raw.githubusercontent.com/promptclarity/promptclarity/main/LICENSE"
+      }
+    ],
+    "verifiedAt": "2026-12-08",
+    "status": "published",
+    "featuredOrder": 282,
+    "sponsored": false
+  },
+  {
+    "slug": "citelity",
+    "name": "Citelity",
+    "website": "https://citelity.com/",
+    "category": "citations",
+    "logo": null,
+    "description": {
+      "en": "GSC-first AI citation and page-rescue platform that flags queries losing clicks despite steady rankings, tracks citations across six AI engines with source-method badges, rewrites pages against live answers, and measures recovery in GA4.",
+      "zh": "以 Google Search Console 为起点的 AI 引用追踪与页面挽回平台，定位排名未跌但点击下滑的查询，在六大 AI 引擎带数据源标注追踪引用并基于实时回答重写页面，最后回溯 GA4 真实流量变化。"
+    },
+    "tags": {
+      "en": [
+        "Citation gaps",
+        "Content briefs",
+        "AI readiness"
+      ],
+      "zh": [
+        "引用缺口分析",
+        "内容简报与缺口",
+        "AI 就绪度"
+      ]
+    },
+    "features": {
+      "en": [
+        "Connects read-only Google Search Console and GA4 to isolate pages losing clicks to AI answers and verify 14/30/60-day recovery",
+        "Tracks ChatGPT, Google AI Overviews, Google AI Mode, Gemini, Claude, and Perplexity on every plan with method-source badges",
+        "Generates answer-grounded page rewrites and includes seven free no-account tools (crawler check, AEO score, schema, FAQ, llms.txt)"
+      ],
+      "zh": [
+        "只读连接 GSC 与 GA4 定位被 AI 回答分流点击的页面，并在第 14/30/60 天核验改写后的真实流量变化",
+        "全套餐标配 ChatGPT、Google AI Overviews、Google AI Mode、Gemini、Claude 与 Perplexity 六引擎引用监测并标注数据来源方式",
+        "针对当前 AI 回答差距生成页面重写稿，并附带 AI 爬虫检测、AEO 评分与 llms.txt 生成等 7 款免登免费工具"
+      ]
+    },
+    "audience": {
+      "en": "Content site owners, SaaS marketers, and publishers using Google Search Console and GA4 who want to tie AI citation fixes directly to organic traffic recovery.",
+      "zh": "已接入 Google Search Console 与 GA4、希望把 AI 引用流失诊断、页面改写与真实访问回流闭环起来的内容站长与营销团队。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Connect Search Console in read-only mode to find queries where impressions and rankings held while clicks dropped, then check which competitors six AI engines cite instead.",
+          "zh": "只读接入 Search Console 筛出排名稳定但点击下跌的关键词页面，随后排查六大 AI 引擎当前实际引用的竞品来源。"
+        },
+        "summary": {
+          "en": "Spot GSC click-drop pages and inspect competing citations across six engines.",
+          "zh": "从 GSC 筛出点击下滑页面并比对六大引擎竞品引用来源。"
+        },
+        "sourceUrls": [
+          "https://citelity.com/",
+          "https://citelity.com/methodology"
+        ],
+        "verifiedAt": "2026-12-08"
+      },
+      {
+        "description": {
+          "en": "Run instant no-account checks for AI crawler permissions, 10-factor AEO quotability, Schema validation, and /llms.txt generation, or generate full Claude Opus page rewrites on paid plans.",
+          "zh": "免注册使用 AI 爬虫检测、10 因子可引用度评分、Schema 验证与 llms.txt 生成工具，并在付费套餐内生成针对性页面改写稿。"
+        },
+        "summary": {
+          "en": "Use 7 free AEO utilities or run answer-gap page rewrites and GA4 measurement.",
+          "zh": "免登运行 7 项 AEO 免费检查或在付费版执行页面重写与 GA4 归因。"
+        },
+        "sourceUrls": [
+          "https://citelity.com/",
+          "https://citelity.com/privacy"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Free GSC click-drop check plus 7 no-account web tools. Paid plans (USD excl. tax, Dodo Payments MoR; 14-day card-required trial with 3 fixes + 1 full scan): Starter $49/month (10 fixes/mo, 1 site, 25 scan prompts/wk + 1 on-demand, 5 daily prompts), Pro $99/month (25 fixes/mo, 3 sites, 30 scan prompts + 4 on-demand, 8 daily prompts), Scale $199/month (60 fixes/mo, 10 sites, 50 scan prompts + 10 on-demand, 15 daily prompts); extra packs +10 fixes for $29 (non-expiring while active). Subscription fees are non-refundable; unused fix packs refundable within 14 days.",
+          "zh": "免费版支持 GSC 点击下滑排查与 7 项免登工具。付费套餐（美元不含税，Dodo Payments 代理收款；14 天需绑卡试用含 3 次改写与 1 次全扫）：Starter $49/月（10 次改写、1 站、25 词周扫、5 词日扫）；Pro $99/月（25 次改写、3 站、30 词周扫、8 词日扫）；Scale $199/月（60 次改写、10 站、50 词周扫、15 词日扫）；加购包 $29/10 次改写（激活期不过期）。订阅费不退，未动用的加购包 14 天内可退。"
+        },
+        "summary": {
+          "en": "Free tools + GSC check; Starter $49, Pro $99, Scale $199/mo USD ex-tax (14d card trial); +10 fixes $29.",
+          "zh": "含免费工具与 GSC 排查；Starter $49、Pro $99、Scale $199/月 USD 不含税（14天绑卡试用）。"
+        },
+        "sourceUrls": [
+          "https://citelity.com/",
+          "https://citelity.com/terms"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Operated by an Argentina-based sole proprietor (governed by Argentine law); core diagnosis requires read-only Google Search Console access, and Microsoft Copilot is not measured (shown as a dash). ChatGPT data relies on third-party live search samples rather than an official citation API, monthly allowances do not roll over, and 14-day trials require a payment method.",
+          "zh": "由阿根廷个体经营者运营（适用阿根廷法律）；核心诊断流程必须只读连接 Google Search Console，暂不支持 Microsoft Copilot（界面以短横线标示未测）。ChatGPT 数据采自第三方实时搜索样本而非官方引用接口，月度改写与扫描额度不结转，且 14 天试用需绑定支付方式。"
+        },
+        "summary": {
+          "en": "Requires GSC access; Copilot unmeasured; ChatGPT uses live sample; monthly units expire; card trial.",
+          "zh": "需授权 GSC；不测 Copilot；ChatGPT 为第三方样本；月额度不结转且试用需绑卡。"
+        },
+        "sourceUrls": [
+          "https://citelity.com/methodology",
+          "https://citelity.com/terms",
+          "https://citelity.com/privacy"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Choose Citelity when you want GSC-driven click-loss diagnosis, live-answer page rewrites, and GA4 recovery tracking starting at $49/month across six engines; choose AI SEO Tracker if you prefer a $49 one-time 7-day scan without connecting Google Search Console or subscribing.",
+          "zh": "希望围绕 GSC 点击下滑线索直接生成页面改写并在 GA4 核验流量恢复时可选 Citelity（$49/月起）；若暂不想绑定 Search Console 或订阅，仅需一次性买断 50 词六引擎引用报告，可对照 AI SEO Tracker（$49 一次性）。"
+        },
+        "alternativeSlug": "aiseotracker",
+        "sourceUrls": [
+          "https://citelity.com/",
+          "https://citelity.com/methodology",
+          "https://aiseotracker.com/",
+          "https://aiseotracker.com/pricing"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "platforms": [
+      "ChatGPT",
+      "Google AI Overviews",
+      "Google AI Mode",
+      "Gemini",
+      "Claude",
+      "Perplexity"
+    ],
+    "pricing": "Paid",
+    "sources": [
+      {
+        "label": {
+          "en": "Citelity homepage and pricing",
+          "zh": "Citelity 官网与定价"
+        },
+        "url": "https://citelity.com/"
+      },
+      {
+        "label": {
+          "en": "Citelity methodology",
+          "zh": "Citelity 测量方法说明"
+        },
+        "url": "https://citelity.com/methodology"
+      },
+      {
+        "label": {
+          "en": "Citelity Terms of Service",
+          "zh": "Citelity 服务条款"
+        },
+        "url": "https://citelity.com/terms"
+      },
+      {
+        "label": {
+          "en": "Citelity Privacy Policy",
+          "zh": "Citelity 隐私政策"
+        },
+        "url": "https://citelity.com/privacy"
+      },
+      {
+        "label": {
+          "en": "Citelity about page",
+          "zh": "Citelity 关于页"
+        },
+        "url": "https://citelity.com/about"
+      },
+      {
+        "label": {
+          "en": "AI SEO Tracker homepage",
+          "zh": "AI SEO Tracker 官网"
+        },
+        "url": "https://aiseotracker.com/"
+      },
+      {
+        "label": {
+          "en": "AI SEO Tracker pricing",
+          "zh": "AI SEO Tracker 定价页"
+        },
+        "url": "https://aiseotracker.com/pricing"
+      }
+    ],
+    "verifiedAt": "2026-12-08",
+    "status": "published",
+    "featuredOrder": 283,
+    "sponsored": false
+  },
+  {
+    "slug": "auto-geo",
+    "name": "auto-geo",
+    "website": "https://github.com/shadowresearch/auto-geo",
+    "category": "citations",
+    "logo": null,
+    "description": {
+      "en": "MIT-licensed open-source file-based GEO CLI by Shadow that audits URLs and sitemaps for citation readiness, generates or rewrites structured seven-block pages, queries live AI engine APIs for domain citations, and logs coverage deltas.",
+      "zh": "由 Shadow 开源的 MIT 文件驱动 GEO 命令行引擎，支持对网页与站点地图做引用就绪度检查、生成或改写七段式结构化页面、调用主流 AI 接口实测域名引用覆盖率并追踪历史趋势。"
+    },
+    "tags": {
+      "en": [
+        "Open source",
+        "CLI",
+        "Citation share"
+      ],
+      "zh": [
+        "开源与自托管",
+        "命令行工具",
+        "引用份额"
+      ]
+    },
+    "features": {
+      "en": [
+        "Audits single pages or sitemaps across 8 structural citation signals (TL;DR, question H2s, Article/FAQPage JSON-LD, entity density) with CI exit gates",
+        "Generates and rewrites schema-validated 7-block GEO JSON pages via auto-geo write and fix",
+        "Runs live domain-citation checks across Perplexity, OpenAI, Anthropic, Gemini, and xAI/Grok and saves run-over-run history locally"
+      ],
+      "zh": [
+        "通过 auto-geo doctor 对单页或站点地图执行 8 项引用就绪度检查（摘要长度、问答标题、结构化数据与实体密度），支持 CI 门禁退出码",
+        "通过 write 与 fix 命令生成或重构符合七段式 GEO 规范且带 JSON-LD 的页面数据",
+        "通过 check 与 history 命令调用 Perplexity、OpenAI、Anthropic、Gemini 与 Grok 接口验证实际引用率并留存本地趋势"
+      ]
+    },
+    "audience": {
+      "en": "Technical marketers, documentation engineers, and growth developers managing committable GEO prompts, structured page rewrites, and citation regression checks in Git.",
+      "zh": "希望把提示词集、结构化页面改写与引用回归测试直接纳入 Git 仓库和 CI 流水线的技术营销、文档工程师与开发团队。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Audit existing resource pages or sitemaps with auto-geo doctor, rewrite weak pages using auto-geo fix, and validate citation-readiness thresholds in CI.",
+          "zh": "使用 auto-geo doctor 审计现有页面或站点地图，对未达标页面执行结构化改写，并在 CI 中校验就绪度门禁。"
+        },
+        "summary": {
+          "en": "Audit and rewrite pages for structured AI citation readiness in CLI/CI.",
+          "zh": "在命令行或 CI 中审计并重构页面以符合 AI 引用结构规范。"
+        },
+        "sourceUrls": [
+          "https://github.com/shadowresearch/auto-geo"
+        ],
+        "verifiedAt": "2026-12-08"
+      },
+      {
+        "description": {
+          "en": "Maintain committable tracked prompts in .auto-geo/prompts.txt and run auto-geo check across five engine APIs to log newly gained or lost domain citations over time.",
+          "zh": "在 .auto-geo/prompts.txt 维护可提交的提问词列表，定期调用五大模型 API 核对域名是否被引及各轮增减变化。"
+        },
+        "summary": {
+          "en": "Track live API citation coverage and run-over-run deltas in local history files.",
+          "zh": "通过模型 API 实测域名引用覆盖率并记录逐轮增减趋势。"
+        },
+        "sourceUrls": [
+          "https://github.com/shadowresearch/auto-geo"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Free open-source software under the MIT License (Copyright 2026 Shadow); runs via npm, Homebrew, or standalone binaries with no SaaS fee, while users pay their own LLM API provider usage.",
+          "zh": "依据 MIT 协议免费开源（Copyright 2026 Shadow），可通过 npm、Homebrew 或独立二进制本地运行，无软件订阅费，调用大模型产生的 API 费用由用户自有密钥承担。"
+        },
+        "summary": {
+          "en": "Free MIT open-source CLI/binary; user funds own LLM provider API keys.",
+          "zh": "MIT 协议免费开源；用户自备并承担各模型 API 调用费用。"
+        },
+        "sourceUrls": [
+          "https://github.com/shadowresearch/auto-geo",
+          "https://raw.githubusercontent.com/shadowresearch/auto-geo/main/LICENSE"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Requires Node.js >=18.17 (or standalone release binary) and user-supplied API keys in .env.local (PERPLEXITY_API_KEY, OPENAI_API_KEY, ANTHROPIC_API_KEY, GOOGLE_API_KEY/GEMINI_API_KEY, or XAI_API_KEY). write/fix output JSON page payloads rather than pushing directly to a CMS, and citation checks query APIs rather than scraping consumer chat web UIs.",
+          "zh": "需要 Node.js >=18.17（或对应系统独立可执行文件）并在 .env.local 配置自有模型 API 密钥；write/fix 输出结构化 JSON 页面数据而非直接发布至 CMS，且 check 基于各厂商 API 响应而非抓取消费端网页界面。"
+        },
+        "summary": {
+          "en": "Needs Node >=18.17 & BYOK API keys; outputs JSON (no direct CMS publish); API-only citation checks.",
+          "zh": "需 Node >=18.17 与自备密钥；输出 JSON 需自接发布；仅测 API 引用。"
+        },
+        "sourceUrls": [
+          "https://github.com/shadowresearch/auto-geo",
+          "https://raw.githubusercontent.com/shadowresearch/auto-geo/main/package.json"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Choose auto-geo (MIT) for a file-based CLI workflow that combines citation-readiness auditing, structured page generation, and BYOK API citation history; choose AI SEO Tracker ($49 one-time) if you want zero-setup web-interface citation scans across six engines (including Microsoft Copilot and Bing AI Overviews) without managing API keys.",
+          "zh": "希望把页面结构审计、改写生成与自有 API 引用历史追踪整合进 Git/CLI 流程时可选 auto-geo（MIT）；若不想维护开发工具与 API 密钥，希望直接买断基于网页界面的六引擎引用报告，可对照 AI SEO Tracker（$49 一次性）。"
+        },
+        "alternativeSlug": "aiseotracker",
+        "sourceUrls": [
+          "https://github.com/shadowresearch/auto-geo",
+          "https://raw.githubusercontent.com/shadowresearch/auto-geo/main/LICENSE",
+          "https://aiseotracker.com/",
+          "https://aiseotracker.com/pricing"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "platforms": [
+      "Perplexity",
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Grok"
+    ],
+    "pricing": "Free",
+    "sources": [
+      {
+        "label": {
+          "en": "auto-geo GitHub repository",
+          "zh": "auto-geo GitHub 仓库"
+        },
+        "url": "https://github.com/shadowresearch/auto-geo"
+      },
+      {
+        "label": {
+          "en": "auto-geo MIT LICENSE",
+          "zh": "auto-geo MIT 许可协议"
+        },
+        "url": "https://raw.githubusercontent.com/shadowresearch/auto-geo/main/LICENSE"
+      },
+      {
+        "label": {
+          "en": "auto-geo package.json",
+          "zh": "auto-geo package.json"
+        },
+        "url": "https://raw.githubusercontent.com/shadowresearch/auto-geo/main/package.json"
+      },
+      {
+        "label": {
+          "en": "AI SEO Tracker homepage",
+          "zh": "AI SEO Tracker 官网"
+        },
+        "url": "https://aiseotracker.com/"
+      },
+      {
+        "label": {
+          "en": "AI SEO Tracker pricing",
+          "zh": "AI SEO Tracker 定价页"
+        },
+        "url": "https://aiseotracker.com/pricing"
+      }
+    ],
+    "verifiedAt": "2026-12-08",
+    "status": "published",
+    "featuredOrder": 284,
+    "sponsored": false
+  },
+  {
+    "slug": "ghostart",
+    "name": "Ghostart",
+    "website": "https://ghostart.io/",
+    "category": "prompts",
+    "logo": null,
+    "description": {
+      "en": "UK-based AI visibility and content platform for small and mid-sized businesses that tests buyer questions across up to six AI engines, tracks answer share versus competitors, scores draft citability (Beige-ometer), and supports team approval workflows.",
+      "zh": "来自英国的中小企业 AI 曝光与内容协同平台，面向至多六个 AI 引擎持续检验真实购买提问、对比竞品回答份额、使用 Beige-ometer 评估文稿可引用度并内置团队共创与审批流。"
+    },
+    "tags": {
+      "en": [
+        "Prompt tracking",
+        "Content workflows",
+        "Brand mentions"
+      ],
+      "zh": [
+        "提示词追踪",
+        "内容工作流",
+        "品牌提及监测"
+      ]
+    },
+    "features": {
+      "en": [
+        "Tests buying-intent customer questions across ChatGPT, Gemini, Perplexity, Google AI Overviews, plus Claude and Google AI Mode on Basic+",
+        "Combines answer-share and competitor tracking with weekly site-page checks (300–2,500 pages) and Google position context",
+        "Drafts expertise-grounded content with Beige-ometer citability scoring, optional approvals, and publishing to WordPress, Ghost, and LinkedIn"
+      ],
+      "zh": [
+        "按购买意向提问检测 ChatGPT、Gemini、Perplexity 与 Google AI Overviews 推荐结果，Basic 起每周加测 Claude 与 Google AI Mode",
+        "将 AI 回答份额与竞品对比、Google 排名背景及每周 300–2,500 页站内巡检整合在同一看板",
+        "围绕企业真实专业知识生成草稿并打分（Beige-ometer），支持发布前审批及推送至 WordPress、Ghost 与 LinkedIn"
+      ]
+    },
+    "audience": {
+      "en": "Small and mid-sized B2B or service businesses and agencies looking to connect buyer-question AI visibility tracking with expert-led content drafting.",
+      "zh": "希望将购买意象提问监测与团队专家知识共创、审核发布工作流打通的中小企业与服务代理团队。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Run a free no-account initial report to see which businesses AI names for sample customer questions, then monitor recurring buying-intent prompts and competitor share.",
+          "zh": "免注册生成初始免费报告核查 AI 在样本购买提问中推荐了哪些商家，并在付费版按月或按周持续追踪竞品回答份额。"
+        },
+        "summary": {
+          "en": "Audit sample buying questions free and track competitor answer share over time.",
+          "zh": "免费预览购买问题推荐情况并长期追踪竞品 AI 回答份额。"
+        },
+        "sourceUrls": [
+          "https://ghostart.io/",
+          "https://ghostart.io/pricing"
+        ],
+        "verifiedAt": "2026-12-08"
+      },
+      {
+        "description": {
+          "en": "Collect contributor expertise without requiring contributor seats, score drafts with Beige-ometer, route approvals, and measure subsequent AI mentions and citations.",
+          "zh": "面向内部或外部专家收集一线经验素材（无需额外账号），经 Beige-ometer 评分与审批后发布并回测引用变化。"
+        },
+        "summary": {
+          "en": "Draft, score, and approve expertise-led pages tied to prompt visibility.",
+          "zh": "结合提问曝光缺口协同撰写、评分与审批专业内容。"
+        },
+        "sourceUrls": [
+          "https://ghostart.io/pricing",
+          "https://ghostart.io/terms"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Free no-account initial report plus 7-day no-card trial. Prices excl. VAT/sales tax (selectable GBP/EUR/USD; 20% off annual): Starter $99/mo or £75/mo ($79/mo annual, $948/yr; 1 user, 2,500 credits, monthly checks on 4 engines, 300 pages/wk); Basic $249/mo or £187/mo ($199/mo annual, $2,388/yr; team, 6,000 credits, weekly checks on 6 engines, 1,000 pages/wk); Growth $499/mo or £375/mo ($399/mo annual, $4,788/yr; 15,000 credits, unlimited re-checks, 2,500 pages/wk, approval routing); Agency $249/mo ($199/mo annual, $2,388/yr; 6 prospect reports + $39 extra, white-label +$49/mo); Enterprise custom. Non-expiring credit top-ups available.",
+          "zh": "提供免登免费初检报告及 7 天免卡试用。付费套餐不含增值税/销售税（支持 GBP/EUR/USD 切换，年付省 20%）：Starter $99/月或 £75/月（年付折 $79/月、$948/年，单人、2,500 额度、4 引擎月检、300 页周检）；Basic $249/月或 £187/月（年付折 $199/月、$2,388/年，全员、6,000 额度、6 引擎周检、1,000 页）；Growth $499/月或 £375/月（年付折 $399/月、$4,788/年，15,000 额度、无限重测、2,500 页与审批流）；代理版 $249/月（年付折 $199/月，含 6 份潜在客户报告、白标另加 $49/月）；支持不过期额度加购包。"
+        },
+        "summary": {
+          "en": "Free report + 7d no-card trial; Starter $99 (£75), Basic $249 (£187), Growth $499 (£375)/mo ex-tax (20% off annual).",
+          "zh": "免费初检+7天免卡试用；Starter $99（£75）、Basic $249、Growth $499/月不含税（年付8折）。"
+        },
+        "sourceUrls": [
+          "https://ghostart.io/pricing"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Operated by Ghostart Ltd (UK, governed by England and Wales law). Starter is limited to 1 user, monthly sampling across 4 engines (excluding Claude and Google AI Mode), 1 on-demand re-check/month, and 300 site pages; weekly checks on all 6 engines and per-competitor answer share require Basic ($249/month) or higher. The product interface is currently English-only, and listed prices exclude VAT and sales tax.",
+          "zh": "由英国 Ghostart Ltd 运营（适用英格兰和威尔士法律）。Starter 限单人使用、仅每月监测 4 引擎（不含 Claude 与 Google AI Mode）、每月 1 次按需重测及 300 页站内巡检；六引擎周检与分竞品回答份额需 Basic（$249/月）起。当前操作界面仅支持英文，且标价不含增值税与销售税。"
+        },
+        "summary": {
+          "en": "Starter limited to 1 user, monthly 4-engine checks; 6-engine weekly & competitor share need Basic ($249/mo); UI English-only.",
+          "zh": "Starter 限单人与 4 引擎月检；六引擎周检与竞品份额需 Basic（$249/月）；界面仅英文。"
+        },
+        "sourceUrls": [
+          "https://ghostart.io/pricing",
+          "https://ghostart.io/about",
+          "https://ghostart.io/terms"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Choose Ghostart if you want buying-question tracking paired with expertise-capture content drafting, approval routing, and WordPress/Ghost/LinkedIn publishing; choose Atyla if you prefer pure daily prompt tracking with 95% statistical confidence intervals, technical audits, and API/MCP export starting at €89/month (excl. VAT).",
+          "zh": "希望将购买提问监测与专家素材采集、内容评分及 WordPress/Ghost/LinkedIn 协同发布结合起来时可选 Ghostart；若更看重纯监测层的每日采样、95% 置信区间统计与 API/MCP 数据导出，可对照 Atyla（Starter €89/月，不含税）。"
+        },
+        "alternativeSlug": "atyla",
+        "sourceUrls": [
+          "https://ghostart.io/pricing",
+          "https://ghostart.io/terms",
+          "https://www.atyla.io/en/pricing",
+          "https://www.atyla.io/en/method"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity",
+      "Google AI Overviews",
+      "Claude",
+      "Google AI Mode"
+    ],
+    "pricing": "Paid",
+    "sources": [
+      {
+        "label": {
+          "en": "Ghostart official homepage",
+          "zh": "Ghostart 官网"
+        },
+        "url": "https://ghostart.io/"
+      },
+      {
+        "label": {
+          "en": "Ghostart pricing",
+          "zh": "Ghostart 定价页"
+        },
+        "url": "https://ghostart.io/pricing"
+      },
+      {
+        "label": {
+          "en": "Ghostart about page",
+          "zh": "Ghostart 关于页"
+        },
+        "url": "https://ghostart.io/about"
+      },
+      {
+        "label": {
+          "en": "Ghostart Terms & Conditions",
+          "zh": "Ghostart 服务条款"
+        },
+        "url": "https://ghostart.io/terms"
+      },
+      {
+        "label": {
+          "en": "Ghostart Privacy Policy",
+          "zh": "Ghostart 隐私政策"
+        },
+        "url": "https://ghostart.io/privacy"
+      },
+      {
+        "label": {
+          "en": "Atyla pricing",
+          "zh": "Atyla 定价依据"
+        },
+        "url": "https://www.atyla.io/en/pricing"
+      },
+      {
+        "label": {
+          "en": "Atyla methodology",
+          "zh": "Atyla 采样方法说明"
+        },
+        "url": "https://www.atyla.io/en/method"
+      }
+    ],
+    "verifiedAt": "2026-12-08",
+    "status": "published",
+    "featuredOrder": 285,
+    "sponsored": false
+  },
+  {
+    "slug": "orion",
+    "name": "Orion",
+    "website": "https://useorion.ai/",
+    "category": "ai-traffic",
+    "logo": null,
+    "description": {
+      "en": "Estonian AEO/GEO platform combining unlimited Orion Bot Tracker (AI-originated referral sessions, LLM crawler hits, and citation attribution) with 7-factor GEO readiness scans, competitor benchmarks, and prompt monitoring.",
+      "zh": "爱沙尼亚 AEO/GEO 平台，在全套餐内置无流量上限的 Orion Bot Tracker（统计 AI 来源真人会话、大模型爬虫抓取及引用归因），同时提供 7 因子 GEO 诊断、竞品基准对比与提示词监测。"
+    },
+    "tags": {
+      "en": [
+        "AI crawler analytics",
+        "AI referral traffic",
+        "Prompt tracking"
+      ],
+      "zh": [
+        "AI 爬虫与日志",
+        "AI 引荐流量",
+        "提示词追踪"
+      ]
+    },
+    "features": {
+      "en": [
+        "Unlimited Orion Bot Tracker on every plan measuring AI-originated sessions, LLM crawler hits, and citation attribution",
+        "Runs 2–3 minute 7-factor GEO readiness audits (structure, entities, citations, authorship, freshness, performance, accessibility) with impact-estimated recommendations",
+        "Tracks 20–500 custom prompts and 2–10 competitor benchmarks across ChatGPT, Claude, Perplexity, and Gemini without per-engine gating"
+      ],
+      "zh": [
+        "全套餐标配无用量上限的 Orion Bot Tracker，追踪 AI 引荐访客会话、LLM 爬虫抓取频次与引用归因",
+        "2–3 分钟内完成涵盖内容结构、实体识别、引用、作者署名、时效性、性能与可访问性的 7 因子 GEO 审计并输出高影响修复建议",
+        "全档位不拆引擎收费，支持在 ChatGPT、Claude、Perplexity 与 Gemini 追踪 20–500 条提问词与 2–10 个竞品基准"
+      ]
+    },
+    "audience": {
+      "en": "Solo marketers, SaaS growth teams, and SEO agencies wanting uncapped AI bot/referral tracking alongside periodic GEO readiness audits and prompt monitoring.",
+      "zh": "希望在不限制 AI 爬虫与引荐流量事件数的前提下，兼顾定期 7 因子 GEO 审计与提示词监测的中小团队与代理机构。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Monitor AI-originated visitor sessions, LLM crawler requests, and citation attribution continuously with unlimited Bot Tracker included in Launch and Scale plans.",
+          "zh": "借助 Launch 与 Scale 套餐内置的无上限 Bot Tracker，持续记录大模型爬虫抓取命中、AI 助手引荐访问与页面引用归因。"
+        },
+        "summary": {
+          "en": "Track uncapped AI-referred visits and LLM crawler hits via Orion Bot Tracker.",
+          "zh": "通过 Orion Bot Tracker 无上限追踪 AI 引荐访问与爬虫命中。"
+        },
+        "sourceUrls": [
+          "https://useorion.ai/pricing"
+        ],
+        "verifiedAt": "2026-12-08"
+      },
+      {
+        "description": {
+          "en": "Run 7-factor GEO site audits and benchmark 20–500 prompts against up to 10 competitors across major AI engines to prioritize schema, entity, and content updates.",
+          "zh": "执行 7 因子 GEO 网站诊断并在主流 AI 引擎跟踪 20–500 条提示词与最多 10 个竞品对比，定位结构化数据与实体优化缺口。"
+        },
+        "summary": {
+          "en": "Run 7-factor GEO audits and benchmark prompt visibility against competitors.",
+          "zh": "执行 7 因子 GEO 审计并对比竞品提示词曝光表现。"
+        },
+        "sourceUrls": [
+          "https://useorion.ai/",
+          "https://useorion.ai/pricing"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Homepage notes a free-to-start option; published paid plans (USD/month): Launch $59/month (1 domain, 3 GEO scans/month, 20 tracked prompts, 2 competitor benchmarks, 5 recommendations/month, unlimited Bot Tracker), Scale $179/month (5 domains, 15 scans/month, 120 prompts, 5 competitor benchmarks, 15 recommendations/month, scheduled reports), and Partner custom scoped pricing (15 domains, 45 scans/month, 500 prompts, 10 benchmarks, quarterly Team Implementation). Extra scans cost $5 each; unused scans do not roll over.",
+          "zh": "官网首页标注支持免费起步；定价页公开月付方案（美元计价）：Launch $59/月（1 域名、每月 3 次 GEO 扫描、20 追踪词、2 竞品对比、5 条建议、无限 Bot Tracker）；Scale $179/月（5 域名、15 次扫描、120 追踪词、5 竞品、15 条建议与定时报告）；Partner 定制报价（15 域名、45 次扫描、500 词、10 竞品及季度团队代实施）。加购单次扫描 $5，当月未用扫描不结转。"
+        },
+        "summary": {
+          "en": "Free start noted; Launch $59/mo (3 scans, 20 prompts), Scale $179/mo (15 scans, 120 prompts), Partner custom; +$5/scan; unlimited Bot Tracker.",
+          "zh": "支持免费起步；Launch $59/月（3 扫/20 词）、Scale $179/月（15 扫/120 词）、Partner 定制；加购 $5/次；Bot Tracker 不限量。"
+        },
+        "sourceUrls": [
+          "https://useorion.ai/",
+          "https://useorion.ai/pricing"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Operated by Intelligent Product Artisans OÜ (Tallinn, Estonia, governed by Estonian law). Monthly GEO scans do not roll over ($5 per extra scan), and no annual discount or permanently free tier specifications are detailed on the pricing page. Homepage and pricing header list ChatGPT, Claude, Perplexity, and Gemini, whereas pricing FAQ JSON-LD additionally references Copilot and Meta AI.",
+          "zh": "由爱沙尼亚塔林 Intelligent Product Artisans OÜ 运营（适用爱沙尼亚法律）。月度 GEO 扫描次数月底清零不结转（加购 $5/次），定价页未披露年付折扣或永久免费档具体配额。官网正文仅列明 ChatGPT、Claude、Perplexity 与 Gemini 四引擎，定价页 FAQ 结构化数据另提及 Copilot 与 Meta AI，存在口径差异。"
+        },
+        "summary": {
+          "en": "Scans do not roll over ($5/scan); no published annual discount; 4-vs-6 engine copy discrepancy.",
+          "zh": "扫描次数不结转（$5/次）；未列年付优惠；4 与 6 引擎说明存在差异。"
+        },
+        "sourceUrls": [
+          "https://useorion.ai/",
+          "https://useorion.ai/pricing",
+          "https://useorion.ai/terms"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Choose Orion if you want unlimited AI session and LLM crawler tracking bundled with 7-factor GEO audits starting at $59/month; choose Stride if you need GA4-integrated AI referral attribution, prompt volume trends, and Scale+ edge crawler log streams starting at $89/month (Starter limited to ChatGPT).",
+          "zh": "需要不限流量的 AI 访问与爬虫追踪结合 7 因子 GEO 审计时可选 Orion（$59/月起）；若侧重深度对接 GA4 的引荐归因漏斗与 Scale 档边缘爬虫日志流，可对照 Stride（$89/月起，Starter 限 ChatGPT）。"
+        },
+        "alternativeSlug": "stride",
+        "sourceUrls": [
+          "https://useorion.ai/pricing",
+          "https://strideftw.com/",
+          "https://strideftw.com/features/ai-traffic",
+          "https://strideftw.com/features/crawler-logs"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "platforms": [
+      "ChatGPT",
+      "Claude",
+      "Perplexity",
+      "Gemini"
+    ],
+    "pricing": "Paid",
+    "sources": [
+      {
+        "label": {
+          "en": "Orion official homepage",
+          "zh": "Orion 官网"
+        },
+        "url": "https://useorion.ai/"
+      },
+      {
+        "label": {
+          "en": "Orion pricing and FAQ",
+          "zh": "Orion 定价与常见问题"
+        },
+        "url": "https://useorion.ai/pricing"
+      },
+      {
+        "label": {
+          "en": "Orion Terms of Service",
+          "zh": "Orion 服务条款"
+        },
+        "url": "https://useorion.ai/terms"
+      },
+      {
+        "label": {
+          "en": "Orion Privacy Policy",
+          "zh": "Orion 隐私政策"
+        },
+        "url": "https://useorion.ai/privacy"
+      },
+      {
+        "label": {
+          "en": "Stride official homepage",
+          "zh": "Stride 官网"
+        },
+        "url": "https://strideftw.com/"
+      },
+      {
+        "label": {
+          "en": "Stride AI traffic analytics",
+          "zh": "Stride AI 流量分析说明"
+        },
+        "url": "https://strideftw.com/features/ai-traffic"
+      },
+      {
+        "label": {
+          "en": "Stride crawler logs",
+          "zh": "Stride 爬虫日志说明"
+        },
+        "url": "https://strideftw.com/features/crawler-logs"
+      }
+    ],
+    "verifiedAt": "2026-12-08",
+    "status": "published",
+    "featuredOrder": 286,
+    "sponsored": false
+  },
+  {
+    "slug": "aeorank",
+    "name": "AEOrank",
+    "website": "https://github.com/vinpatel/aeorank",
+    "category": "geo-audit",
+    "logo": null,
+    "description": {
+      "en": "MIT-licensed open-source CLI, GitHub Action, and 11-framework plugin suite that scores crawler access and extractability across 12 weighted dimensions (0–100) and generates 8 AI-readiness files including llms.txt, schema.json, and robots-patch.txt.",
+      "zh": "MIT 协议开源 CLI、GitHub Action 与 11 套框架插件集，从 12 个加权维度按 0–100 评估网站对 AI 爬虫的可抓取性与内容可抽取度，并自动生成包含 llms.txt、schema.json 与 robots-patch.txt 在内的 8 个修复文件。"
+    },
+    "tags": {
+      "en": [
+        "Open source",
+        "CLI",
+        "AI readiness"
+      ],
+      "zh": [
+        "开源与自托管",
+        "命令行工具",
+        "AI 就绪度"
+      ]
+    },
+    "features": {
+      "en": [
+        "Scores websites 0–100 across 12 weighted dimensions (llms.txt, schema.org, content structure, AI crawler access, answer-first, FAQ/speakable, E-E-A-T, meta, citations, sitemap, HTTPS, freshness)",
+        "Generates 8 files via CLI or 11 framework plugins (Next.js, Astro, Nuxt, Remix, SvelteKit, Gatsby, Shopify, 11ty, VitePress, Docusaurus, WordPress)",
+        "Provides a GitHub App and GitHub Action (vinpatel/aeorank-action@v1) that can fail PRs below score thresholds or when GPTBot/ClaudeBot/PerplexityBot/Google-Extended are blocked"
+      ],
+      "zh": [
+        "按高/中/低权重覆盖 12 项技术与内容维度（llms.txt、Schema.org、内容结构、AI 爬虫权限、答案前置、FAQ 等）输出 0–100 评分",
+        "通过 CLI 或 Next.js、Astro、Nuxt、Shopify、WordPress 等 11 个框架插件直接生成 8 个标准化 AI 就绪修复文件",
+        "提供 GitHub App 与 GitHub Action，支持在 PR 中设置最低分数阈值或拦截 GPTBot/ClaudeBot/PerplexityBot/Google-Extended 被禁"
+      ]
+    },
+    "audience": {
+      "en": "Web developers, DevOps teams, and technical SEOs looking for a deterministic CI/CD crawler-readiness gate and automated llms.txt/schema file generation.",
+      "zh": "需要在研发与 CI/CD 流程中加入确定性 AI 爬虫门禁检查并自动生成 llms.txt 与结构化修复文件的开发团队及技术 SEO。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Run npx aeorank-cli@0.1.1 scan <url> locally or wire vinpatel/aeorank-action@v1 into GitHub workflows to block pull requests that disallow AI crawlers or drop below a score threshold.",
+          "zh": "在本地运行 npx aeorank-cli 扫描站点，或将 GitHub Action 接入流水线，防止 robots.txt 误封 AI 爬虫或评分回退合入主干。"
+        },
+        "summary": {
+          "en": "Score 12 AI-readiness dimensions via CLI and gate PRs if AI bots are blocked.",
+          "zh": "CLI 评分 12 项 AI 就绪度维度并在 PR 阶段拦截 AI 爬虫封禁。"
+        },
+        "sourceUrls": [
+          "https://github.com/vinpatel/aeorank",
+          "https://aeorank.dev/"
+        ],
+        "verifiedAt": "2026-12-08"
+      },
+      {
+        "description": {
+          "en": "Embed @aeorank/* framework integrations into Next.js, Astro, Nuxt, or Shopify Hydrogen builds to serve the 8 generated AEO files (llms.txt, llms-full.txt, CLAUDE.md, schema.json, etc.) at the site root.",
+          "zh": "在 Next.js、Astro、Nuxt 或 Shopify Hydrogen 项目中引入对应 @aeorank/* 插件，在构建时自动输出 8 个根目录 AI 辅助文件。"
+        },
+        "summary": {
+          "en": "Auto-generate and serve 8 AEO files via 11 framework plugins.",
+          "zh": "通过 11 个框架插件在站点根目录自动生成并托管 8 份修复文件。"
+        },
+        "sourceUrls": [
+          "https://github.com/vinpatel/aeorank"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Free open-source CLI, GitHub Action, and 11 framework plugins under the MIT License (Copyright 2026 Vin Patel) with unlimited local scans and no account required. An experimental hosted dashboard at app.aeorank.dev lists a Free tier (1 site, 3 scans/month) and Pro ($29, 5 sites, 50 scans/month).",
+          "zh": "CLI、GitHub Action 与 11 个框架插件依据 MIT 协议免费开源（Copyright 2026 Vin Patel），本地扫描免账号且不限次数。另设实验性质的托管看板 app.aeorank.dev，标注免费档 1 站/月测 3 次、Pro 档 $29（5 站/月测 50 次）。"
+        },
+        "summary": {
+          "en": "Free unlimited MIT CLI/Action/plugins; experimental hosted dashboard lists Free (3 scans/mo) and Pro $29.",
+          "zh": "MIT 开源 CLI/Action/插件完全免费不限量；实验性托管面板列有免费档与 Pro $29。"
+        },
+        "sourceUrls": [
+          "https://github.com/vinpatel/aeorank",
+          "https://raw.githubusercontent.com/vinpatel/aeorank/main/LICENSE",
+          "https://aeorank.dev/"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Measures site-side crawler access and extractability rather than querying live LLM answers or tracking brand mentions. fail-on-crawler-block is a GitHub Action input (missing robots.txt reports as unknown rather than blocked), not a CLI flag; the hosted dashboard at app.aeorank.dev is explicitly marked experimental (Clerk Development), and the repo notes npm 0.1.1 implements 12 dimensions while a 36-row catalog remains archived.",
+          "zh": "仅检测站点侧爬虫访问权限与可抽取度，不查询大模型实时回答或品牌提及。fail-on-crawler-block 为 GitHub Action 专属参数（缺失 robots.txt 记为未知而非拦截）；托管看板 app.aeorank.dev 标注为实验阶段，且仓库说明当前 npm 0.1.1 实际执行 12 项维度而非归档的 36 项清单。"
+        },
+        "summary": {
+          "en": "Site-side readiness only (no live LLM queries); crawler gate is Action-only; hosted app experimental.",
+          "zh": "仅测站点就绪度（不查实时回答）；爬虫拦截门禁仅限 Action；托管看板仍为实验版。"
+        },
+        "sourceUrls": [
+          "https://github.com/vinpatel/aeorank",
+          "https://aeorank.dev/"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Choose AEOrank (MIT) when you want a 12-dimension crawler/extractability score plus automated generation of 8 fix files (llms.txt, schema.json, etc.) via CLI or 11 framework plugins; choose Canonry Agent Readiness (MIT) if you need offline scanning of static build directories (./out, dist/) across 16 Reach/Read/Cite factors with PR diffing (compare) and agent JSON output.",
+          "zh": "需要在评估 12 项指标的同时自动生成 8 份修复文件并集成 Next.js/Astro 等框架插件时可选 AEOrank；若需在零网络下直接离线审计 ./out 或 dist/ 构建产物并执行 PR 前后对比（compare），可对照 Canonry Agent Readiness。"
+        },
+        "alternativeSlug": "canonry-agent-readiness",
+        "sourceUrls": [
+          "https://github.com/vinpatel/aeorank",
+          "https://raw.githubusercontent.com/vinpatel/aeorank/main/LICENSE",
+          "https://github.com/Canonry/agent-readiness",
+          "https://raw.githubusercontent.com/Canonry/agent-readiness/main/LICENSE"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "platforms": [],
+    "pricing": "Free",
+    "sources": [
+      {
+        "label": {
+          "en": "AEOrank GitHub repository",
+          "zh": "AEOrank GitHub 仓库"
+        },
+        "url": "https://github.com/vinpatel/aeorank"
+      },
+      {
+        "label": {
+          "en": "AEOrank official website",
+          "zh": "AEOrank 官网"
+        },
+        "url": "https://aeorank.dev/"
+      },
+      {
+        "label": {
+          "en": "AEOrank MIT LICENSE",
+          "zh": "AEOrank MIT 许可协议"
+        },
+        "url": "https://raw.githubusercontent.com/vinpatel/aeorank/main/LICENSE"
+      },
+      {
+        "label": {
+          "en": "Canonry Agent Readiness repository",
+          "zh": "Canonry Agent Readiness 对比仓库"
+        },
+        "url": "https://github.com/Canonry/agent-readiness"
+      },
+      {
+        "label": {
+          "en": "Canonry Agent Readiness MIT LICENSE",
+          "zh": "Canonry Agent Readiness 协议"
+        },
+        "url": "https://raw.githubusercontent.com/Canonry/agent-readiness/main/LICENSE"
+      }
+    ],
+    "verifiedAt": "2026-12-08",
+    "status": "published",
+    "featuredOrder": 287,
+    "sponsored": false
+  },
+  {
+    "slug": "chengda-geo",
+    "name": "程达 GEO",
+    "website": "https://onehubone.com/",
+    "category": "content-geo",
+    "logo": null,
+    "description": {
+      "en": "Chinese-market GEO monitoring and six-step content-distribution system by Shaanxi Youcheng E-Commerce, featuring 10-dimension GEO scoring, Doubao/DeepSeek/Kimi/Qwen/Yuanbao/ERNIE citation tracking, enterprise knowledge bases, and MCP/API on higher tiers.",
+      "zh": "陕西有程电子商务有限公司自研的中文 GEO 智能推流系统，围绕收集、分析、创作、分发、监测与反馈六环闭环提供 10 维 GEO 评分、豆包/DeepSeek/Kimi/千问/元宝/文心等国内平台引用监测、内容分发及 MCP/API 接口。"
+    },
+    "tags": {
+      "en": [
+        "Chinese AI search",
+        "Content workflows",
+        "MCP"
+      ],
+      "zh": [
+        "中文 AI 搜索",
+        "内容工作流",
+        "MCP"
+      ]
+    },
+    "features": {
+      "en": [
+        "Monitors brand mentions, citations, and sentiment across Doubao, DeepSeek, Kimi, Qwen, Yuanbao, ERNIE, Metaso, 360AI, Tiangong AI, and Baidu AI",
+        "Scores content against 10 GEO dimensions (citation density, semantic alignment, E-E-A-T, FAQ blocks, answer-first, freshness) and runs multi-platform content publishing",
+        "Includes a permanent free monitoring tier (10 terms, 5 posts/month) and unlocks full competitor tracking and MCP/API from All-in-One upward"
+      ],
+      "zh": [
+        "覆盖豆包、DeepSeek、Kimi、千问、元宝、文心一言、秘塔 AI、360AI、天工 AI 与百度 AI 等国内主流平台监测提及与引用排名",
+        "内置 10 维 GEO 评分（引文密度、语义对齐、E-E-A-T、FAQ 与答案前置等）、选题池、高潜问题文章生成与多平台内容分发",
+        "提供永久免费版（10 词监测、月发 5 篇），全能版起开放全维度竞品追踪、无人值守调度与 MCP/API"
+      ]
+    },
+    "audience": {
+      "en": "Chinese SMEs, agricultural/regional brands, and enterprise marketing teams targeting visibility across domestic Chinese AI search platforms.",
+      "zh": "面向豆包、DeepSeek、Kimi、千问、元宝等国内 AI 搜索生态建设结构化内容资产并监测引用曝光的中国中小企业、产业带品牌与政企客户。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Use the permanent Free tier to track 10 brand or product terms across domestic Chinese AI platforms, inspect citation trends, and publish up to 5 scored articles per month.",
+          "zh": "使用永久免费版监控 10 个品牌或产品词在国内主流 AI 平台的引用趋势，并基于 10 维 GEO 评分每月创作与发布 5 篇文章。"
+        },
+        "summary": {
+          "en": "Monitor 10 terms on domestic Chinese AI platforms and publish 5 scored articles/month free.",
+          "zh": "永久免费监测 10 个国内 AI 词条并每月发布 5 篇 10 维评分文章。"
+        },
+        "sourceUrls": [
+          "https://onehubone.com/pricing/",
+          "https://onehubone.com/faq/"
+        ],
+        "verifiedAt": "2026-12-08"
+      },
+      {
+        "description": {
+          "en": "Build an enterprise knowledge base (10–200 docs), automate unattended scheduled publishing and IndexNow/Baidu/Google submission, and integrate competitor tracking via MCP/API on All-in-One or Enterprise.",
+          "zh": "搭建企业专属知识库（10–200 篇），运行 30–180 天长周期无人值守分发及 IndexNow/百度/Google 主动提交，并在全能版及以上接入 MCP/API。"
+        },
+        "summary": {
+          "en": "Run knowledge-base-backed content distribution, active submissions, and MCP/API integration.",
+          "zh": "运行知识库内容分发、搜索引擎主动提交及全能版 MCP/API 集成。"
+        },
+        "sourceUrls": [
+          "https://onehubone.com/pricing/",
+          "https://onehubone.com/"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Free plan ¥0 permanently (10 tracked terms, citation tracking, 5 monthly posts, 20 crawls). Paid SaaS tiers (CNY; no online checkout, requires booking/contract): Pro ¥998/month or ¥9,980/year (>=1,000 terms, 50 posts/mo, 10 KB docs, 1 website template), All-in-One ¥2,980/month or ¥29,800/year (>=4,000 terms, 200 posts/mo, competitor tracking, MCP/API), Enterprise ¥98,000/year (>=10,000 terms, unlimited posts, custom dev). Managed agency plans also start at ¥30,000/month (Basic ¥30,000, Standard ¥60,000, Deep ¥100,000+/mo).",
+          "zh": "免费版 ¥0 永久免费（10 词监测、引用追踪、月发 5 篇、20 次抓取）。付费系统套餐（人民币计价，暂不支持在线支付需预约签约）：专业版 ¥998/月或 ¥9,980/年（≥1,000 词、月发 50 篇、10 篇知识库、1 个模板官网）；全能版 ¥2,980/月或 ¥29,800/年（≥4,000 词、月发 200 篇、竞品全维度追踪、MCP/API）；企业版 ¥98,000/年（≥10,000 词、不限发布与定制）。另设人工企业托管服务 ¥30,000/月起（基础 ¥30,000、标准 ¥60,000、深度 ¥100,000+/月）。"
+        },
+        "summary": {
+          "en": "Free ¥0 (10 terms); Pro ¥998/mo (¥9,980/yr), All-in-One ¥2,980/mo (¥29,800/yr), Enterprise ¥98,000/yr CNY; contract onboarding.",
+          "zh": "免费版 ¥0；专业版 ¥998/月（¥9,980/年）、全能版 ¥2,980/月、企业版 ¥98,000/年 CNY（需预约签约）。"
+        },
+        "sourceUrls": [
+          "https://onehubone.com/pricing/",
+          "https://onehubone.com/faq/"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Operated by Shaanxi Youcheng E-Commerce Co., Ltd. (founded 2018, ICP 陕ICP备2026022134号-1). Online self-serve payment is not supported (requires booking/contract); phase-1 free diagnostic reports are delivered manually within 1 business day. Default monitoring covers domestic Chinese engines (overseas engines require user-supplied network environment), monthly quotas reset without rollover, social media accounts/ICP/hosting are self-provided, and technical integration is quoted separately.",
+          "zh": "由陕西有程电子商务有限公司运营（陕ICP备2026022134号-1）。暂不支持在线支付，开通与升级需预约专人签约；免费诊断报告一期为人工 1 个工作日内出具。默认采集国内 AI 平台，对接 ChatGPT/Gemini 等海外平台需用户自备网络环境；月度配额月底清零不累计，自媒体账号、域名服务器与系统集成另行自备或单独报价。"
+        },
+        "summary": {
+          "en": "No online checkout (contract required); overseas AI needs own network; monthly quotas reset.",
+          "zh": "不支持在线支付（需预约签约）；海外平台需自备网络；月配额月底清零。"
+        },
+        "sourceUrls": [
+          "https://onehubone.com/pricing/",
+          "https://onehubone.com/faq/",
+          "https://onehubone.com/about/",
+          "https://onehubone.com/privacy/"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Choose Chengda GEO for a commercial Chinese-ecosystem GEO suite covering Doubao, DeepSeek, Kimi, Qwen, Yuanbao, and ERNIE with a ¥0 10-term free tier and optional managed services; choose GEOFlow (AGPL-3.0) if you have engineering capacity to self-host an open-source PHP/Laravel + PostgreSQL/pgvector content-and-monitoring stack on your own servers.",
+          "zh": "需要开箱覆盖豆包、DeepSeek、Kimi、千问、元宝与文心等国内平台的商业化 GEO 系统及免费监测入口时可选程达 GEO；若具备 PHP/Laravel 与 PostgreSQL/pgvector 运维能力、希望私有部署开源内容生产与爬虫监测系统，可对照 GEOFlow（AGPL-3.0）。"
+        },
+        "alternativeSlug": "geoflow",
+        "sourceUrls": [
+          "https://onehubone.com/pricing/",
+          "https://onehubone.com/faq/",
+          "https://github.com/yaojingang/GEOFlow",
+          "https://raw.githubusercontent.com/yaojingang/GEOFlow/main/LICENSE"
+        ],
+        "verifiedAt": "2026-12-08"
+      }
+    ],
+    "platforms": [
+      "Doubao",
+      "DeepSeek",
+      "Kimi",
+      "Qwen",
+      "Tencent Yuanbao",
+      "ERNIE",
+      "Metaso",
+      "Baidu AI",
+      "360AI",
+      "Tiangong AI"
+    ],
+    "pricing": "Freemium",
+    "sources": [
+      {
+        "label": {
+          "en": "Chengda GEO official homepage",
+          "zh": "程达 GEO 官网"
+        },
+        "url": "https://onehubone.com/"
+      },
+      {
+        "label": {
+          "en": "Chengda GEO pricing and feature matrix",
+          "zh": "程达 GEO 定价与功能矩阵"
+        },
+        "url": "https://onehubone.com/pricing/"
+      },
+      {
+        "label": {
+          "en": "Chengda GEO FAQ",
+          "zh": "程达 GEO 常见问题"
+        },
+        "url": "https://onehubone.com/faq/"
+      },
+      {
+        "label": {
+          "en": "Chengda GEO about page",
+          "zh": "陕西有程关于我们"
+        },
+        "url": "https://onehubone.com/about/"
+      },
+      {
+        "label": {
+          "en": "Chengda GEO privacy policy",
+          "zh": "程达 GEO 隐私政策"
+        },
+        "url": "https://onehubone.com/privacy/"
+      },
+      {
+        "label": {
+          "en": "GEOFlow GitHub repository",
+          "zh": "GEOFlow 对比仓库"
+        },
+        "url": "https://github.com/yaojingang/GEOFlow"
+      },
+      {
+        "label": {
+          "en": "GEOFlow AGPL-3.0 LICENSE",
+          "zh": "GEOFlow AGPL-3.0 协议"
+        },
+        "url": "https://raw.githubusercontent.com/yaojingang/GEOFlow/main/LICENSE"
+      }
+    ],
+    "verifiedAt": "2026-12-08",
+    "status": "published",
+    "featuredOrder": 288,
+    "sponsored": false
   }
 ]
