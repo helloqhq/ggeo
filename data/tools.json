@@ -54552,5 +54552,258 @@
     "status": "published",
     "featuredOrder": 288,
     "sponsored": false
+  },
+  {
+    "slug": "citepatch",
+    "name": "CitePatch",
+    "category": "ai-visibility",
+    "website": "https://citepatch.com/",
+    "logo": null,
+    "description": {
+      "en": "Monitor brand mentions, citations, and AI Shopping cards across up to 7 AI engines, draft reviewable GitHub PR or CMS fixes via Vera or MCP, and re-verify answers.",
+      "zh": "在最多 7 个 AI 引擎中监测品牌提及、引用来源与 AI 购物商品卡片，通过 Vera 或 MCP 生成可审阅的 GitHub PR 或 CMS 修改提案，并复测回答变化。"
+    },
+    "tags": {
+      "en": [
+        "Brand mentions",
+        "Prompt tracking",
+        "MCP"
+      ],
+      "zh": [
+        "品牌提及监测",
+        "提示词追踪",
+        "MCP"
+      ]
+    },
+    "features": {
+      "en": [
+        "Daily Visibility Monitor across up to 7 AI surfaces (ChatGPT, Gemini, Perplexity, Claude, Microsoft Copilot, Google AI Overviews, Google AI Mode), preserving verbatim answers and capture labels.",
+        "Brand Truth fact-checking, Prompt Explorer, sentiment tracking, and ranked AI Shopping card monitoring for e-commerce catalogs (ChatGPT and Google AI Mode).",
+        "Vera GEO agent and Playbooks turn cited gaps into reviewable GitHub, GitLab, or Bitbucket pull requests, CMS drafts (WordPress, Contentful, Wix), outreach drafts, or exportable zip patches.",
+        "OAuth 2.1 MCP server (including a read-only mode) plus Google Search Console, GA4, Cloudflare, and Slack integrations, alongside free technical site checkers and a preliminary audit."
+      ],
+      "zh": [
+        "在最多 7 个独立 AI 界面（ChatGPT、Gemini、Perplexity、Claude、Microsoft Copilot、Google AI Overviews 与 Google AI Mode）按日监测曝光，完整留存原始回答与采集方式标注。",
+        "支持对照已核准品牌事实核查偏误、提示词探索（Prompt Explorer）购买问题挖掘、情感倾向分析，以及面向电商品牌的 ChatGPT 与 Google AI Mode 购物卡片排名监测。",
+        "内置 Vera GEO 代理与行动方案将引用缺口转化为可审阅的 GitHub、GitLab 或 Bitbucket 拉取请求、WordPress/Contentful/Wix 草稿、外联草稿或离线补丁包，并支持上线后复测。",
+        "提供支持 OAuth 2.1（含只读端点）的 MCP 服务器，集成 Google Search Console、GA4、Cloudflare 与 Slack，并附带免注册技术检查器与初步免费审计。"
+      ]
+    },
+    "audience": {
+      "en": "In-house marketing teams, SEO and content managers, growth engineers, e-commerce brands, and agencies looking to connect multi-engine AI visibility tracking with reviewable page fixes.",
+      "zh": "希望将多引擎 AI 曝光监测与可审阅网页修改流程打通的内部营销团队、SEO 与内容负责人、增长工程师、电商品牌及代理商。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Run recurring buyer-intent prompts separately across up to seven AI search surfaces, preserving verbatim answers, competitor brand mentions, and cited third-party or owned URLs for audit.",
+          "zh": "在最多 7 个独立 AI 搜索界面上定期运行已确认的买家提示词，完整保留原始回答文本、竞品品牌提及以及第三方或自有页面的引用来源，便于复核取证。"
+        },
+        "summary": {
+          "en": "Track verbatim AI answers, mentions, and cited URLs per engine.",
+          "zh": "按引擎保留原始 AI 回答、提及与引用页面证据。"
+        },
+        "sourceUrls": [
+          "https://citepatch.com/",
+          "https://citepatch.com/product/visibility-monitor/"
+        ],
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "description": {
+          "en": "Trace missing brand citations to specific pages, draft reviewable fixes as GitHub, GitLab, or Bitbucket pull requests, CMS drafts (WordPress, Contentful, Wix), or exportable zip packages via Vera, and re-observe the same prompts after deployment.",
+          "zh": "将品牌露出缺口溯源至具体网页，借助 Vera 生成可审阅的修改提案——以 GitHub、GitLab 或 Bitbucket 拉取请求、WordPress/Contentful/Wix 草稿或压缩包形式交付，并在上线后以相同提示词复测变化。"
+        },
+        "summary": {
+          "en": "Draft human-approved PR or CMS patches and re-test same prompts.",
+          "zh": "生成人工审批的 PR 或 CMS 修改草稿并复测原提示词。"
+        },
+        "sourceUrls": [
+          "https://citepatch.com/",
+          "https://citepatch.com/pricing/",
+          "https://citepatch.com/about/"
+        ],
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "description": {
+          "en": "Monitor ranked product cards shown in ChatGPT and Google AI Mode for synced e-commerce catalogs, or expose workspace metrics, Brand Truth, technical checks, and draft scopes to external agents via the OAuth 2.1 MCP server.",
+          "zh": "同步电商品类目录以监测 ChatGPT 与 Google AI Mode 展示的购物商品卡片排名，或通过支持 OAuth 2.1 的 MCP 服务器向外部助手开放曝光数据、品牌事实、技术检查与草稿权限。"
+        },
+        "summary": {
+          "en": "Track AI Shopping cards and connect agents via OAuth 2.1 MCP.",
+          "zh": "追踪 AI 购物商品卡片并通过 OAuth 2.1 MCP 对接助手。"
+        },
+        "sourceUrls": [
+          "https://citepatch.com/",
+          "https://citepatch.com/pricing/",
+          "https://citepatch.com/mcp/"
+        ],
+        "verifiedAt": "2026-12-09"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "CitePatch Pro (EUR, excl. tax; 25% off on annual billing, monthly-equivalent rates shown): Connect €19/mo (€14/mo annual equiv., 1 project, 30 prompts, 6 engines excluding Claude, 25 competitors, 250 shopping products, MCP included, findings only without Vera or credits); Starter €79/mo (€59/mo annual equiv., unlimited domains/markets/languages, 30 prompts, all 7 engines including Claude, 1,000 AI credits/mo, 3 users, Vera and PR/CMS patches); Growth €249/mo (€187/mo annual equiv., 100 prompts, 3,000 credits, 2,000 products, unlimited users, 1-year history); Scale from €599/mo (€449/mo annual equiv., Talk to sales, 200 prompts, 50 competitors, 10,000 credits, 10,000 products, full history). Connect and Starter include a 7-day no-card free trial (project turns read-only afterward; data kept 30 days).",
+          "zh": "CitePatch Pro（欧元计价、不含税；年付享 75 折，页面按折算月价展示）：Connect 每月 19 欧元（年付折算每月 14 欧元，限 1 个项目、30 条提示词、6 个引擎不含 Claude、25 个竞品、250 个商品、含 MCP 与诊断发现但不含 Vera 与信用额度）；Starter 每月 79 欧元（年付折算每月 59 欧元，不限域名、市场与语言、30 条提示词、全 7 引擎含 Claude、每月 1,000 AI 额度、3 席位、含 Vera 与 PR/CMS 补丁）；Growth 每月 249 欧元（年付折算每月 187 欧元，100 条提示词、3,000 额度、2,000 个商品、不限席位、1 年历史）；Scale 每月 599 欧元起（年付折算每月 449 欧元起，需联系销售，200 条提示词、50 个竞品、10,000 额度、10,000 个商品、完整历史）。Connect 与 Starter 均提供 7 天免绑卡试用，到期后项目转为只读并保留数据 30 天。"
+        },
+        "summary": {
+          "en": "Pro (EUR, excl. tax; 25% off annual): Connect €19/mo (6 engines, no Vera), Starter €79/mo, Growth €249/mo, Scale €599+/mo; 7-day no-card trial on Connect/Starter.",
+          "zh": "Pro（欧元、不含税；年付 75 折）：Connect 19 欧元/月（6 引擎无 Vera）、Starter 79 欧元/月、Growth 249 欧元/月、Scale 599 欧元起/月；前两档含 7 天免绑卡试用。"
+        },
+        "sourceUrls": [
+          "https://citepatch.com/pricing/",
+          "https://citepatch.com/en/legal/terms/"
+        ],
+        "verifiedAt": "2026-12-09"
+      },
+      {
+        "description": {
+          "en": "CitePatch Autopilot is billed separately (EUR, excl. tax; 3-day card-required trial if unused): Grow €25/month (€300/year, 30 articles/month at 1/day, 24h review veto, measured in 4 engines plus Search Console) and Scale €143/month (€1,716/year, 120 articles/month at 4/day, all 7 engines, brand claim fixes and source outreach letters). Autopilot carries a 90-day refund guarantee tied solely to Search Console clicks/impressions on one continuously connected project. A preliminary Free Audit and standalone web checkers (robots.txt, llms.txt, crawler, schema) are available without signup.",
+          "zh": "CitePatch Autopilot 独立计费（欧元、不含税；未使用过试用时提供 3 天绑卡试用）：Grow 每月 25 欧元（每年 300 欧元，每月 30 篇、每日 1 篇，发布前设 24 小时否决期，覆盖 4 个引擎与 Search Console）；Scale 每月 143 欧元（每年 1,716 欧元，每月 120 篇、每日 4 篇，覆盖全部 7 个引擎并支持纠偏虚假品牌描述与向引用来源发函）。Autopilot 首期 90 天退款保证仅依据单项目连续授权的 Search Console 点击/展示数据判定，不包含 AI 提及承诺。另有免注册初步免费审计与 robots.txt、llms.txt 等独立网页检查工具。"
+        },
+        "summary": {
+          "en": "Autopilot (EUR, excl. tax; 3-day card trial): Grow €25/mo (€300/yr, 4 engines), Scale €143/mo (€1,716/yr, 7 engines); plus free prelim audit & checkers.",
+          "zh": "Autopilot（欧元、不含税；3 天绑卡试用）：Grow 25 欧元/月（年付 300 欧元，4 引擎）、Scale 143 欧元/月（年付 1,716 欧元，7 引擎）；另提供免费初查与工具。"
+        },
+        "sourceUrls": [
+          "https://citepatch.com/pricing/",
+          "https://citepatch.com/autopilot/",
+          "https://citepatch.com/en/legal/terms/"
+        ],
+        "verifiedAt": "2026-12-09"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Operated by CitePatch S.L. (Barcelona, Spain; EU-hosted data; Stripe billing; Terms and Privacy state they have not yet been reviewed by outside counsel). Self-service signup requires a business email (public domains like Gmail/Outlook.com are blocked). Engine scope and capture methods differ by tier and surface: Connect excludes Claude (6 engines), Autopilot Grow covers 4 engines, and while ChatGPT, Gemini, Perplexity, and Claude are queried directly, Copilot, Google AI Overviews, and Google AI Mode use browser capture. Patch publishing requires human approval and never auto-merges; no rankings or AI citation guarantees are offered.",
+          "zh": "由西班牙巴塞罗那 CitePatch S.L. 运营（数据托管于欧盟、通过 Stripe 结算；官网条款与隐私声明明确注明尚未经过外部律师审查）。自助注册须使用企业邮箱（不支持 Gmail、Outlook.com 等公共邮箱）。引擎覆盖与采集方式因版本和平台而异：Connect 不含 Claude（仅 6 引擎），Autopilot Grow 仅测 4 引擎；ChatGPT、Gemini、Perplexity 与 Claude 为直接查询，Copilot、Google AI Overviews 与 Google AI Mode 为浏览器采集。补丁不会自动合并上线，须人工审批；官方明确不保证排名或 AI 引用结果。"
+        },
+        "summary": {
+          "en": "Business email required; Connect excludes Claude & Autopilot Grow checks 4 engines; mixed direct/browser capture; legal docs unreviewed by counsel.",
+          "zh": "须企业邮箱注册；Connect 不含 Claude、Autopilot Grow 仅 4 引擎；混用直接与浏览器采集；法律文案未获外部律师审查。"
+        },
+        "sourceUrls": [
+          "https://citepatch.com/product/visibility-monitor/",
+          "https://citepatch.com/pricing/",
+          "https://citepatch.com/security/",
+          "https://citepatch.com/en/legal/terms/",
+          "https://citepatch.com/en/legal/privacy/"
+        ],
+        "verifiedAt": "2026-12-09"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Both CitePatch and Promvia AI price in EUR (excl. tax), monitor major AI assistants, provide an MCP server, and draft reviewable GitHub PR or CMS fixes rather than stopping at dashboards: CitePatch adds 7-day no-card trials on Connect (€19/mo, 6 engines) and Starter (€79/mo, 7 engines including Copilot, unlimited domains, 30 prompts, daily checks, Vera agent) plus an optional Autopilot publishing tier (€25–€143/mo), while requiring a business email and offering no permanent free subscription; Promvia AI provides a permanent Free plan (1 site, 5 questions, weekly Perplexity after first check), a €19/mo Lite tier (3 fixed engines weekly), AI referral revenue tracking, and €9 one-time PDF reports.",
+          "zh": "CitePatch 与 Promvia AI 均以欧元计价（不含税）、覆盖主流 AI 助手并提供 MCP 服务及可审阅的 GitHub PR 或 CMS 修复方案，不止步于数据看板：CitePatch 提供 Connect（19 欧元/月、6 引擎）与 Starter（79 欧元/月、含 Copilot 的全 7 引擎、不限域名、30 条提示词每日监测与 Vera 代理）7 天免绑卡试用，并可选配 Autopilot 自动内容发布产品（每月 25 至 143 欧元），但须企业邮箱注册且无长期免费监控档；Promvia AI 则提供长期免费版（1 站点、5 问题、首查后 Perplexity 每周监测）、19 欧元/月 Lite（3 固定引擎周检）、AI 引荐收入统计及 9 欧元单次 PDF 报告。"
+        },
+        "alternativeSlug": "promvia-ai",
+        "sourceUrls": [
+          "https://citepatch.com/",
+          "https://citepatch.com/pricing/",
+          "https://citepatch.com/en/legal/terms/",
+          "https://promvia.app/",
+          "https://promvia.app/pricing"
+        ],
+        "verifiedAt": "2026-12-09"
+      }
+    ],
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Perplexity",
+      "Claude",
+      "Microsoft Copilot",
+      "Google AI Overviews",
+      "Google AI Mode"
+    ],
+    "pricing": "Paid",
+    "sources": [
+      {
+        "label": {
+          "en": "CitePatch official homepage",
+          "zh": "CitePatch 官网首页"
+        },
+        "url": "https://citepatch.com/"
+      },
+      {
+        "label": {
+          "en": "CitePatch Visibility Monitor overview",
+          "zh": "CitePatch 可见性监测产品页"
+        },
+        "url": "https://citepatch.com/product/visibility-monitor/"
+      },
+      {
+        "label": {
+          "en": "CitePatch Pro and Autopilot pricing",
+          "zh": "CitePatch Pro 与 Autopilot 定价页"
+        },
+        "url": "https://citepatch.com/pricing/"
+      },
+      {
+        "label": {
+          "en": "CitePatch Autopilot overview",
+          "zh": "CitePatch Autopilot 产品页"
+        },
+        "url": "https://citepatch.com/autopilot/"
+      },
+      {
+        "label": {
+          "en": "CitePatch MCP server documentation",
+          "zh": "CitePatch MCP 服务器文档"
+        },
+        "url": "https://citepatch.com/mcp/"
+      },
+      {
+        "label": {
+          "en": "About CitePatch",
+          "zh": "CitePatch 关于我们"
+        },
+        "url": "https://citepatch.com/about/"
+      },
+      {
+        "label": {
+          "en": "CitePatch Security overview",
+          "zh": "CitePatch 安全说明页"
+        },
+        "url": "https://citepatch.com/security/"
+      },
+      {
+        "label": {
+          "en": "CitePatch Terms of Service",
+          "zh": "CitePatch 服务条款"
+        },
+        "url": "https://citepatch.com/en/legal/terms/"
+      },
+      {
+        "label": {
+          "en": "CitePatch Privacy Notice",
+          "zh": "CitePatch 隐私声明"
+        },
+        "url": "https://citepatch.com/en/legal/privacy/"
+      },
+      {
+        "label": {
+          "en": "Promvia AI homepage comparison evidence",
+          "zh": "Promvia AI 首页选型比较依据"
+        },
+        "url": "https://promvia.app/"
+      },
+      {
+        "label": {
+          "en": "Promvia AI pricing comparison evidence",
+          "zh": "Promvia AI 定价选型比较依据"
+        },
+        "url": "https://promvia.app/pricing"
+      }
+    ],
+    "verifiedAt": "2026-12-09",
+    "status": "published",
+    "featuredOrder": 289,
+    "sponsored": false
   }
 ]
