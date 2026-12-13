@@ -57377,5 +57377,441 @@
     "status": "published",
     "featuredOrder": 304,
     "sponsored": false
+  },
+  {
+    "slug": "geo-tracker-ai",
+    "name": "GEO Tracker AI",
+    "category": "ai-visibility",
+    "website": "https://geotrackerai.com/",
+    "logo": null,
+    "description": {
+      "en": "Track brand mentions, cited URLs, and competitors across ChatGPT, Perplexity, Gemini, Google AI Mode, and AI Overviews, with action drafts and a 14-day outcome loop.",
+      "zh": "在 ChatGPT、Perplexity、Gemini、Google AI Mode 与 AI Overviews 中监测品牌提及、引用来源与竞品，提供行动草稿及 14 天效果复测闭环。"
+    },
+    "tags": {
+      "en": [
+        "Brand mentions",
+        "Prompt tracking",
+        "MCP"
+      ],
+      "zh": [
+        "品牌提及监测",
+        "提示词追踪",
+        "MCP"
+      ]
+    },
+    "features": {
+      "en": [
+        "Scheduled weekly and priority daily buyer-question tracking across up to 5 AI engines (ChatGPT, Perplexity, Google AI Mode, Gemini, and Google AI Overviews), saving full responses and citations.",
+        "Transparent 0-100 GEO Score combining weighted engine mention rates and recommendation quality, paired with competitor Share of Voice, loss analysis, and a 14-day Outcome Loop.",
+        "Citation Source Intelligence generating review-only outreach, Reddit, HN, email, and GitHub PR drafts (never auto-posting) while skipping frozen sources, plus a 16-bot AI Crawlability Monitor and free /grader Snapshot.",
+        "Read-only OAuth 2.1 MCP server (mcp:read) for ChatGPT, Claude, Codex, and Claude Code, Google Search Console correlation, CSV/JSON export, and Email/Slack alerts on higher tiers."
+      ],
+      "zh": [
+        "在最多 5 个 AI 引擎（ChatGPT、Perplexity、Google AI Mode、Gemini 与 Google AI Overviews）定期按周监测买家问题及高优先问题按日追踪，完整留存原始回答与引用页面。",
+        "公开 0-100 分 GEO Score 计算公式（按引擎权重汇总提及率与推荐强度），并结合竞品声量份额、失分原因分析与 14 天效果回测闭环。",
+        "引用来源洞察为 Reddit、Hacker News、邮件及 GitHub PR 生成仅作审阅的行动草稿（不自动代发，并自动规避已归档或锁定页面），附带 16 类爬虫可抓取性监测与免绑卡免费快照检查。",
+        "支持 ChatGPT、Claude、Codex 与 Claude Code 的只读 OAuth 2.1 MCP 服务器、Google Search Console 关联分析、CSV/JSON 导出及高阶套餐的邮件与 Slack 告警。"
+      ]
+    },
+    "audience": {
+      "en": "Founder-led B2B SaaS, developer-tool, and marketing teams seeking transparent AI visibility tracking, cited-source outreach drafts, and verifiable post-edit re-measurement.",
+      "zh": "希望获得透明 AI 曝光监测、引用渠道行动草稿及可验证改后复测闭环的创始人主导型 B2B SaaS、开发者工具与营销团队。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Run scheduled weekly buyer-question checks (plus up to 20 daily priority prompts on paid plans) across up to five AI engines, storing verbatim answers, brand recommendations, and cited URLs.",
+          "zh": "在最多 5 个 AI 引擎按周定期运行买家问题监测（付费高阶版另含最多 20 个每日高优先问题），完整保存原始回答、品牌推荐及引用页面链接。"
+        },
+        "summary": {
+          "en": "Track buyer-question mentions, answers, and citations.",
+          "zh": "监测买家问题品牌提及、原始回答与引用。"
+        },
+        "sourceUrls": [
+          "https://geotrackerai.com/",
+          "https://geotrackerai.com/methodology",
+          "https://geotrackerai.com/pricing?compare=all"
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      {
+        "description": {
+          "en": "Inspect why competitors win losing queries, generate review-only outreach or GitHub PR drafts for live cited sources, audit 16 AI crawlers, and verify changes with a 14-day Outcome Loop.",
+          "zh": "分析竞品在失分问题中胜出的原因，针对可互动的活跃引用来源生成仅作审阅的外联或 GitHub PR 草稿，检查 16 类 AI 爬虫可抓取性，并用 14 天效果回测核验改动关联。"
+        },
+        "summary": {
+          "en": "Diagnose competitor wins, draft fixes, and re-measure.",
+          "zh": "诊断竞品胜出原因、生成修复草稿并复测。"
+        },
+        "sourceUrls": [
+          "https://geotrackerai.com/about",
+          "https://geotrackerai.com/pricing?compare=all"
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      {
+        "description": {
+          "en": "Connect ChatGPT, Claude, Codex, or Claude Code to saved visibility projects through a read-only OAuth 2.1 MCP server, or run a one-time free Snapshot on three buyer questions without a card.",
+          "zh": "通过只读 OAuth 2.1 MCP 服务器将已保存的监测项目接入 ChatGPT、Claude、Codex 或 Claude Code，或免绑卡运行覆盖 3 个买家问题的免费快照检查。"
+        },
+        "summary": {
+          "en": "Read saved results via MCP or run free Snapshot.",
+          "zh": "经只读 MCP 读取结果或运行免费快照。"
+        },
+        "sourceUrls": [
+          "https://geotrackerai.com/integrations",
+          "https://geotrackerai.com/grader"
+        ],
+        "verifiedAt": "2026-12-13"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Free workspace is $0/month (no card required) for 1 tracked domain, 1 weekly Perplexity question (1 read), 10 stored questions, 5 manual checks/week (UTC), read-only top-3 competitors and citations, Search Console sync, 1/week manual 16-bot crawlability check, and the 14-day Outcome Loop. A separate no-card Free GEO Snapshot (/grader, email required) tests 3 buyer questions once on ChatGPT Search and Perplexity.",
+          "zh": "Free 永久免费版为 0 美元/月（无需绑卡），支持 1 个域名、每周 1 个 Perplexity 问题（单次采样）、10 个保存问题、每周 5 次手动检查（UTC 重置）、只读前 3 名竞品与引用、Search Console 关联、每周 1 次手动 16 类爬虫检查及 14 天效果回测。另提供免绑卡免费 GEO 快照（/grader，需邮箱接收报告），在 ChatGPT Search 与 Perplexity 单次测试 3 个买家问题。"
+        },
+        "summary": {
+          "en": "Free $0/mo (1 Perplexity q/wk); free 3-q Snapshot.",
+          "zh": "免费版 $0/月（Perplexity 周检 1 题）；免费 3 题快照。"
+        },
+        "sourceUrls": [
+          "https://geotrackerai.com/pricing?compare=all",
+          "https://geotrackerai.com/grader"
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      {
+        "description": {
+          "en": "All paid plans price in USD plus applicable tax (annual billing prepays 10 months to save 17%): Starter $39/mo ($32.50/mo, $390/yr; 15 weekly questions, ChatGPT & Perplexity, 3 competitors, 3 manual checks/day); Pro $129/mo ($107.50/mo, $1,290/yr; 50 weekly questions, 5 daily Hero Prompts, 4 engines adding Google AI Mode & Gemini, 5 competitors, MCP, CSV/JSON export; optional 14-day card-required trial for first-time subscribers); Business $349/mo ($290.83/mo, $3,490/yr; 150 weekly, 10 daily, 5 engines adding Google AI Overviews, 15 competitors, email & Slack alerts); Scale $899/mo ($749.17/mo, $8,990/yr; 500 weekly, 20 daily, 5 engines, 50 competitors). First paid charge has a 30-day money-back guarantee.",
+          "zh": "付费套餐均以美元计价并另加适用税费，年付一次预付 10 个月费用（省 17%）：Starter $39/月（年付折合 $32.50/月，$390/年；每周 15 题、ChatGPT 与 Perplexity、3 个竞品、每日 3 次手动检查）；Pro $129/月（年付折合 $107.50/月，$1,290/年；每周 50 题、5 个每日高优先题、4 引擎含 Google AI Mode 与 Gemini、5 个竞品、MCP 与 CSV/JSON 导出；首次订阅可选绑卡 14 天试用）；Business $349/月（年付折合 $290.83/月，$3,490/年；每周 150 题、10 个每日题、5 引擎含 Google AI Overviews、15 个竞品及邮件/Slack 告警）；Scale $899/月（年付折合 $749.17/月，$8,990/年；每周 500 题、20 个每日题、5 引擎、50 个竞品）。首期付费享 30 天退款保证。"
+        },
+        "summary": {
+          "en": "USD + tax: Starter $39, Pro $129, Business $349, Scale $899/mo (17% off annual); 30-day first-charge refund.",
+          "zh": "美元+税：Starter $39、Pro $129、Business $349、Scale $899/月（年付省 17%）；首期 30 天可退。"
+        },
+        "sourceUrls": [
+          "https://geotrackerai.com/pricing?compare=all",
+          "https://geotrackerai.com/refund-policy"
+        ],
+        "verifiedAt": "2026-12-13"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Engine access is tiered: Free covers only Perplexity, Starter covers ChatGPT & Perplexity, Pro adds Google AI Mode & Gemini, and Google AI Overviews requires Business or Scale; Microsoft Copilot and Claude are not monitored. Scans run via DataForSEO endpoints and Perplexity Sonar/Agent API outside signed-in personal chat sessions, Gemini requests do not force web search, and answers vary by location and run. All plans currently track 1 domain (Business 3 / Scale 10 multi-domain marked coming soon).",
+          "zh": "引擎与功能随套餐解锁：Free 仅含 Perplexity，Starter 含 ChatGPT 与 Perplexity，Pro 增加 Google AI Mode 与 Gemini，Google AI Overviews 需 Business 或 Scale；不监测 Microsoft Copilot 与 Claude。监测通过 DataForSEO 与 Perplexity Sonar/Agent API 在未登录个人会话外运行，Gemini 请求不强制联网搜索，且结果随地区和采样波动。当前所有套餐仅追踪 1 个域名（Business 3 域名 / Scale 10 域名标注即将推出）。"
+        },
+        "summary": {
+          "en": "Tiered engines (AI Overviews Business+); 1 domain; no Copilot/Claude; API/provider capture.",
+          "zh": "分档解锁引擎（AI Overviews 需 Business+）；限 1 域名；无 Copilot/Claude；接口采集。"
+        },
+        "sourceUrls": [
+          "https://geotrackerai.com/pricing?compare=all",
+          "https://geotrackerai.com/methodology"
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      {
+        "description": {
+          "en": "Standard monitoring runs weekly (1-3 reads per prompt depending on tier) rather than daily across all questions; daily Hero Prompts (5/10/20 slots) require Pro or above. Citation drafts require manual review and posting (no auto-publishing), the MCP server is read-only (cannot trigger scans or spend credits), and the 14-day Outcome Loop records dated before/after associations rather than causal proof.",
+          "zh": "标准监测按周执行（每题 1–3 次采样视套餐而定），仅 Pro 及以上对 5/10/20 个高优先问题提供日检。引用草稿需人工审阅与发布（不自动代发），MCP 服务器仅支持只读查询（不能发起扫描），14 天效果回测仅记录时间前后关联而非因果证明。"
+        },
+        "summary": {
+          "en": "Weekly baseline (daily slots Pro+); drafts-only; read-only MCP; non-causal outcome loop.",
+          "zh": "默认周检（日检需 Pro+）；仅生成草稿；MCP 只读；效果回测非因果证明。"
+        },
+        "sourceUrls": [
+          "https://geotrackerai.com/pricing?compare=all",
+          "https://geotrackerai.com/integrations",
+          "https://geotrackerai.com/about"
+        ],
+        "verifiedAt": "2026-12-13"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Both GEO Tracker AI and Promvia AI offer a permanent free weekly Perplexity tier alongside paid multi-engine workspaces, citation drafts, and Search Console/MCP support. GEO Tracker AI prices in USD ($39-$899/mo, 17% annual discount), includes Gemini in Pro ($129/mo) and a transparent 0-100 GEO Score formula plus 14-day outcome tracking, but excludes Claude and tracks one domain per workspace; Promvia AI prices in EUR (€19-€499/mo, plus a €9 one-time 6-engine report), includes Claude from Starter (€49/mo) and 5-15 sites on higher tiers, while gating Gemini behind optional add-ons.",
+          "zh": "GEO Tracker AI 与 Promvia AI 均提供永久免费的 Perplexity 周检档位及付费多引擎监测、内容草稿与 MCP 支持。GEO Tracker AI 以美元计价（$39–$899/月，年付省 17%），Pro（$129/月）起包含 Gemini，并公开 0–100 分 GEO Score 公式与 14 天效果回测，但不含 Claude 且当前全套餐限 1 个域名；Promvia AI 以欧元计价（€19–€499/月，另有 €9 单次 6 引擎报告），Starter（€49/月）起含 Claude 且高阶套餐支持 5–15 个站点，但将 Gemini 列为可选扩展。"
+        },
+        "alternativeSlug": "promvia-ai",
+        "sourceUrls": [
+          "https://geotrackerai.com/pricing?compare=all",
+          "https://geotrackerai.com/methodology",
+          "https://promvia.app/",
+          "https://promvia.app/pricing"
+        ],
+        "verifiedAt": "2026-12-13"
+      }
+    ],
+    "platforms": [
+      "ChatGPT",
+      "Perplexity",
+      "Google AI Mode",
+      "Gemini",
+      "Google AI Overviews"
+    ],
+    "pricing": "Freemium",
+    "sources": [
+      {
+        "label": {
+          "en": "GEO Tracker AI homepage",
+          "zh": "GEO Tracker AI 官网首页"
+        },
+        "url": "https://geotrackerai.com/"
+      },
+      {
+        "label": {
+          "en": "GEO Tracker AI pricing and plan comparison",
+          "zh": "GEO Tracker AI 定价与方案对比"
+        },
+        "url": "https://geotrackerai.com/pricing?compare=all"
+      },
+      {
+        "label": {
+          "en": "GEO Tracker AI measurement methodology",
+          "zh": "GEO Tracker AI 测量方法说明"
+        },
+        "url": "https://geotrackerai.com/methodology"
+      },
+      {
+        "label": {
+          "en": "GEO Tracker AI MCP integrations",
+          "zh": "GEO Tracker AI MCP 集成文档"
+        },
+        "url": "https://geotrackerai.com/integrations"
+      },
+      {
+        "label": {
+          "en": "GEO Tracker AI Free GEO Snapshot",
+          "zh": "GEO Tracker AI 免费 GEO 快照工具"
+        },
+        "url": "https://geotrackerai.com/grader"
+      },
+      {
+        "label": {
+          "en": "GEO Tracker AI about and roadmap",
+          "zh": "GEO Tracker AI 关于与产品原则"
+        },
+        "url": "https://geotrackerai.com/about"
+      },
+      {
+        "label": {
+          "en": "GEO Tracker AI refund policy",
+          "zh": "GEO Tracker AI 退款政策"
+        },
+        "url": "https://geotrackerai.com/refund-policy"
+      },
+      {
+        "label": {
+          "en": "Promvia AI homepage comparison evidence",
+          "zh": "Promvia AI 官网比较依据"
+        },
+        "url": "https://promvia.app/"
+      },
+      {
+        "label": {
+          "en": "Promvia AI pricing comparison evidence",
+          "zh": "Promvia AI 定价比较依据"
+        },
+        "url": "https://promvia.app/pricing"
+      }
+    ],
+    "verifiedAt": "2026-12-13",
+    "status": "published",
+    "featuredOrder": 305,
+    "sponsored": false
+  },
+  {
+    "slug": "notfair-google-ai-traffic-calculator",
+    "name": "NotFair Google AI Traffic Calculator",
+    "category": "ai-traffic",
+    "website": "https://notfair.co/free-tools/google-ai-traffic-calculator",
+    "logo": null,
+    "description": {
+      "en": "Free no-login calculator that computes Google AI Overviews and AI Mode share of Web clicks, impressions, and CTR from Search Console chart totals.",
+      "zh": "免登录免费在线计算器，基于 Google Search Console 报告总计数据，拆算 AI Overviews 与 AI Mode 在网页点击、展示及点击率中的占比。"
+    },
+    "tags": {
+      "en": [
+        "Google AI traffic",
+        "Search Console",
+        "Free calculator"
+      ],
+      "zh": [
+        "Google AI 流量",
+        "Search Console",
+        "免费计算器"
+      ]
+    },
+    "features": {
+      "en": [
+        "Computes AI click share, AI impression share, AI CTR, and overall Web CTR from four user-entered Search Console chart totals (All Web results and Generative AI clicks and impressions).",
+        "Prevents double-counting by treating Generative AI clicks and impressions as a subset already included in Google's overall Web totals, matching Google Search Console's post-May 18, 2026 reporting rules.",
+        "Instant browser-based calculation with an illustrative sample dataset, reset button, and diagnostic guidance for comparing AI CTR against overall CTR without Search Console OAuth or sign-up.",
+        "Includes documentation for querying both overall and generativeAi Search Console scopes automatically via NotFair's separate hosted MCP connector (search_console_runScript)."
+      ],
+      "zh": [
+        "根据手动输入的四项 Search Console 汇总数据（全部网页点击与展示、生成式 AI 点击与展示），即时计算 AI 点击占比、AI 展示占比、AI 点击率与整体点击率。",
+        "遵循 Google Search Console 自 2026 年 5 月 18 日起的统计口径，将生成式 AI 点击与展示视为整体网页汇总的子集，避免重复累加。",
+        "无需登录或授权 Search Console 账号即可在浏览器本地使用，内置示例数值、一键重置及 AI 点击率与整体点击率差异解读提示。",
+        "附带独立文档指引，可通过 NotFair 另行提供的托管 MCP 连接器（search_console_runScript）分别拉取 overall 与 generativeAi 报告口径数据。"
+      ]
+    },
+    "audience": {
+      "en": "SEO managers, growth analysts, and site owners reviewing Google Search Console performance who want a quick, no-auth way to isolate AI Overviews and AI Mode traffic share.",
+      "zh": "希望免授权快速从 Google Search Console 整体表现中拆分 AI Overviews 与 AI Mode 流量占比及点击率表现的 SEO 负责人、增长分析师与站长。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Calculate the exact percentage of Google Web clicks and impressions coming from AI Overviews and AI Mode over a completed reporting period using Search Console chart totals.",
+          "zh": "使用完整统计周期内的 Search Console 图表汇总数据，准确计算 Google 网页点击与展示中来自 AI Overviews 和 AI Mode 的占比。"
+        },
+        "summary": {
+          "en": "Calculate AI click and impression share from GSC totals.",
+          "zh": "基于 GSC 汇总计算 AI 点击与展示占比。"
+        },
+        "sourceUrls": [
+          "https://notfair.co/free-tools/google-ai-traffic-calculator"
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      {
+        "description": {
+          "en": "Compare Generative AI CTR with overall Web CTR to spot pages or devices driving click-rate gaps, or automate pulling both Search Console scopes with NotFair's optional MCP connector.",
+          "zh": "对比生成式 AI 点击率与整体网页点击率以排查拖累点击率的页面或设备，也可配合 NotFair 可选 MCP 连接器自动拉取两项口径的 Search Console 数据。"
+        },
+        "summary": {
+          "en": "Compare AI CTR vs overall CTR without double-counting.",
+          "zh": "对比 AI 点击率与整体点击率并避免重复计数。"
+        },
+        "sourceUrls": [
+          "https://notfair.co/free-tools/google-ai-traffic-calculator",
+          "https://notfair.co/docs/platforms/search-console"
+        ],
+        "verifiedAt": "2026-12-13"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "The Google AI Traffic Calculator at /free-tools/google-ai-traffic-calculator is free ($0 USD) with no login, no card, and no Search Console OAuth required. Automating Search Console queries via NotFair's separate hosted MCP platform offers a Free plan (7-day unlimited access, then 300 operations/month with unlimited Search Console and Analytics properties) and Growth ($99/mo billed monthly, or $950/yr billed annually at ~$79/mo for unlimited operations and 5 shared ad account slots).",
+          "zh": "该计算器页面（/free-tools/google-ai-traffic-calculator）完全免费（$0 USD），无需注册、绑卡或授权 Search Console。若需通过 NotFair 另行提供的托管 MCP 平台自动拉取相关报告，平台自身提供免费入门版（前 7 天无限制，之后每月 300 次操作且不限 Search Console 与分析账号数量）与 Growth 方案（月付 $99/月，或年付 $950/年折合每月约 $79，含无限操作与 5 个共享广告账号名额）。"
+        },
+        "summary": {
+          "en": "Calculator is free, no login; optional NotFair MCP Free (300 ops/mo) or Growth $99/mo.",
+          "zh": "计算器免费免登录；可选 NotFair MCP 免费版（300 次/月）或 Growth $99/月。"
+        },
+        "sourceUrls": [
+          "https://notfair.co/free-tools/google-ai-traffic-calculator",
+          "https://notfair.co/pricing"
+        ],
+        "verifiedAt": "2026-12-13"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Requires manually entering property-level chart totals from Google Search Console (summing page rows can double-count impressions), covers only Google Search Console's combined AI Overviews and AI Mode report available from May 18, 2026 onward, and excludes ChatGPT, Perplexity, individual citation counts, position data, or causal click-replacement claims.",
+          "zh": "需手动输入 Search Console 资源级图表汇总数据（若自行累加页面行可能重复计算展示次数）；仅覆盖 Google Search Console 自 2026 年 5 月 18 日起提供的合并版 AI Overviews 与 AI Mode 数据，不包含 ChatGPT、Perplexity 引荐、单条引用次数、排名位置或因果替代归因。"
+        },
+        "summary": {
+          "en": "Manual GSC chart totals only; Google AI Overviews/AI Mode combined (since 2026-05-18); no ChatGPT/Perplexity.",
+          "zh": "需手动输入 GSC 图表汇总；仅含合并版 Google AI 报告（2026-05-18 起）；不含其他引擎。"
+        },
+        "sourceUrls": [
+          "https://notfair.co/free-tools/google-ai-traffic-calculator",
+          "https://notfair.co/docs/platforms/search-console"
+        ],
+        "verifiedAt": "2026-12-13"
+      },
+      {
+        "description": {
+          "en": "While the standalone calculator requires no account or permissions, fetching live overall and generativeAi Search Console totals automatically requires connecting a verified property to a NotFair workspace via Google OAuth (webmasters scope) and an MCP client; Google's finalized Search Console data also lags by roughly 2-3 days.",
+          "zh": "计算器本身无需账号或权限，但若要自动拉取实时 overall 与 generativeAi 报告，需另行注册 NotFair 工作区并通过 Google OAuth（webmasters 权限）连接已验证网站及 MCP 客户端；此外 Search Console 最终数据存在约 2–3 天延迟。"
+        },
+        "summary": {
+          "en": "Automation needs NotFair OAuth workspace; GSC finalized data lags 2-3 days.",
+          "zh": "自动拉取需授权 NotFair 工作区；GSC 最终数据延迟约 2–3 天。"
+        },
+        "sourceUrls": [
+          "https://notfair.co/docs/platforms/search-console",
+          "https://notfair.co/privacy"
+        ],
+        "verifiedAt": "2026-12-13"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "NotFair Google AI Traffic Calculator and Microsoft Clarity AI Visibility measure different parts of AI traffic: NotFair's browser calculator takes four manual Google Search Console chart totals to isolate combined AI Overviews and AI Mode click/impression share and CTR with zero site script or login, whereas Microsoft Clarity installs a free analytics script (plus optional server/CDN log integrations) to track AI crawler activity and actual landing-page referral sessions from AI assistants such as ChatGPT and Perplexity.",
+          "zh": "NotFair Google AI Traffic Calculator 与 Microsoft Clarity AI Visibility 衡量 AI 流量的不同环节：前者为免登录、免装代码的浏览器计算器，依据手动输入的 Google Search Console 汇总拆分 AI Overviews 与 AI Mode 的点击、展示占比及点击率；后者需在站点部署免费统计代码（并可选接服务器或 CDN 日志），用于监测 AI 爬虫抓取及来自 ChatGPT、Perplexity 等助手的实际落地页引荐会话。"
+        },
+        "alternativeSlug": "microsoft-clarity-ai-visibility",
+        "sourceUrls": [
+          "https://notfair.co/free-tools/google-ai-traffic-calculator",
+          "https://learn.microsoft.com/en-us/clarity/ai-visibility/citations-dashboard",
+          "https://learn.microsoft.com/en-us/clarity/ai-visibility/bot-activity-overview"
+        ],
+        "verifiedAt": "2026-12-13"
+      }
+    ],
+    "platforms": [
+      "Google AI Overviews",
+      "Google AI Mode"
+    ],
+    "pricing": "Free",
+    "sources": [
+      {
+        "label": {
+          "en": "NotFair Google AI Traffic Calculator",
+          "zh": "NotFair Google AI 流量计算器"
+        },
+        "url": "https://notfair.co/free-tools/google-ai-traffic-calculator"
+      },
+      {
+        "label": {
+          "en": "NotFair Search Console MCP documentation",
+          "zh": "NotFair Search Console MCP 文档"
+        },
+        "url": "https://notfair.co/docs/platforms/search-console"
+      },
+      {
+        "label": {
+          "en": "NotFair pricing",
+          "zh": "NotFair 定价页面"
+        },
+        "url": "https://notfair.co/pricing"
+      },
+      {
+        "label": {
+          "en": "NotFair privacy policy",
+          "zh": "NotFair 隐私政策"
+        },
+        "url": "https://notfair.co/privacy"
+      },
+      {
+        "label": {
+          "en": "Microsoft Clarity citations dashboard comparison evidence",
+          "zh": "Microsoft Clarity 引用仪表盘比较依据"
+        },
+        "url": "https://learn.microsoft.com/en-us/clarity/ai-visibility/citations-dashboard"
+      },
+      {
+        "label": {
+          "en": "Microsoft Clarity bot activity comparison evidence",
+          "zh": "Microsoft Clarity 爬虫活动比较依据"
+        },
+        "url": "https://learn.microsoft.com/en-us/clarity/ai-visibility/bot-activity-overview"
+      }
+    ],
+    "verifiedAt": "2026-12-13",
+    "status": "published",
+    "featuredOrder": 306,
+    "sponsored": false
   }
 ]

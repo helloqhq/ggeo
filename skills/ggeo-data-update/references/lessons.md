@@ -64,13 +64,13 @@
 - 症状：`task.finish({keep:false})` 抛 TypeError（keep 须为 "all" 或非空标签数组）；脚本间 JS 变量不共享。
 - 根因：ego lite API 约定 keep 为 "all" 或 Page 标签数组；任务空间/标签跨调用持久，但脚本变量不持久。
 - 修复／预防：收尾先 `await page.close()` 再单独脚本 `await task.finish({keep:[]})`；跨调用用 `taskSpace(<spaceId>)` 恢复并 `(await task.pages())[0]` 取回标签；多步核验中间勿提前调 `finish({keep:"all"})`，否则标签控制权交还用户后后续无法操作；`Page` 无 `setViewportSize` 方法，切换移动/桌面视口用 `await page.cdp("Emulation.setDeviceMetricsOverride", ...)` 与 `clearDeviceMetricsOverride`；导航与测量拆成两次调用，evaluate 内不要触发 location.href 跳转。Page 没有 `getByText`/`goBack`，点击用 evaluate 内 `el.click()`；evaluate 回调不能引用 Node 变量，需作为第二参数传入；慢站 `page.goto` 超时但「navigation committed」时直接继续读取，不重开空间。第三轮 guzu.ai 首页 20 秒超时后同为 committed，继续读取成功；任务空间若在两次校验之间被回收，用同一目标名重新 `taskSpace()` 建空间即可，不要卡在旧 id 上重试。Gmail 等 SPA 的 `goto` 与 `reload` 等待 load 均会超时，重载超时后标题已更新、snapshot 即可读到邮件正文，不必反复重试导航；若 Gmail 离线 Service Worker 导致 `/sync/` 请求反复 60 秒超时，可先执行 `await page.cdp("Network.setBypassServiceWorker", { bypass: true })` 再导航，无需清理 Cookie 或存储。Gmail 的「View entire message」会在受管弹窗中打开独立文档，原页面的 `waitForFunction` 可能超时；直接检查 `task.page("p2")` 的标题与正文即可，读完关闭该弹窗。第六轮旧 TaskSpace 被回收后按同一目标名新建空间并记录新 ID；移动端截图前若用默认 `scrollIntoView`，平滑滚动会让截图仍停在页首，应传 `behavior: "instant"`、等待 `scrollY` 达到目标，并先处理遮挡的 Cookie banner。2026-11-28 轮中文清理后的两张移动端截图再次遇到默认滚动停页首；既然 DOM 已确认对比容器和滚动能力，最终未重复消耗时间截图，改用 DOM 几何检查完成复核。2026-12-01 轮使用 CDP 视口覆盖一次性完成桌面端与 390×844 移动端共 16 个详情页与搜索/分类检查。2026-12-02 轮继续以 `Network.setBypassServiceWorker` 稳定读取与回复 Gmail，并用同一空间的 `p2` 完成官网核验及桌面/移动端预览检查。2026-12-03 轮通过 `ego-browser nodejs`（ESM 须动态导入 `node:fs/promises`）统一核验 6 个动态定价页及 30 个新增详情页、14 个分类页和 10 组站内搜索。2026-12-04 轮确认 `ego-browser nodejs` 需通过标准 heredoc `<<'EOF'`（不加 `-` 参数或外部路径）传脚本并同步调用 `task.page("p1")`；完成 6 个动态定价/AGB 页面核验与 30 个详情页、14 个分类页及 16 组搜索 QA。2026-12-09 轮继续以 `Network.setBypassServiceWorker` 稳定读取与回复 Gmail，并在同一空间以 `p2` 完成官网核验及桌面/移动端预览检查。2026-12-10 轮确认 `page.evaluate()` 内并发 `fetch()` 必须设置 `AbortSignal.timeout(8000)` 防止单页挂起拖垮整批任务（且 `raw.githubusercontent.com` 存在严格 `connect-src 'none'` CSP，不可在页面内跨域 `fetch` 改用 `goto` 或在 `github.com` 源内请求）；完成 30 个详情页桌面/移动端、14 个分类页与 60 组站内搜索 QA。
-- 记录：首次 2026-11-17 · 最近 2026-12-10 · 命中 15 次 · [搜集记录](../../../docs/research/2026-12-10-geo-sites.md)
+- 记录：首次 2026-11-17 · 最近 2026-12-13 · 命中 16 次 · [轮次记录](../../../docs/data-updates/2026-12-13-email-submissions.md)
 
 ### L-12 定价页默认展示年付折算价，需切到月付再读
 - 症状：Honeyb 定价页默认勾选 Annual，卡片显示 $23/$63/$159「每月」并注明每年账单，直接读取会把年付折算价当成标准月价；切到 Monthly 后为 $29/$79/$199。SEOcrawl 定价页另有币种选择器，切换后金额随之变化。
 - 根因：定价组件把折扣周期设为默认视图，折算月价与标准月价只差一个开关；币种选择器会改变显示金额而非套餐内容。
 - 修复／预防：读取定价页时先确认当前计费周期与币种标签，必要时点击月付/年付或币种切换后再提取；记录标准月价、年付折算月价与实际年账单分别是什么，促销折扣单独注明期限与性质。切换后重新读取卡片文本，不复用切换前的数值。注意反向陷阱（Geoptie 2026-11-23）：静态 HTML 显示的价格与页面上「Pay annually」标注不一定同属一个计费周期，选中态是 JS 组件状态，先在真实浏览器确认当前勾选的是月付还是年付再取数。另有两种非周期证据：Pixis 的 credits 每月更新不等于 $100/$400 标价按月收费；Moz 的首年 $950/$1,719/$2,868 不是永久年价，VisibAI 的“付 10 个月得 12 个月”也未公布年度总额，均不得推算。RecoRadar 的创始折扣与 Black Friday 首付折扣均标为临时促销，不替换标准套餐价格。2026-11-28 轮 SoRank 切到 Monthly 后，套餐卡片显示促销价而详细对比表仍显示另一组金额；切换动作成功不等于两个区域同步，必须分别提取。MentionedOn 页面只显示 `$`，通过官方 JSON-LD 的 `priceCurrency: "USD"` 确认币种；SoRank 同样由 JSON-LD 确认 USD。2026-12-03 轮 `Localo` 默认视图呈现 Black Friday 七折月付，勾选 `Pay yearly` 才展示年付常规折算；`Alhena` 默认年付 83 折，切到 `Monthly` 后显现标准月付价；`GeoRankers` 切换未改写季度价则据实记录季度计费。2026-12-04 轮复核 `Alhena` 月付切换（$239/$599/$1,199）与 `Listable Labs` 年付切换（$890/$2,490/$4,000/yr），并区分 `GeoStars` 德语/英语页 EUR 含税外常规月价与 8 折年付折算价。2026-12-06 轮复核 `Loamly` 时发现其静态 SSR HTML 与真实浏览器水合后币种背离（SSR 为 `$29/$89/$199`，客户端水合后仍显示 `€29/€89/€199` 与 `$89.00/month` 混排），验证动态定价仍须以真实浏览器最终渲染为准。2026-12-08 轮在 `ego-browser` 实操切换 `Ghostart` USD/GBP 与月/年付、`Shoptank` Annual 20% 折扣及 `GMBapi` 4 个门店数量档位，同时复核 `Loamly` 水合后币种冲突仍未消除。2026-12-09 轮在 CitePatch 定价页点击 `Annual save 25%` 确认 Pro 年付折算月价（€14/€59/€187/€449），并读取引擎图标 `title`/`alt` 属性核实 `Connect` 仅 6 引擎不含 Claude。
-- 记录：首次 2026-11-18 · 最近 2026-12-09 · 命中 10 次 · [轮次记录](../../../docs/data-updates/2026-12-09-citepatch-submission.md)
+- 记录：首次 2026-11-18 · 最近 2026-12-13 · 命中 11 次 · [轮次记录](../../../docs/data-updates/2026-12-13-email-submissions.md)
 
 ### L-13 新工具部署后站内搜索受索引缓存影响
 - 症状：详情页已返回 200，线上 `/assets/directory.json` 已含新条目，但用户搜索新工具名暂时无结果；过几分钟自行恢复。
@@ -100,19 +100,19 @@
 - 症状：搜集轮 5 个计划新增候选中 3 个（Geoptie、Trakkr、AIclicks）已完成官网核验后才发现早已收录，Conductor 靠临场印象排除；大量核验工作浪费，新增数从 8 修正为 5。
 - 根因：候选筛选阶段靠记忆判断「像不像新工具」，全量 `normalizeWebsite` 机械比对没有在「决定收录」节点执行；厂商榜单文章（D-07）带来的熟悉名字尤其容易被误判为新工具。
 - 修复／预防：把机械查重作为收录决定的强制门槛——任何候选写「可收录」结论前，先用 node 脚本把候选域名/名称与 `data/tools.json` 全表归一比对（hostname 去 www + pathname，加产品名与 slug 双向 grep）；榜单文章提到的新名字在打开官网核验前先过查重。发现已收录时不新增，若官网资料已有变化（如 Geoptie 新出公开月付档）记为下轮数据更新建议，不在发现轮顺手改动既有条目。第五轮 6 个拟新增候选均在深入录入前完成全量查重，结果为 `hits: []`。第六轮 6 个拟新增候选与 2 个暂缓候选同样先过全量归一化与名称／slug 查重；录入后重跑 132 个官网仍无重复。第七轮写入后复查时，排除自身必须使用候选的稳定 slug；用名称自动生成的 slug 会把 `pixelmojo-radar` 误判为自身命中，修正排除条件后 7 个新增均为 `hits: []`。2026-11-28 轮 7 个拟新增/暂缓候选在深入录入前完成查重，写入后再次核对 147 条记录；6 个新增网站均只命中自身。80 工具轮对全部批次候选求并集后发现 GEO Visibility Lab 跨 ai-visibility/prompts 重复，从 prompts 移除并换用 DataForSEO；最终 81 个合格候选按每类 10 条选取 80 条，原有 147 条、候选 slug/名称/规范化网址与新增集合均无重复。2026-12-03 轮 15 个新增候选在收录前跑完与现有 237 条（含 `draft`/`hidden`）的全量归一化网址、HTTP 跳转及名称/slug 查重，全部 `slugHit: false | urlHit: false`。2026-12-04 轮对 40+ 个初筛候选及最终 15 个拟收录工具执行 HTTP 重定向探测及与 252 条存量数据的全量查重，全部 `slugHit: false | urlHit: false`。2026-12-06 轮对 30+ 个候选及最终 10 个新增工具执行 HTTP 重定向探测及与 268 条存量数据的全量查重，全部 `slugHit: false | urlHit: false`。2026-12-08 轮对 25+ 个候选及最终 10 个新增工具执行 HTTP 重定向探测及与 278 条存量数据的全量查重，排除 `TrySight`（`sight-ai`）、`Ansvisor` 与 `GEOly`，全部新增 `slugHit: false | urlHit: false`。2026-12-10 轮对 40+ 个候选及最终 15 个新增工具执行与 289 条存量数据的全量查重（并注意避免 `github.com` 宿主前缀误报全部开源工具），排除已关联 `geoready` 的 `Auriti-Labs/geo-optimizer-skill`、已关联 `sougeo` 的 `YOOTeam/SouGEO-CLI` 及独立插件 `crawlpod-ai-visibility`，全部新增 `slugHit: false | urlHit: false`。
-- 记录：首次 2026-11-23 · 最近 2026-12-10 · 命中 12 次 · [搜集记录](../../../docs/research/2026-12-10-geo-sites.md)
+- 记录：首次 2026-11-23 · 最近 2026-12-13 · 命中 13 次 · [轮次记录](../../../docs/data-updates/2026-12-13-email-submissions.md)
 
 ### L-16 新增双语批次补扫繁体与中英混排
 - 症状：结构校验通过后，新工具中文正文仍出现「內容」等繁体／混排用字，英文与中文的事实范围需人工对齐。
 - 根因：校验器只检查双语字段存在与证据结构，不判断文字脚本质量；批量录入时容易保留模型生成中的繁体字或整段英文短语。
 - 修复／预防：只对本轮新增记录扫描中文字段的繁体专用字与中英文相邻片段，再人工复核命中；不要机械替换「据／查／款」等简繁通用字。修正文案不刷新事实核验日，随后重跑 validate、build、test。第六轮首次正则把「行／理／容」等简繁通用字纳入，产生大量误报；收窄为繁体专用字符后 6 条新增记录 `hits: []`。第七轮把「內容」「明確」「條款」等词直接塞进字符类，会拆成「容／明／款」并误报大量简体正文；应改用繁体专用词或显式简繁映射，最终 7 条新增 `hits: []`。第八轮 Sway、RecoRadar 两条新增记录使用繁体专用字符扫描，结果均为空。2026-11-28 轮 6 条新增记录繁体专用字扫描为空；人工复核仍发现 listings、grounding、claims 等中英混排，改为中文表达后重新运行验证、构建与测试。2026-12-03 轮 15 条新增记录繁体专用字扫描均为 `NONE`，仅保留专有产品名、套餐名、AI 平台名、技术协议与路径缩写。2026-12-04 轮 15 条新增记录繁体专用字扫描为 0 命中，并同步清除正文中的 Markdown 反引号（因模板按纯文本转义，存量 `data/tools.json` 保持 0 反引号）。2026-12-06 轮 10 条新增记录保持 0 繁体专用字与 0 反引号，并在写前人工复核修正一处中文 `audience` 中的英文单词混用。2026-12-08 轮 10 条新增记录保持 0 繁体专用字、0 反引号与 0 残留标记（脚本自检再次确认字符类中须排除 `追`/`推` 等简繁通用字）。2026-12-10 轮 15 条新增记录保持 0 繁体专用字、0 反引号与 0 残留标记，并全量打印中文 ASCII 词项人工复核无普通英文单词混排。
-- 记录：首次 2026-11-25 · 最近 2026-12-10 · 命中 10 次 · [搜集记录](../../../docs/research/2026-12-10-geo-sites.md)
+- 记录：首次 2026-11-25 · 最近 2026-12-13 · 命中 11 次 · [轮次记录](../../../docs/data-updates/2026-12-13-email-submissions.md)
 
 ### L-17 摘要需与完整描述和官方配额逐项对齐
 - 症状：结构校验与双语检查通过后，独立复核仍发现摘要遗漏加税、一次性计费、站点／竞品／内容产出配额，或把不同数据保留规则合并成一句。
 - 根因：摘要为压缩文案，批量录入时只保留价格与部分功能；校验器证明字段和来源齐全，但不判断摘要是否覆盖完整描述中的选型关键事实。
 - 修复／预防：对新增或更新的 `pricingDetails`、`limitations` 逐条比较 description 与 summary，保留账期、税费、关键配额、加购和未知状态；审计建议也必须回到官方源核实，未公布次数写“未公布”，不补推测数字。修正后重跑 validate、build、test，并检查中英比较表。第六轮重点保留 Surva 月付／年账单／刷新频率／深度追踪上限，以及 Maya 基础引擎／加购、文章周期未明、17% 年付未给总额、14 天退款附条件等口径。第七轮重点保留 Pixis 计费周期未知、Moz 首年账单与 Starter AI 配额未知、VisibAI 年付无总额与评分冲突、Shruwd 免费回答测量和月度日志额度并存。第八轮保留 Sway 的每日/每月抽样、查询与品牌查询配额、API/站点交付门槛，以及 RecoRadar 的审计定义、DataForSEO 依赖、Top Pick 加购和临时促销属性。2026-11-28 轮重点保留 MentionedOn 年付总额与月配额、Agent Monitor 事件上限与停止接收、Mencoro 的 checks 权重和含税口径、Cite42 充值/调用单位、Attensira 的 credits 与响应数，以及 SoRank 标准价与促销卡片冲突。2026-12-03 轮逐项对齐 Cloro（按月与年付 20% 折扣及提示词上限）、AmICited（Starter 仅年付）、AEOsome（SKU 档位与 Shopify 专属修复）、AEO God Mode（免费 10 点与 Pro/Growth 年付及站点数）、Stride（Scale+ 爬虫日志与单模型入口）及 Localo（常规价、黑五 7 折与年付折算）。2026-12-04 轮逐项对齐 PinMeTo（分三档门店规模与按模块定制）、Presence Scout（分档解锁引擎与共享词库）、GeoVector（Gemini 仅免费档/全 6 引擎需 Growth $499）、GeoStars（积分月末清零与 Claude 5x/Grok 10x 扣点）、Listable Labs（3 基础模型+付费加购且不退款）、Alhena（随客服套件捆绑计费）、Visiby（Lite 不含简报与日更门槛）、SiteTest.ai（单次买断与免费报告默认公开）。2026-12-06 轮逐项对齐 Atyla（EUR 不含税、1 品牌/1 市场与每 3 天/每周引擎频率）、AI SEO Tracker（$49 一次性与周更 Basic/Pro 及不按比例退款）、妙蛙 GEO（¥99/¥699 无自动续费与 11 付 12 年付及首轮后月付不退）、GeoReady（仅 Perplexity/美区 AI Overviews 自动查询，其余手贴）与各开源工具的 BYOK/自托管前提及每日消费上限。2026-12-08 轮逐项对齐 Clixera Ai 与 GMBapi 的 `$` 币种未明口径、Citelity 与 Ghostart 不含税与额外加购单价、Orion 扫描次数不结转及 4/6 引擎口径差异、程达 GEO 签约制及月配额清零，以及 AICW AI Mentions/auto-geo/AEOrank 的 BYOK 与实验托管边界。2026-12-10 轮逐项对齐 GBPPromote 单店 $57 vs 2–7 店 $19 单价口径、SourceTrack 条款免费降级与定价页未列配额差异、GrowthPro AI 模块化加购与印度 18% GST、Canlah AI 托管合同与 3 个月自助门槛、ThriveStack citedby 按量计费与 MentionScout 独立高级引擎池。
-- 记录：首次 2026-11-25 · 最近 2026-12-10 · 命中 10 次 · [搜集记录](../../../docs/research/2026-12-10-geo-sites.md)
+- 记录：首次 2026-11-25 · 最近 2026-12-13 · 命中 11 次 · [轮次记录](../../../docs/data-updates/2026-12-13-email-submissions.md)
 
 ### L-18 Pages 部署 500 先区分服务故障与代码失败
 - 症状：Actions 的校验、构建、测试与静态上传均成功，但 Deploy to GitHub Pages 在创建 deployment 时返回 status 500。
@@ -124,7 +124,7 @@
 - 症状：用只在 `summary` 中出现的词组搜索新工具，结果为空，容易误判为搜索索引遗漏。
 - 根因：`src/app.mjs` 的搜索 haystack 包含名称、description、tags、features 和详情 description，不包含 `summary`；摘要为展示压缩文案，不是搜索索引来源。
 - 修复／预防：搜索 QA 先从上述实际索引字段选独特原词，再核对名称、标签、功能或详情 description 能否命中；`summary` 词组无结果不构成缺陷，不为测试修改产品或搜索代码。中文还需保持词语连续，避免自行删掉“的”等字。第七轮用 Shruwd 详情中的“100,000 crawler-log lines”和“每月 100,000 行爬虫日志”均唯一命中；Radar/Lumina 名称查询出现彼此，是正文互引形成的相关结果，不是重复记录。2026-11-28 轮 6 个新增名称在中英搜索均命中对应详情；Agent Monitor 返回较多相关结果，检查目标链接是否存在即可，不把相关结果数量误判为重复或索引遗漏。2026-12-03 轮在真实浏览器中对 15 个新增工具执行 10 组中英名称与索引字段原词查询（如 `Shopify, WooCommerce or Stripe orders`、`开源中英双语 GEO 工作台`、`四层网站依赖链审计` 等），全部命中对应详情页（`searchMisses: []`）。2026-12-04 轮使用索引字段原词对 15 个新增工具执行 16 组中英站内搜索 QA。2026-12-06 轮再次确认 `audience` 与 `summary` 均不进入 `src/app.mjs` 搜索 haystack；改用实际索引字段（名称、`description`、`tags`、`features`、`useCases.description`）中的原词后 10 个新增工具中英搜索全部命中。2026-12-08 轮使用名称与 `useCases.description` 原词执行 40 组中英站内搜索 QA，全部命中（`searchMisses: []`）。2026-12-10 轮使用名称与 `useCases.description` 原词执行 60 组中英站内搜索 QA，全部命中（`searchMisses: []`）。
-- 记录：首次 2026-11-26 · 最近 2026-12-10 · 命中 9 次 · [搜集记录](../../../docs/research/2026-12-10-geo-sites.md)
+- 记录：首次 2026-11-26 · 最近 2026-12-13 · 命中 10 次 · [轮次记录](../../../docs/data-updates/2026-12-13-email-submissions.md)
 
 ### L-20 客户侧不训练限制不等于厂商承诺
 - 症状：Moz General Conditions 禁止订阅者用服务数据训练 AI，容易被误写成“Moz 承诺不训练”；其隐私政策并未具体说明 AI Visibility 的处理商、提示词处理或自身不训练立场。
@@ -136,7 +136,7 @@
 - 症状：完成官网核验后直接回复申请人，可能遗漏 JSON 写入、研究记录或最终验证，导致回复中的“已收录”与实际目录状态不一致。
 - 根因：邮件沟通与代码/数据修改属于不同工作流，浏览器标签页不会自动反映本地构建结果。
 - 修复／预防：邮件提交按“读信→查重→官网核验→写入数据与研究记录→validate/build/test→本地预览→回复”的顺序执行；回复前确认实际 slug、分类、featuredOrder、验证结果与预览状态，不在写入和验证前承诺已上线。
-- 记录：首次 2026-11-27 · 最近 2026-12-09 · 命中 4 次 · [轮次记录](../../../docs/data-updates/2026-12-09-citepatch-submission.md)
+- 记录：首次 2026-11-27 · 最近 2026-12-13 · 命中 5 次 · [轮次记录](../../../docs/data-updates/2026-12-13-email-submissions.md)
 
 ### L-22 搜索摘要中的旧价格不覆盖当前官网定价
 - 症状：Sway 的搜索结果摘要仍显示 from $79，当前官方定价页的 Starter 为 $99 USD/月。
@@ -148,7 +148,7 @@
 - 症状：Agent Monitor 的 `innerText` 未包含 Free 方案细节，初看只有卡片，容易误判免费档缺少配额或与 14 天试用冲突。
 - 根因：FAQ 使用 `<details>` 或折叠容器，隐藏答案通常不参与 `innerText`，但仍存在于 DOM `textContent`。
 - 修复／预防：价格与条款冲突核验时，除可见卡片外读取 `document.body.textContent` 或 ego 的 `fullText`，定位隐藏 FAQ 的完整答案；以官方完整文本和条款优先级判断，不凭缺失输出推断产品没有该说明。2026-12-01 审核 PRENCH 时，`prench.app/faq` 的折叠答案仅出现在 `textContent` 与 FAQ JSON-LD 中，据此核实当前仅测 Google Gemini，避免了误采来信中的 ChatGPT／Perplexity 说法。2026-12-02 轮核验 Operato AI 首页与定价页折叠 FAQ 时，同样通过 `<details>` 与 FAQ JSON-LD 读取完整问答。2026-12-09 轮审核 CitePatch 首页、定价页与 Visibility Monitor 页时，结合 DOM `textContent` 与 FAQ JSON-LD 核实试用到期转只读及采集方式细节。
-- 记录：首次 2026-11-28 · 最近 2026-12-09 · 命中 4 次 · [轮次记录](../../../docs/data-updates/2026-12-09-citepatch-submission.md)
+- 记录：首次 2026-11-28 · 最近 2026-12-13 · 命中 5 次 · [轮次记录](../../../docs/data-updates/2026-12-13-email-submissions.md)
 
 ### L-24 页面只显示 $ 时从官方 JSON-LD 核对币种
 - 症状：MentionedOn 与 SoRank 页面金额只显示 `$`，无法仅凭视觉符号确定是 USD 还是其他美元区币种。
