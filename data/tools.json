@@ -12805,7 +12805,7 @@
     "slug": "promvia-ai",
     "name": "Promvia AI",
     "category": "ai-visibility",
-    "website": "https://promvia.app",
+    "website": "https://promvia.ai",
     "logo": null,
     "description": {
       "en": "Track whether ChatGPT, Perplexity, Gemini, Claude and Google's AI answers name your brand for buyer questions, which sources they cite instead, and the traffic and sales those answers send.",
@@ -12854,8 +12854,8 @@
           "zh": "定期复查买家问题中的品牌提及并接收提醒。"
         },
         "sourceUrls": [
-          "https://promvia.app/",
-          "https://promvia.app/pricing"
+          "https://promvia.ai/",
+          "https://promvia.ai/pricing"
         ],
         "verifiedAt": "2026-11-16"
       },
@@ -12869,8 +12869,8 @@
           "zh": "找出 AI 转而引用的页面并生成外联草稿。"
         },
         "sourceUrls": [
-          "https://promvia.app/",
-          "https://promvia.app/pricing"
+          "https://promvia.ai/",
+          "https://promvia.ai/pricing"
         ],
         "verifiedAt": "2026-11-16"
       },
@@ -12884,7 +12884,7 @@
           "zh": "应用修复并对照未改动问题验证效果。"
         },
         "sourceUrls": [
-          "https://promvia.app/"
+          "https://promvia.ai/"
         ],
         "verifiedAt": "2026-11-16"
       },
@@ -12898,7 +12898,7 @@
           "zh": "衡量 AI 引荐的访问、订单与收入。"
         },
         "sourceUrls": [
-          "https://promvia.app/"
+          "https://promvia.ai/"
         ],
         "verifiedAt": "2026-11-16"
       }
@@ -12916,108 +12916,109 @@
     "sources": [
       {
         "label": {
-          "en": "Promvia AI homepage and FAQ",
-          "zh": "Promvia AI 官网首页与常见问题"
+          "en": "Promvia AI official website",
+          "zh": "Promvia AI 官网"
         },
-        "url": "https://promvia.app/"
+        "url": "https://promvia.ai/"
       },
       {
         "label": {
-          "en": "Promvia AI plans and pricing",
-          "zh": "Promvia AI 套餐与定价"
+          "en": "Promvia AI pricing and FAQ",
+          "zh": "Promvia AI 定价与常见问题"
         },
-        "url": "https://promvia.app/pricing"
+        "url": "https://promvia.ai/pricing"
+      },
+      {
+        "label": {
+          "en": "Promvia AI company details (Atlaven)",
+          "zh": "Promvia AI 运营主体信息（Atlaven）"
+        },
+        "url": "https://promvia.ai/imprint"
+      },
+      {
+        "label": {
+          "en": "Promvia AI privacy policy",
+          "zh": "Promvia AI 隐私政策"
+        },
+        "url": "https://promvia.ai/privacy"
       }
     ],
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-22",
     "status": "published",
     "featuredOrder": 93,
     "sponsored": false,
     "pricingDetails": [
       {
         "description": {
-          "en": "Free plan: €0 with no time limit and no card, 1 website and 5 tracked questions. The first check asks all 5 default assistants once; since 1 December 2026, Perplexity checks automatically once a week, plus 1 self-started Perplexity check a day after verifying site ownership. Site check runs monthly and up to 3 times a day on demand. No API/MCP access.",
-          "zh": "免费套餐：0 欧元，无时间限制且无需绑卡，含 1 个网站与 5 个追踪问题。首次检查覆盖全部 5 个默认助手各一次；自 2026 年 12 月 1 日起，Perplexity 每周自动检查一次，验证网站所有权后每天可手动发起 1 次 Perplexity 检查。站点检查每月自动运行，每天最多手动 3 次。不含 API/MCP 访问。"
+          "en": "Free 30-day plan: €0 for 30 days from sign-up (once per website, no card required), covering 1 website and 5 tracked questions. The first check asks all 5 default assistants once; after that, Perplexity checks run weekly automatically during the 30-day period (and stop if summary emails are turned off). Connecting a store unlocks 1 self-started Perplexity check per day. Monthly automatic Site check (up to 3 manual/day) and 8-page deep scan; AI-referred visitor counts are included (sales amounts start on Starter). When the 30 days end, checks pause and data is kept. Four standalone browser checks remain available without an account or time limit.",
+          "zh": "30 天免费方案：0 欧元，自注册起 30 天内有效（每个网站限用一次，无需绑卡），包含 1 个网站与 5 个追踪问题。首次检查覆盖全部 5 个默认助手各一次，此后 30 天内由 Perplexity 每周自动检查一次（关闭摘要邮件将停止周检）。连接店铺后每天可手动发起 1 次 Perplexity 检查。站点检查每月自动运行（每天最多手动 3 次），单次深度扫描 8 页；含 AI 来访人数统计（销售金额自 Starter 起提供）。30 天到期后检查暂停，历史数据保留。另提供四项无需注册、无时间限制的独立免费网页检查工具。"
         },
         "summary": {
-          "en": "Free: 1 site, 5 questions; 5 default engines on first check, then Perplexity weekly.",
-          "zh": "免费版：1 站点、5 问题；首查覆盖 5 个默认引擎，此后仅 Perplexity 每周一次。"
+          "en": "Free 30-day plan (€0, once/site, no card): 1 site, 5 questions; pauses after 30 days; 4 free tools.",
+          "zh": "30 天免费方案（0 欧元，每站限一次、免绑卡）：1 站点、5 问题，到期暂停；另含 4 项免注册免费工具。"
         },
         "sourceUrls": [
-          "https://promvia.app/pricing",
-          "https://promvia.app/"
+          "https://promvia.ai/pricing",
+          "https://promvia.ai/"
         ],
-        "verifiedAt": "2026-12-02"
+        "verifiedAt": "2026-12-22"
       },
       {
         "description": {
-          "en": "Lite: €19/month or €205/year (10% off), excl. VAT, for businesses and professionals. 1 website and 15 tracked questions on a fixed set of 3 AI assistants (ChatGPT, Perplexity and Google AI Overviews), checked automatically every week plus self-started checks on those three. Monthly automatic Site check, 15-page deep site scan, top 3 cited pages with 1 drafted outreach message, and no-code fixes (WordPress, Cloudflare, Shopify structured data). No choosing assistants, trend checks, teammates, AI coaching, API/MCP, white-label reports, expansion packs or top-ups.",
-          "zh": "Lite：每月 19 欧元或每年 205 欧元（9 折），不含增值税，面向企业与专业人士。1 个网站与 15 个追踪问题，固定覆盖 3 个 AI 助手（ChatGPT、Perplexity 与 Google AI Overviews），每周自动检查并可手动发起同三引擎检查。含每月自动站点检查、15 页深度扫描、前 3 个被引页面与 1 封外联草稿及免代码修复（WordPress、Cloudflare、Shopify 结构化数据）；不支持自选助手、趋势检查、团队席位、AI 辅导计划、API/MCP、白标报告、扩展包或加油包。"
-        },
-        "summary": {
-          "en": "Lite €19/mo (€205/yr, excl. VAT): 1 site, 15 questions, 3 fixed engines weekly.",
-          "zh": "Lite 每月 19 欧元（年付 205 欧元，不含 VAT）：1 站点、15 问题、3 个固定引擎周检。"
-        },
-        "sourceUrls": [
-          "https://promvia.app/pricing"
-        ],
-        "verifiedAt": "2026-12-02"
-      },
-      {
-        "description": {
-          "en": "Starter: €49/month or €529/year (10% off), excl. VAT. 1 website, 25 tracked questions (up to 75 with fewer assistants). Weekly automatic checks on ChatGPT, Perplexity and Gemini; all 5 default assistants on self-started checks (or your choice); trend check every 3 days on 10 chosen questions or daily checks on Perplexity, AI Overviews and Google AI Mode instead. Read-only API/MCP with 2,000 requests/month; 1 AI coaching plan a month; 1 teammate.",
-          "zh": "Starter：每月 49 欧元或每年 529 欧元（9 折），不含增值税。1 个网站、25 个追踪问题（减少助手时最多 75 个）。ChatGPT、Perplexity、Gemini 每周自动检查；手动检查覆盖全部 5 个默认助手（或自选组合）；可选 10 个问题每 3 天趋势检查，或改为 Perplexity、AI Overviews 与 Google AI Mode 每日检查。只读 API/MCP 每月 2,000 次请求；每月 1 份 AI 辅导计划；1 个团队席位。"
+          "en": "Starter: €49/month or €529/year (10% off), excl. VAT, billed to businesses and professionals. Covers 1 website and 25 tracked questions (up to 75 with fewer assistants), weekly automatic checks on ChatGPT, Perplexity and Gemini, and all 5 default assistants on manual checks (or your chosen combination). Includes a trend check every 3 days on 10 chosen questions (or daily checks on Perplexity, AI Overviews and Google AI Mode), weekly automatic Site check, 50-page deep scan, 10 cited pages with 10 drafted outreach messages/month, Looker Studio connector, no-code fixes (WordPress, Cloudflare, Shopify structured data), read-only API/MCP, 1 AI coaching plan/month and 1 teammate.",
+          "zh": "Starter：每月 49 欧元或每年 529 欧元（9 折），不含增值税，面向企业与专业人士。包含 1 个网站与 25 个追踪问题（减少助手时最多 75 个），每周自动检查 ChatGPT、Perplexity 与 Gemini，手动检查覆盖全部 5 个默认助手（或自选组合）。含 10 个自选问题每 3 天趋势检查（或改为 Perplexity、AI Overviews 与 Google AI Mode 每日检查）、每周自动站点检查、50 页深度扫描、前 10 个被引页面与每月 10 封外联草稿、Looker Studio 连接器、免代码修复、只读 API/MCP、每月 1 份 AI 辅导计划与 1 个团队席位。"
         },
         "summary": {
           "en": "Starter €49/mo (€529/yr, excl. VAT): 1 site, 25 questions, 3 engines weekly (5 default on manual).",
-          "zh": "Starter 每月 49 欧元（年付 529 欧元，不含 VAT）：1 站点、25 问题、3 引擎周检（手动覆盖 5 个默认引擎）。"
+          "zh": "Starter 每月 49 欧元（年付 529 欧元，不含增值税）：1 站点、25 问题、3 引擎周检（手动覆盖 5 默认引擎）。"
         },
         "sourceUrls": [
-          "https://promvia.app/pricing"
+          "https://promvia.ai/pricing"
         ],
-        "verifiedAt": "2026-12-02"
+        "verifiedAt": "2026-12-22"
       },
       {
         "description": {
-          "en": "Pro: €199/month or €2,149/year (10% off), excl. VAT. 5 websites, 100 tracked questions (up to 300 with fewer assistants), all 5 default assistants (Gemini and Grok optional). Daily checks on Perplexity, Google AI Overviews and Google AI Mode; weekly deep check on ChatGPT and Claude (plus Gemini and Grok if added). Adds content plans, drafts and page rewrites, 4 teammates, and read/write API/MCP with 10,000 requests/month.",
-          "zh": "Pro：每月 199 欧元或每年 2,149 欧元（9 折），不含增值税。5 个网站、100 个追踪问题（减少助手时最多 300 个），覆盖全部 5 个默认助手（Gemini 与 Grok 可选）。Perplexity、Google AI Overviews 与 Google AI Mode 每日检查；ChatGPT 与 Claude 每周深度检查（若加选 Gemini 与 Grok 亦为周度深度检查）。增加内容计划、草稿与页面改写、4 个团队席位，读写 API/MCP 每月 10,000 次请求。"
+          "en": "Pro: €199/month or €2,149/year (10% off), excl. VAT. Covers 5 websites and 100 tracked questions (up to 300 with fewer assistants), all 5 default assistants (Gemini and Grok optional), daily checks on Perplexity, Google AI Overviews and Google AI Mode plus weekly deep checks on ChatGPT and Claude. Adds content plans, drafts and page rewrites, GitHub pull-request fixes, 500-page deep scans, up to 30 outreach pages per site (including up to 10 external opportunities refreshed weekly), 4 teammates and read/write API/MCP.",
+          "zh": "Pro：每月 199 欧元或每年 2,149 欧元（9 折），不含增值税。包含 5 个网站与 100 个追踪问题（减少助手时最多 300 个）、全部 5 个默认助手（Gemini 与 Grok 可选）、Perplexity、Google AI Overviews 与 Google AI Mode 每日检查及 ChatGPT 与 Claude 周度深度检查。增加内容规划、草稿与页面改写、GitHub PR 修复、500 页深度扫描、每站最多 30 个外联页面（含每周刷新的最多 10 个外部机会）、4 个团队席位与读写 API/MCP。"
         },
         "summary": {
           "en": "Pro €199/mo (€2,149/yr, excl. VAT): 5 sites, 100 questions, 3 engines daily + 2 weekly.",
-          "zh": "Pro 每月 199 欧元（年付 2,149 欧元，不含 VAT）：5 站点、100 问题、3 引擎日检加 2 引擎周检。"
+          "zh": "Pro 每月 199 欧元（年付 2,149 欧元，不含增值税）：5 站点、100 问题、3 引擎日检加 2 引擎周检。"
         },
         "sourceUrls": [
-          "https://promvia.app/pricing"
+          "https://promvia.ai/pricing"
         ],
-        "verifiedAt": "2026-12-02"
+        "verifiedAt": "2026-12-22"
       },
       {
         "description": {
-          "en": "Agency: €499/month or €5,389/year (10% off), excl. VAT. 15 websites, 250 tracked questions (up to 750 with fewer assistants), all 5 default assistants (same daily/weekly cadence as Pro; Gemini and Grok optional), white-label client reports, unlimited teammates and bulk CSV export; read/write API/MCP with 50,000 requests/month. Add-ons: +50 questions €79/month and +5 sites €59/month on Pro and Agency; white-label reports €29/month on Starter and Pro; a €129 top-up adds 450+ full checks on the 5 default assistants in a month (Starter, Pro, Agency; Lite has none). Yearly discount applies to plans, not add-on packs. Beyond 30 websites or 450 questions on all 5 default assistants, pricing is individual.",
-          "zh": "Agency：每月 499 欧元或每年 5,389 欧元（9 折），不含增值税。15 个网站、250 个追踪问题（减少助手时最多 750 个），覆盖全部 5 个默认助手（日检/周检节奏同 Pro，Gemini 与 Grok 可选），含白标客户报告、不限团队席位与批量 CSV 导出；读写 API/MCP 每月 50,000 次请求。加购：Pro 与 Agency 可加 50 问题每月 79 欧元、5 站点每月 59 欧元；Starter 与 Pro 白标报告每月 29 欧元；129 欧元加油包当月增加 450 次以上 5 个默认助手完整检查（Starter、Pro、Agency 可购，Lite 不支持）。年付折扣仅适用于套餐本身，不含加购包。超过 30 个网站或全 5 默认助手 450 个问题时单独报价。"
+          "en": "Agency: €499/month or €5,389/year (10% off), excl. VAT. Covers 15 websites and 250 tracked questions (up to 750 with fewer assistants), unlimited teammates, 1,500-page deep scans, and includes shareable white-label reports (a €29/month add-on on Starter and Pro). Expansion packs on Pro and Agency add +50 questions for €79/month or +5 sites for €59/month (excl. VAT, billed at 12× monthly on yearly plans). Beyond Agency uses custom quotes.",
+          "zh": "Agency：每月 499 欧元或每年 5,389 欧元（9 折），不含增值税。包含 15 个网站与 250 个追踪问题（减少助手时最多 750 个）、不限团队席位、1,500 页深度扫描，并内置可分享白标报告（Starter 与 Pro 需另付每月 29 欧元）。Pro 与 Agency 可加购扩展包：+50 问题每月 79 欧元、+5 站点每月 59 欧元（不含增值税，年付按月价 12 倍计费）。超出 Agency 规模提供定制报价。"
         },
         "summary": {
-          "en": "Agency €499/mo (€5,389/yr, excl. VAT): 15 sites, 250 questions, white-label; packs +50 questions €79/mo, +5 sites €59/mo.",
-          "zh": "Agency 每月 499 欧元（年付 5,389 欧元，不含 VAT）：15 站点、250 问题、白标；加购 50 问题 79 欧元/月、5 站点 59 欧元/月。"
+          "en": "Agency €499/mo (€5,389/yr, excl. VAT): 15 sites, 250 questions, white-label; packs +50q €79/mo, +5 sites €59/mo.",
+          "zh": "Agency 每月 499 欧元（年付 5,389 欧元，不含增值税）：15 站点、250 问题、含白标；扩展包 +50 题 79 欧元/月、+5 站 59 欧元/月。"
         },
         "sourceUrls": [
-          "https://promvia.app/pricing"
+          "https://promvia.ai/pricing"
         ],
-        "verifiedAt": "2026-12-02"
+        "verifiedAt": "2026-12-22"
       },
       {
         "description": {
-          "en": "One-time AI visibility report: €9 paid once, excl. VAT, for businesses and professionals. 15 questions asked on 6 AI assistants for one site, delivered as a PDF with brand mentions, citations, recommended competitors, cited sources and Fix list. Limited to one report per site every 30 days; upgrading to Lite or Starter within 30 days deducts the €9 from the first invoice.",
-          "zh": "单次 AI 可见性报告：一次性收费 9 欧元，不含增值税，面向企业与专业人士。为单个站点在 6 个 AI 助手上测试 15 个问题并生成 PDF 报告，含品牌提及、引用、竞品推荐、被引来源与修复清单。每个站点每 30 天限购 1 份；30 天内升级至 Lite 或 Starter 套餐可从首期账单抵扣该费用。"
+          "en": "One-time AI visibility report: €9 paid once (excl. VAT), asking 15 questions across 6 AI assistants for one site and delivering mentions, cited sources, competing recommendations and a Fix list as a PDF. Limited to one report per site every 30 days; moving to Starter within 30 days credits €9 toward the first invoice. Operated by Atlaven (registered in the Netherlands, KvK 42199783); 14-day first-subscription refund guarantee applies to plan fees (not packs or add-ons).",
+          "zh": "单次 AI 可见度报告：一次性付费 9 欧元（不含增值税），针对单一网站在 6 个 AI 助手提出 15 个问题，输出包含品牌提及、引用来源、竞品推荐与修复清单的 PDF。每个网站每 30 天限购一份；30 天内升级 Starter 可在首张账单抵扣 9 欧元。由荷兰注册主体 Atlaven（KvK 42199783）运营；首期订阅享 14 天全额退款保证（不含扩展包与附加项）。"
         },
         "summary": {
-          "en": "One-time report €9 (excl. VAT): 15 questions on 6 engines as PDF; credited to Lite/Starter within 30 days.",
-          "zh": "单次报告 9 欧元（不含 VAT）：6 引擎测 15 问题输出 PDF；30 天内升 Lite/Starter 可抵扣。"
+          "en": "One-time report €9 (excl. VAT): 15 questions on 6 engines as PDF; credited to Starter within 30 days.",
+          "zh": "单次报告 9 欧元（不含增值税）：6 引擎 15 问题 PDF；30 天内升级 Starter 可抵扣。"
         },
         "sourceUrls": [
-          "https://promvia.app/pricing"
+          "https://promvia.ai/pricing",
+          "https://promvia.ai/imprint"
         ],
-        "verifiedAt": "2026-12-02"
+        "verifiedAt": "2026-12-22"
       }
     ],
     "limitations": [
@@ -13031,24 +13032,24 @@
           "zh": "基于 API 的检查无账号记忆，结果与登录用户所见可能不同。"
         },
         "sourceUrls": [
-          "https://promvia.app/"
+          "https://promvia.ai/"
         ],
         "verifiedAt": "2026-11-16"
       },
       {
         "description": {
-          "en": "Microsoft Copilot is not tracked (no public answer API); Meta AI is announced as coming soon. Default tracking covers 5 assistants (Gemini is weekly on Starter and optional on Pro/Agency; Grok is optional on paid plans only; Lite uses 3 fixed assistants). The free plan's weekly check pauses after three monthly summary emails with no sign-in (or stops if emails are turned off), and its Google AI question suggestions are a locked preview.",
-          "zh": "不追踪 Microsoft Copilot（无公开回答 API）；Meta AI 标注为即将支持。默认追踪覆盖 5 个助手（Gemini 在 Starter 为周检、在 Pro 与 Agency 为可选；Grok 仅付费套餐可选；Lite 固定为 3 个助手）。免费套餐的每周检查在连续三封月度摘要邮件未登录后暂停（关闭摘要邮件亦停止），Google AI 问题建议在免费与 Lite 版为锁定预览。"
+          "en": "Microsoft Copilot is not tracked yet (Meta AI is listed as coming soon). Gemini runs weekly on Starter and is optional on Pro and Agency; Grok is optional on paid plans. On the Free 30-day plan, checks pause after 30 days (once per website) and weekly checks stop if summary emails are turned off; permanent free access applies only to the four standalone no-account check tools.",
+          "zh": "暂不支持追踪 Microsoft Copilot（Meta AI 标注为即将推出）。Gemini 在 Starter 每周追踪、在 Pro 与 Agency 为可选；Grok 在付费套餐可选。30 天免费方案每个网站限用一次，到期后检查暂停，关闭摘要邮件也会停止周检；长期免费仅限四项免注册独立网页检查工具。"
         },
         "summary": {
-          "en": "No Copilot; Gemini/Grok optional on Pro/Agency; free weekly check pauses without sign-in.",
-          "zh": "不追踪 Copilot；Pro/Agency 上 Gemini/Grok 可选；免费版不登录会暂停周检。"
+          "en": "No Copilot; Gemini/Grok optional on Pro/Agency; Free plan ends after 30 days (once per site).",
+          "zh": "不含 Copilot；Gemini/Grok 在高阶可选；免费工作区每站限 30 天到期暂停。"
         },
         "sourceUrls": [
-          "https://promvia.app/pricing",
-          "https://promvia.app/"
+          "https://promvia.ai/pricing",
+          "https://promvia.ai/"
         ],
-        "verifiedAt": "2026-12-02"
+        "verifiedAt": "2026-12-22"
       },
       {
         "description": {
@@ -13060,8 +13061,8 @@
           "zh": "月度检查额度共享；流量统计需装代码；付费仅面向企业。"
         },
         "sourceUrls": [
-          "https://promvia.app/pricing",
-          "https://promvia.app/"
+          "https://promvia.ai/pricing",
+          "https://promvia.ai/"
         ],
         "verifiedAt": "2026-12-02"
       }
@@ -13069,13 +13070,13 @@
     "selectionNotes": [
       {
         "description": {
-          "en": "Pick the tier by check cadence and coverage: the €9 one-time report tests 15 questions on 6 engines; Free suits a first look with 5 questions and weekly Perplexity follow-up; Lite (€19/mo) tracks 15 questions weekly on 3 fixed engines; Starter (€49/mo) covers 25 questions across 3 weekly engines plus 5 default engines on manual checks; Pro (€199/mo) adds daily checks on Perplexity, AI Overviews and AI Mode with weekly deep checks on ChatGPT and Claude plus content drafts for 5 sites; Agency (€499/mo) adds white-label reports for 15 sites. Fewer or cheaper assistants trade coverage for up to three times the question count.",
-          "zh": "按检查频率与覆盖选方案：9 欧元单次报告可在 6 引擎测试 15 个问题；免费版适合单站点 5 问题初探，后续由 Perplexity 每周复查；Lite（19 欧元/月）固定 3 引擎周检 15 问题；Starter（49 欧元/月）支持 3 引擎周检 25 问题及手动 5 默认引擎检查；Pro（199 欧元/月）增加 Perplexity、AI Overviews 与 AI Mode 日检、ChatGPT 与 Claude 周度深度检查及内容草稿（最多 5 站点）；Agency（499 欧元/月）增加白标客户报告（最多 15 站点）。选择更少或更便宜的助手可用引擎覆盖换取最多三倍的问题数量。"
+          "en": "Pick a plan by cadence and scope: the €9 one-time report tests 15 questions across 6 engines; the Free 30-day plan tries 1 site and 5 questions (first check on 5 default engines, then weekly Perplexity until day 30); Starter (€49/month) runs 25 questions across 3 engines weekly and all 5 default engines on manual checks; Pro (€199/month) adds daily Perplexity, AI Overviews and AI Mode checks, weekly deep checks on ChatGPT and Claude, GitHub PR fixes and content drafts (up to 5 sites); Agency (€499/month) adds white-label client reports (up to 15 sites). Choosing fewer or cheaper assistants trades engine breadth for up to three times more questions. Note that Lite (€19/month) is no longer listed.",
+          "zh": "按检查频率与覆盖选方案：9 欧元单次报告可在 6 引擎测试 15 个问题；30 天免费方案适合单站点 5 问题初探（首查 5 默认引擎，其后 30 天内由 Perplexity 每周复查）；Starter（49 欧元/月）支持 3 引擎周检 25 问题及手动 5 默认引擎检查；Pro（199 欧元/月）增加 Perplexity、AI Overviews 与 AI Mode 日检、ChatGPT 与 Claude 周度深度检查、GitHub PR 修复与内容草稿（最多 5 站点）；Agency（499 欧元/月）增加白标客户报告（最多 15 站点）。选择更少或更便宜的助手可用引擎覆盖换取最多三倍的问题数量。原 Lite（19 欧元/月）已下线。"
         },
         "sourceUrls": [
-          "https://promvia.app/pricing"
+          "https://promvia.ai/pricing"
         ],
-        "verifiedAt": "2026-12-02"
+        "verifiedAt": "2026-12-22"
       }
     ]
   },
@@ -45316,18 +45317,18 @@
     "selectionNotes": [
       {
         "description": {
-          "en": "Both Operato AI and Promvia AI monitor ChatGPT, Gemini, Perplexity, Claude and Google AI answers with readiness checks, drafting and AI visit snippets: Operato AI offers a lower paid entry at $9/mo (Solo, 4 engines, 10 questions) and $39/mo (Mini, 6 engines, 20 questions) month-to-month plus WordPress/Webflow drafts and ChatGPT Ads tracking, but runs weekly scans with 1 brand per plan and a card-required trial; Promvia AI offers a permanent Free tier (5 questions, weekly Perplexity), €19/mo Lite (3 fixed engines) and daily checks on Pro/Agency (€199/€499/mo, 5/15 sites) with GitHub PR/Cloudflare fixes and an API/MCP server.",
-          "zh": "Operato AI 与 Promvia AI 均覆盖 ChatGPT、Gemini、Perplexity、Claude 与 Google AI 回答并配备就绪度检查、内容草稿与 AI 来访统计：Operato AI 入门门槛更低（Solo 每月 9 美元测 4 引擎 10 题，Mini 每月 39 美元测全 6 引擎 20 题，按月付无年约），支持 WordPress/Webflow 推送及 ChatGPT Ads 投放追踪，但全系限 1 品牌周检且试用需绑卡；Promvia AI 则提供长期免费版（5 题，后续 Perplexity 周检）、19 欧元/月 Lite（3 固定引擎）及 Pro/Agency 日检（199/499 欧元/月，5/15 站点）并含 GitHub PR/Cloudflare 修复与 API/MCP。"
+          "en": "Both Operato AI and Promvia AI monitor ChatGPT, Gemini, Perplexity, Claude and Google AI answers with readiness checks, drafting and AI visit snippets: Operato AI offers a lower paid entry at $9/mo (Solo, 4 engines, 10 questions) and $39/mo (Mini, 6 engines, 20 questions) month-to-month plus WordPress/Webflow drafts and ChatGPT Ads tracking, but runs weekly scans with 1 brand per plan and a card-required trial; Promvia AI offers a Free 30-day plan (1 site, 5 questions, weekly Perplexity after first check), Starter from €49/mo (excl. VAT, 25 questions), and daily checks on Pro/Agency (€199/€499/mo, 5/15 sites) with GitHub PR/Cloudflare fixes and an API/MCP server.",
+          "zh": "Operato AI 与 Promvia AI 均覆盖 ChatGPT、Gemini、Perplexity、Claude 与 Google AI 回答并配备就绪度检查、内容草稿与 AI 来访统计：Operato AI 入门门槛更低（Solo 每月 9 美元测 4 引擎 10 题，Mini 每月 39 美元测全 6 引擎 20 题，按月付无年约），支持 WordPress/Webflow 推送及 ChatGPT Ads 投放追踪，但全系限 1 品牌周检且试用需绑卡；Promvia AI 则提供 30 天免费方案（1 站点、5 题，首查后 Perplexity 周检）、Starter 每月 49 欧元起（不含增值税，25 题）及 Pro/Agency 日检（199/499 欧元/月，5/15 站点）并含 GitHub PR/Cloudflare 修复与 API/MCP。"
         },
         "alternativeSlug": "promvia-ai",
         "sourceUrls": [
           "https://operato-ai.com/pricing",
           "https://operato-ai.com/product",
           "https://operato-ai.com/integrations",
-          "https://promvia.app/",
-          "https://promvia.app/pricing"
+          "https://promvia.ai/",
+          "https://promvia.ai/pricing"
         ],
-        "verifiedAt": "2026-12-02"
+        "verifiedAt": "2026-12-22"
       }
     ],
     "platforms": [
@@ -45394,14 +45395,14 @@
           "en": "Promvia AI homepage comparison evidence",
           "zh": "Promvia AI 首页选型比较依据"
         },
-        "url": "https://promvia.app/"
+        "url": "https://promvia.ai/"
       },
       {
         "label": {
           "en": "Promvia AI pricing comparison evidence",
           "zh": "Promvia AI 定价选型比较依据"
         },
-        "url": "https://promvia.app/pricing"
+        "url": "https://promvia.ai/pricing"
       }
     ],
     "verifiedAt": "2026-12-02",
@@ -51556,17 +51557,17 @@
     "selectionNotes": [
       {
         "description": {
-          "en": "Choose Miaowa GEO if your team wants RMB pricing without auto-renewal, isolated web-browser screenshots, and 44+6 buyer/fact prompt evaluation for overseas engines; choose Promvia AI (€19–€499/month, starting with 5 free weekly checks) if you prefer lower-entry EUR SaaS tiers with API-based sampling.",
-          "zh": "需要人民币付费且无自动续费、独立浏览器截图存证与 44+6 出海核验口径时可选妙蛙 GEO；若偏好更低起步门槛的欧元自助套餐及免费每周 5 题试用可对照 Promvia AI（Lite €19/月起，含免费基础监测）。"
+          "en": "Choose Miaowa GEO if your team wants RMB pricing without auto-renewal, isolated web-browser screenshots, and 44+6 buyer/fact prompt evaluation for overseas engines; choose Promvia AI (Starter €49–Agency €499/month excl. VAT, plus a €9 one-time report and a Free 30-day plan) if you prefer EUR SaaS tiers with API-based sampling, GitHub PR/WordPress fixes and MCP access.",
+          "zh": "需要人民币付费且无自动续费、独立浏览器截图存证与 44+6 出海核验口径时可选妙蛙 GEO；若偏好欧元自助套餐、API 采样、GitHub PR/WordPress 修复与 MCP 接入可对照 Promvia AI（Starter 49 至 Agency 499 欧元/月不含增值税，另有 9 欧元单次报告与 30 天免费方案）。"
         },
         "alternativeSlug": "promvia-ai",
         "sourceUrls": [
           "https://miaowageo.com/pricing",
           "https://miaowageo.com/help/billing-model",
-          "https://promvia.app/",
-          "https://promvia.app/pricing"
+          "https://promvia.ai/",
+          "https://promvia.ai/pricing"
         ],
-        "verifiedAt": "2026-12-06"
+        "verifiedAt": "2026-12-22"
       }
     ],
     "platforms": [
@@ -51633,14 +51634,14 @@
           "en": "Promvia AI homepage",
           "zh": "Promvia AI 官网对比依据"
         },
-        "url": "https://promvia.app/"
+        "url": "https://promvia.ai/"
       },
       {
         "label": {
           "en": "Promvia AI pricing",
           "zh": "Promvia AI 定价对比依据"
         },
-        "url": "https://promvia.app/pricing"
+        "url": "https://promvia.ai/pricing"
       }
     ],
     "verifiedAt": "2026-12-06",
@@ -54698,18 +54699,18 @@
     "selectionNotes": [
       {
         "description": {
-          "en": "Both CitePatch and Promvia AI price in EUR (excl. tax), monitor major AI assistants, provide an MCP server, and draft reviewable GitHub PR or CMS fixes rather than stopping at dashboards: CitePatch adds 7-day no-card trials on Connect (€19/mo, 6 engines) and Starter (€79/mo, 7 engines including Copilot, unlimited domains, 30 prompts, daily checks, Vera agent) plus an optional Autopilot publishing tier (€25–€143/mo), while requiring a business email and offering no permanent free subscription; Promvia AI provides a permanent Free plan (1 site, 5 questions, weekly Perplexity after first check), a €19/mo Lite tier (3 fixed engines weekly), AI referral revenue tracking, and €9 one-time PDF reports.",
-          "zh": "CitePatch 与 Promvia AI 均以欧元计价（不含税）、覆盖主流 AI 助手并提供 MCP 服务及可审阅的 GitHub PR 或 CMS 修复方案，不止步于数据看板：CitePatch 提供 Connect（19 欧元/月、6 引擎）与 Starter（79 欧元/月、含 Copilot 的全 7 引擎、不限域名、30 条提示词每日监测与 Vera 代理）7 天免绑卡试用，并可选配 Autopilot 自动内容发布产品（每月 25 至 143 欧元），但须企业邮箱注册且无长期免费监控档；Promvia AI 则提供长期免费版（1 站点、5 问题、首查后 Perplexity 每周监测）、19 欧元/月 Lite（3 固定引擎周检）、AI 引荐收入统计及 9 欧元单次 PDF 报告。"
+          "en": "Both CitePatch and Promvia AI price in EUR (excl. tax), monitor major AI assistants, provide an MCP server, and draft reviewable GitHub PR or CMS fixes rather than stopping at dashboards: CitePatch adds 7-day no-card trials on Connect (€19/mo, 6 engines) and Starter (€79/mo, 7 engines including Copilot, unlimited domains, 30 prompts, daily checks, Vera agent) plus an optional Autopilot publishing tier (€25–€143/mo), while requiring a business email and offering no permanent free subscription; Promvia AI provides a Free 30-day plan (1 site, 5 questions, weekly Perplexity after first check), Starter from €49/mo (25 questions), AI referral revenue tracking, and €9 one-time PDF reports.",
+          "zh": "CitePatch 与 Promvia AI 均以欧元计价（不含税）、覆盖主流 AI 助手并提供 MCP 服务及可审阅的 GitHub PR 或 CMS 修复方案，不止步于数据看板：CitePatch 提供 Connect（19 欧元/月、6 引擎）与 Starter（79 欧元/月、含 Copilot 的全 7 引擎、不限域名、30 条提示词每日监测与 Vera 代理）7 天免绑卡试用，并可选配 Autopilot 自动内容发布产品（每月 25 至 143 欧元），但须企业邮箱注册且无长期免费监控档；Promvia AI 则提供 30 天免费方案（1 站点、5 问题、首查后 Perplexity 每周监测）、Starter 每月 49 欧元起（25 问题）、AI 引荐收入统计及 9 欧元单次 PDF 报告。"
         },
         "alternativeSlug": "promvia-ai",
         "sourceUrls": [
           "https://citepatch.com/",
           "https://citepatch.com/pricing/",
           "https://citepatch.com/en/legal/terms/",
-          "https://promvia.app/",
-          "https://promvia.app/pricing"
+          "https://promvia.ai/",
+          "https://promvia.ai/pricing"
         ],
-        "verifiedAt": "2026-12-09"
+        "verifiedAt": "2026-12-22"
       }
     ],
     "platforms": [
@@ -54791,14 +54792,14 @@
           "en": "Promvia AI homepage comparison evidence",
           "zh": "Promvia AI 首页选型比较依据"
         },
-        "url": "https://promvia.app/"
+        "url": "https://promvia.ai/"
       },
       {
         "label": {
           "en": "Promvia AI pricing comparison evidence",
           "zh": "Promvia AI 定价选型比较依据"
         },
-        "url": "https://promvia.app/pricing"
+        "url": "https://promvia.ai/pricing"
       }
     ],
     "verifiedAt": "2026-12-09",
@@ -57534,17 +57535,17 @@
     "selectionNotes": [
       {
         "description": {
-          "en": "Both GEO Tracker AI and Promvia AI offer a permanent free weekly Perplexity tier alongside paid multi-engine workspaces, citation drafts, and Search Console/MCP support. GEO Tracker AI prices in USD ($39-$899/mo, 17% annual discount), includes Gemini in Pro ($129/mo) and a transparent 0-100 GEO Score formula plus 14-day outcome tracking, but excludes Claude and tracks one domain per workspace; Promvia AI prices in EUR (€19-€499/mo, plus a €9 one-time 6-engine report), includes Claude from Starter (€49/mo) and 5-15 sites on higher tiers, while gating Gemini behind optional add-ons.",
-          "zh": "GEO Tracker AI 与 Promvia AI 均提供永久免费的 Perplexity 周检档位及付费多引擎监测、内容草稿与 MCP 支持。GEO Tracker AI 以美元计价（$39–$899/月，年付省 17%），Pro（$129/月）起包含 Gemini，并公开 0–100 分 GEO Score 公式与 14 天效果回测，但不含 Claude 且当前全套餐限 1 个域名；Promvia AI 以欧元计价（€19–€499/月，另有 €9 单次 6 引擎报告），Starter（€49/月）起含 Claude 且高阶套餐支持 5–15 个站点，但将 Gemini 列为可选扩展。"
+          "en": "Both GEO Tracker AI and Promvia AI offer multi-engine workspaces, citation drafts, and Search Console/MCP support. GEO Tracker AI prices in USD ($39–$899/mo, 17% annual discount) with a permanent free weekly Perplexity tier, includes Gemini in Pro ($129/mo) and a transparent 0–100 GEO Score formula plus 14-day outcome tracking, but excludes Claude and tracks one domain per workspace; Promvia AI prices in EUR (€49–€499/mo excl. VAT, plus a €9 one-time 6-engine report and a Free 30-day plan), includes Claude from Starter (€49/mo) and 5–15 sites on higher tiers, with Gemini weekly on Starter and selectable on Pro/Agency.",
+          "zh": "GEO Tracker AI 与 Promvia AI 均提供多引擎监测、内容草稿与 Search Console/MCP 支持。GEO Tracker AI 以美元计价（39–899 美元/月，年付省 17%）并提供永久免费的 Perplexity 周检档位，Pro（129 美元/月）起包含 Gemini，公开 0–100 分 GEO Score 公式与 14 天效果回测，但不含 Claude 且当前全套餐限 1 个域名；Promvia AI 以欧元计价（49–499 欧元/月不含增值税，另有 9 欧元单次 6 引擎报告与 30 天免费方案），Starter（49 欧元/月）起含 Claude 且高阶套餐支持 5–15 个站点，Gemini 在 Starter 为周检、在 Pro/Agency 为可选。"
         },
         "alternativeSlug": "promvia-ai",
         "sourceUrls": [
           "https://geotrackerai.com/pricing?compare=all",
           "https://geotrackerai.com/methodology",
-          "https://promvia.app/",
-          "https://promvia.app/pricing"
+          "https://promvia.ai/",
+          "https://promvia.ai/pricing"
         ],
-        "verifiedAt": "2026-12-13"
+        "verifiedAt": "2026-12-22"
       }
     ],
     "platforms": [
@@ -57610,14 +57611,14 @@
           "en": "Promvia AI homepage comparison evidence",
           "zh": "Promvia AI 官网比较依据"
         },
-        "url": "https://promvia.app/"
+        "url": "https://promvia.ai/"
       },
       {
         "label": {
           "en": "Promvia AI pricing comparison evidence",
           "zh": "Promvia AI 定价比较依据"
         },
-        "url": "https://promvia.app/pricing"
+        "url": "https://promvia.ai/pricing"
       }
     ],
     "verifiedAt": "2026-12-13",
@@ -57812,6 +57813,1009 @@
     "verifiedAt": "2026-12-13",
     "status": "published",
     "featuredOrder": 306,
+    "sponsored": false
+  },
+  {
+    "slug": "lexicon-seo",
+    "name": "Lexicon SEO",
+    "category": "geo-audit",
+    "website": "https://lexiconseo.com/",
+    "logo": null,
+    "description": {
+      "en": "Read-only 90+ point technical SEO and AI-visibility audits for public websites, combining crawler and llms.txt checks, multi-engine AI citation sampling, prioritized fix guides, and an MCP server.",
+      "zh": "面向公开网站的只读 90+ 项技术 SEO 与 AI 可见度审计工具，整合爬虫与 llms.txt 检查、多引擎 AI 引用采样、分级修复指南及 MCP 服务。"
+    },
+    "tags": {
+      "en": [
+        "AI readiness",
+        "AI crawler access",
+        "MCP"
+      ],
+      "zh": [
+        "AI 就绪度",
+        "AI 爬虫权限",
+        "MCP"
+      ]
+    },
+    "features": {
+      "en": [
+        "Run read-only 90+ point audits covering indexing, canonical signals, structured data, Core Web Vitals, robots.txt/llms.txt AI-crawler access and quotability checks.",
+        "On paid plans, ask buyer questions on ChatGPT, Claude, Gemini and Perplexity to record mentions, recommendations, pricing mismatches, cited competitor pages and share of voice.",
+        "Connect Google Search Console and Bing Webmaster Tools (plus IndexNow submission), and analyze host bot logs locally in the browser via the free AI bot log analyzer.",
+        "Send findings to Asana (included on Free), Basecamp Chat or webhooks, draft WordPress metadata/content refreshes requiring double confirmation to publish, and connect coding agents via MCP (API key or OAuth 2.0)."
+      ],
+      "zh": [
+        "执行只读 90+ 项网站审计，覆盖索引资格、规范标签、结构化数据、核心网页指标、robots.txt 与 llms.txt AI 爬虫权限及可引用性检查。",
+        "付费套餐可向 ChatGPT、Claude、Gemini 与 Perplexity 提出买家问题，记录品牌提及、推荐与否、价格偏差、竞品被引页面及声量份额。",
+        "支持关联 Google Search Console 与 Bing Webmaster Tools（含 IndexNow 推送），并提供全程在浏览器本地解析的免费 AI 爬虫日志分析工具。",
+        "可将问题发送至 Asana（含免费版）、Basecamp Chat 或 Webhook；WordPress 改写草稿须二次确认才发布；付费版开放 MCP（API 密钥或 OAuth 2.0）。"
+      ]
+    },
+    "audience": {
+      "en": "Website owners, technical SEOs, freelancers, developers using coding agents, and agencies needing prioritized technical and AI-visibility audits without a full keyword/backlink suite.",
+      "zh": "需要优先级明确的技术 SEO 与 AI 可见度审计、但无需完整关键词与外链数据库的站长、技术 SEO、自由职业者、AI 编程工具用户及代理商。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Audit a public site before or after site changes to surface missing metadata, indexing blockers, AI-crawler restrictions and comparison-page readiness issues ranked by priority.",
+          "zh": "在网站改版前后审计公开页面，按优先级排查缺失元数据、索引阻碍、AI 爬虫封禁及对比页可引用性问题。"
+        },
+        "summary": {
+          "en": "Prioritized technical SEO and AI-crawler audits on public pages.",
+          "zh": "对公开页面进行分优先级的技术 SEO 与 AI 爬虫审计。"
+        },
+        "sourceUrls": [
+          "https://lexiconseo.com/",
+          "https://lexiconseo.com/pricing/"
+        ],
+        "verifiedAt": "2026-12-22"
+      },
+      {
+        "description": {
+          "en": "On paid plans, track weekly regressions every Monday and query stored audit reports, issue lists and single-page fix verification directly from Claude Code, Cursor or ChatGPT via MCP.",
+          "zh": "付费套餐可每周一自动复查已保存站点的回归问题，并通过 MCP 在 Claude Code、Cursor 或 ChatGPT 中读取审计报告、问题列表与单页修复验证。"
+        },
+        "summary": {
+          "en": "Weekly regression monitoring and MCP-connected fix verification.",
+          "zh": "每周回归监控并通过 MCP 核验单页修复效果。"
+        },
+        "sourceUrls": [
+          "https://lexiconseo.com/pricing/",
+          "https://lexiconseo.com/docs/mcp/"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Free plan: $0 USD/month, no card required. Includes 1 read-only audit per month (up to 50 pages) and Asana task export, but excludes AI citation checks, MCP access, Search Console/Bing integrations, content-refresh drafts and weekly monitoring.",
+          "zh": "免费版：0 美元/月，无需绑卡。每月含 1 次只读审计（最多 50 页）及 Asana 任务导出，不含 AI 引用检查、MCP 访问、Search Console 与 Bing 关联、内容刷新草稿及每周监控。"
+        },
+        "summary": {
+          "en": "Free $0/mo: 1 audit/mo (50 pages); no AI citations, MCP or weekly tracking.",
+          "zh": "免费版 0 美元/月：每月 1 次（50 页）；不含 AI 引用、MCP 与周检。"
+        },
+        "sourceUrls": [
+          "https://lexiconseo.com/pricing/"
+        ],
+        "verifiedAt": "2026-12-22"
+      },
+      {
+        "description": {
+          "en": "Starter: $29 USD/month or $290/year (2 months free, about 17% off) — 20 audits/mo, 100 pages/audit, 3 AI citation questions per engine on manual audits, 1 weekly monitored site, MCP (30 req/min). Professional: $79/mo or $790/yr — 75 audits/mo, 500 pages/audit, 5 AI citation questions per engine on manual audits, 10 content-refresh drafts/mo, 5 monitored sites, MCP (60 req/min). Business: $199/mo or $1,990/yr — 250 audits/mo, 2,000 pages/audit, 8 AI citation questions per engine (including weekly checks), 20 drafts/mo, 10 monitored sites, white-label reports, MCP (120 req/min). Enterprise: custom. Credit wallet top-ups ($25/$100/$500) cover extra audits only after you set a monthly cap and confirm each charge. No partial-period refunds after cancellation.",
+          "zh": "Starter：29 美元/月或 290 美元/年（省 2 个月，约 8.3 折），含每月 20 次审计（每次 100 页）、手动审计每引擎 3 个 AI 引用问题、1 个周检站点及 MCP（30 次/分钟）。Professional：79 美元/月或 790 美元/年，含 75 次审计（500 页）、手动审计每引擎 5 个引用问题、每月 10 篇内容刷新草稿、5 个周检站点及 MCP（60 次/分钟）。Business：199 美元/月或 1,990 美元/年，含 250 次审计（2,000 页）、每引擎 8 个引用问题（含周检）、20 篇草稿、10 个周检站点、白标报告及 MCP（120 次/分钟）。Enterprise 定制报价。超额审计需通过信用钱包充值（25/100/500 美元）并设置月上限与逐笔确认。取消后不退未用周期费用。"
+        },
+        "summary": {
+          "en": "Starter $29, Pro $79, Business $199/mo USD (2 months free yearly); credit top-ups $25/$100/$500.",
+          "zh": "Starter 29、Pro 79、Business 199 美元/月（年付省 2 个月）；超额钱包 25/100/500 美元。"
+        },
+        "sourceUrls": [
+          "https://lexiconseo.com/pricing/",
+          "https://lexiconseo.com/docs/mcp/",
+          "https://lexiconseo.com/terms/"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Does not include keyword research databases or backlink indexes (unlike Semrush or Ahrefs); reads public pages only and obeys robots.txt. Each scheduled Monday monitoring run consumes 1 audit from the monthly allowance. AI citation checks, MCP access and Search Console/Bing integrations are excluded from the Free plan.",
+          "zh": "不提供关键词研究库或外链索引（区别于 Semrush 与 Ahrefs）；仅抓取公开页面并遵守 robots.txt。每周一的自动监控会消耗 1 次月度审计额度。免费版不含 AI 引用检查、MCP 及 Search Console/Bing 关联。"
+        },
+        "summary": {
+          "en": "No keyword/backlink index; public pages only; weekly checks consume audit quota.",
+          "zh": "无关键词与外链库；仅检公开页；周检消耗月度审计额度。"
+        },
+        "sourceUrls": [
+          "https://lexiconseo.com/pricing/",
+          "https://lexiconseo.com/"
+        ],
+        "verifiedAt": "2026-12-22"
+      },
+      {
+        "description": {
+          "en": "Operated by Lexicon Technologies LLC (Delaware, USA). On Starter and Professional, AI citation questions run on manual audits; Business explicitly includes them on weekly checks. Brave URL tracking only logs self-submitted URLs and does not prove index inclusion.",
+          "zh": "由美国特拉华州 Lexicon Technologies LLC 运营。Starter 与 Professional 的 AI 引用问题列明于手动审计，Business 明确包含每周检查。Brave 仅记录用户自行提交的 URL 日志，不代表已确认收录。"
+        },
+        "summary": {
+          "en": "Starter/Pro citations on manual audits; Business includes weekly; Brave log is not index proof.",
+          "zh": "Starter/Pro 引用检查限手动审计；Business 含周检；Brave 日志非收录证明。"
+        },
+        "sourceUrls": [
+          "https://lexiconseo.com/about/",
+          "https://lexiconseo.com/pricing/",
+          "https://lexiconseo.com/"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Both Lexicon SEO and GeoReady audit technical AI readiness with a permanent free entry tier. Choose Lexicon SEO for 90+ point public-site SEO audits, Core Web Vitals, 4-engine AI citation checks (ChatGPT, Claude, Gemini, Perplexity on paid plans from $29/mo USD), Asana/Basecamp/webhook workflows and OAuth 2.0 MCP access; choose GeoReady for unlimited free readiness audits, an open-source MIT CLI skill and automated Perplexity and US/EN Google AI Overviews checks.",
+          "zh": "Lexicon SEO 与 GeoReady 均提供技术 AI 就绪度审计与长期免费入口。需要 90+ 项公开站点 SEO 审计、核心网页指标、四引擎 AI 引用检查（29 美元/月起）、Asana/Basecamp/Webhook 协同及 OAuth 2.0 MCP 接入时可选 Lexicon SEO；需要无限次免费就绪度审计、MIT 开源 CLI 技能及 Perplexity 与美区英文 AI Overviews 自动检查时可选 GeoReady。"
+        },
+        "alternativeSlug": "geoready",
+        "sourceUrls": [
+          "https://lexiconseo.com/pricing/",
+          "https://lexiconseo.com/docs/mcp/",
+          "https://geoready.dev/",
+          "https://geoready.dev/pricing/"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "platforms": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Perplexity"
+    ],
+    "pricing": "Freemium",
+    "sources": [
+      {
+        "label": {
+          "en": "Lexicon SEO official website",
+          "zh": "Lexicon SEO 官网"
+        },
+        "url": "https://lexiconseo.com/"
+      },
+      {
+        "label": {
+          "en": "Lexicon SEO pricing",
+          "zh": "Lexicon SEO 定价"
+        },
+        "url": "https://lexiconseo.com/pricing/"
+      },
+      {
+        "label": {
+          "en": "Lexicon SEO MCP documentation",
+          "zh": "Lexicon SEO MCP 文档"
+        },
+        "url": "https://lexiconseo.com/docs/mcp/"
+      },
+      {
+        "label": {
+          "en": "Lexicon SEO about page",
+          "zh": "Lexicon SEO 关于页"
+        },
+        "url": "https://lexiconseo.com/about/"
+      },
+      {
+        "label": {
+          "en": "Lexicon SEO terms of use",
+          "zh": "Lexicon SEO 服务条款"
+        },
+        "url": "https://lexiconseo.com/terms/"
+      },
+      {
+        "label": {
+          "en": "Lexicon SEO privacy policy",
+          "zh": "Lexicon SEO 隐私政策"
+        },
+        "url": "https://lexiconseo.com/privacy/"
+      },
+      {
+        "label": {
+          "en": "GeoReady homepage comparison evidence",
+          "zh": "GeoReady 首页比较依据"
+        },
+        "url": "https://geoready.dev/"
+      },
+      {
+        "label": {
+          "en": "GeoReady pricing comparison evidence",
+          "zh": "GeoReady 定价比较依据"
+        },
+        "url": "https://geoready.dev/pricing/"
+      }
+    ],
+    "verifiedAt": "2026-12-22",
+    "status": "published",
+    "featuredOrder": 307,
+    "sponsored": false
+  },
+  {
+    "slug": "amarkos",
+    "name": "Amarkos",
+    "category": "citations",
+    "website": "https://amarkos.com/ai-search",
+    "logo": null,
+    "description": {
+      "en": "AI SEO and link-building platform that tracks brand mentions and cited pages across ChatGPT, Claude, Gemini and Perplexity weekly, pairs findings with Search Console traffic, and automates outreach with human spend approval.",
+      "zh": "结合 AI 搜索引用监测与外链建设的平台，每周追踪 ChatGPT、Claude、Gemini 与 Perplexity 的品牌提及与引用页面，结合 Search Console 流量排序修复并支持人工审批预算的外联流程。"
+    },
+    "tags": {
+      "en": [
+        "Citation analysis",
+        "AI visibility",
+        "MCP"
+      ],
+      "zh": [
+        "引用分析",
+        "AI 可见性",
+        "MCP"
+      ]
+    },
+    "features": {
+      "en": [
+        "Run weekly live-web-search checks on tracked customer questions in ChatGPT, Claude, Gemini and Perplexity, recording named brands and cited URLs (plus Google AI Overviews optimization guidance).",
+        "Connect Google Search Console and Analytics in read-only mode to rank technical and content issues by real clicks and compare key pages against Google top-five results.",
+        "Automate link-building prospect research, outreach emails (via connected Gmail/mailboxes) and link monitoring, requiring human approval before any agreed site payment within a user-set budget.",
+        "Provide free standalone web tools (AI audit, crawler checker, llms.txt and schema generators) plus an open MCP server at https://amarkos.com/mcp with free no-key checks and agency API tools."
+      ],
+      "zh": [
+        "每周开启实时联网搜索向 ChatGPT、Claude、Gemini 与 Perplexity 提出客户问题，记录被提及品牌与被引页面（并附 Google AI Overviews 优化指引）。",
+        "以只读模式关联 Google Search Console 与 Analytics，按真实点击量排序页面问题，并将关键页面与 Google 前五名结果对比。",
+        "自动化执行外链目标站点调研、外联邮件（经授权邮箱发送）与链接健康监测；若对方站点收费，须在用户预算上限内经人工审批。",
+        "提供免费独立网页工具（AI 审计、爬虫检测、llms.txt 与 Schema 生成器）及 MCP 服务（https://amarkos.com/mcp），支持免密钥免费工具与代理商 API 调用。"
+      ]
+    },
+    "audience": {
+      "en": "Founders, in-house SEO/GEO teams and agencies seeking combined AI citation tracking, traffic-prioritized site diagnostics and outreach-driven link building in one platform.",
+      "zh": "希望在同一平台整合 AI 引用追踪、基于流量的站点诊断与外链外联工作的创始人、企业 SEO/GEO 团队及代理商。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Monitor which competing brands and third-party pages AI assistants cite for buyer questions each week, then prioritize technical fixes and link outreach on the pages receiving real search clicks.",
+          "zh": "每周监测 AI 助手在买家问题中引用的竞品与第三方页面，并按真实搜索点击量优先修复页面及安排外链外联。"
+        },
+        "summary": {
+          "en": "Weekly AI citation tracking paired with traffic-ranked fixes and outreach.",
+          "zh": "每周 AI 引用追踪，结合真实流量排序修复与外联。"
+        },
+        "sourceUrls": [
+          "https://amarkos.com/ai-search",
+          "https://amarkos.com/pricing"
+        ],
+        "verifiedAt": "2026-12-22"
+      },
+      {
+        "description": {
+          "en": "Run free no-key checks for AI visibility, 15 AI crawlers, llms.txt drafts and vetted link opportunities directly from Claude Code or Cursor via the Amarkos MCP server.",
+          "zh": "通过 Amarkos MCP 服务在 Claude Code 或 Cursor 中免密钥调用 AI 可见度检测、15 类 AI 爬虫检测、llms.txt 草稿及外链机会查询。"
+        },
+        "summary": {
+          "en": "No-key MCP checks for crawlers, llms.txt and link opportunities.",
+          "zh": "通过免密钥 MCP 检测爬虫、生成 llms.txt 与发现外链机会。"
+        },
+        "sourceUrls": [
+          "https://amarkos.com/mcp"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Standalone free tools (no key/subscription): Free AI audit, AI recommendation checker, AI crawler checker, llms.txt and schema generators, plus four free tools on the MCP server. There is no permanent free ongoing campaign plan.",
+          "zh": "独立免费工具（免密钥/免订阅）：免费 AI 审计、AI 推荐检测、AI 爬虫检测、llms.txt 与 Schema 生成器及 MCP 免费工具；不提供长期免费的持续监测或外联套餐。"
+        },
+        "summary": {
+          "en": "Free standalone web and MCP tools; no free ongoing campaign tier.",
+          "zh": "提供免费独立网页与 MCP 工具；无长期免费监测套餐。"
+        },
+        "sourceUrls": [
+          "https://amarkos.com/ai-search",
+          "https://amarkos.com/mcp"
+        ],
+        "verifiedAt": "2026-12-22"
+      },
+      {
+        "description": {
+          "en": "Paid plans (USD, excl. applicable taxes, billed via Razorpay; yearly billing gives 2 months free / 17% off): Solo $79/mo per site ($65.83/mo billed $790/yr, 1–2 sites, 10 tracked AI questions, 5 scans, $40 AI/data allowance). Growth $149/mo per site ($124.17/mo billed $1,490/yr, 1–10 sites, 25 tracked AI questions, 10 scans, $80 allowance). Agency $119/mo per site ($99.17/mo billed $1,190/yr, 5–50 sites, 25 tracked AI questions, 10 scans, $60 allowance). Third-party site link fees are separate and paid directly to publishers after human approval.",
+          "zh": "付费套餐（美元计价，不含适用税费，通过 Razorpay 结账；年付享 2 个月免费即省 17%）：Solo 每站 79 美元/月（年付 790 美元/年折合 65.83 美元/月，限 1–2 站、10 条 AI 追踪问题、5 次扫描、40 美元 AI 与数据额度）；Growth 每站 149 美元/月（年付 1,490 美元/年折合 124.17 美元/月，1–10 站、25 条问题、10 次扫描、80 美元额度）；Agency 每站 119 美元/月（年付 1,190 美元/年折合 99.17 美元/月，5–50 站、25 条问题、10 次扫描、60 美元额度）。第三方站点外链费用另计，经人工审批后直接向对方支付。"
+        },
+        "summary": {
+          "en": "Solo $79, Growth $149, Agency $119/site/mo USD (17% off yearly); publisher link fees separate.",
+          "zh": "Solo 79、Growth 149、Agency 119 美元/站/月（年付省 17%）；第三方外链费另计。"
+        },
+        "sourceUrls": [
+          "https://amarkos.com/pricing",
+          "https://amarkos.com/refunds"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Operated from Noida, India (T3 A-1401, NXOne). Tracked question limits are 10 (Solo) or 25 (Growth/Agency) per site, with monthly AI/data allowances of $40/$80/$60 per site. Paid link placements are excluded from subscription pricing and refunds, and site owners should evaluate paid link practices against search engine spam policies.",
+          "zh": "运营地址位于印度诺伊达。每站追踪 AI 问题上限为 10 条（Solo）或 25 条（Growth/Agency），每月每站含 40/80/60 美元 AI 与数据额度。第三方站点外链费用不包含在订阅费或退款政策内，团队需自行对照搜索引擎反垃圾政策评估付费链接风险。"
+        },
+        "summary": {
+          "en": "10–25 tracked AI questions/site; separate publisher link fees outside refunds; India-based operator.",
+          "zh": "每站 10–25 条 AI 追踪问题；外链费另计且不适用退款；印度运营主体。"
+        },
+        "sourceUrls": [
+          "https://amarkos.com/pricing",
+          "https://amarkos.com/refunds",
+          "https://amarkos.com/terms"
+        ],
+        "verifiedAt": "2026-12-22"
+      },
+      {
+        "description": {
+          "en": "No partial-month refunds after cancellation except duplicate charges, billing errors or unresolved vendor-side faults reported within 7 days. Connecting Gmail allows sending approved outreach emails and reading incoming replies after connection.",
+          "zh": "取消后不退当月剩余费用（重复扣费、计费错误或 7 天内报告的厂商侧未修复故障除外）。授权连接 Gmail 后，系统将发送经批准的外联邮件并读取连接后的收件回复。"
+        },
+        "summary": {
+          "en": "No partial-month refunds; Gmail connection sends outreach and reads post-connection replies.",
+          "zh": "不支持按天退款；关联 Gmail 将代发获批外联并读取后续回复。"
+        },
+        "sourceUrls": [
+          "https://amarkos.com/refunds",
+          "https://amarkos.com/privacy"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Choose Amarkos if you want weekly 4-engine citation monitoring paired with Search Console traffic-prioritized diagnostics, automated link-building outreach and free no-key MCP tools starting at $79/site/mo USD (no permanent free campaign tier); choose Cognizo if you prefer a content-GEO platform (from $499/mo Growth, $999/mo Pro) focused on prompt research, citation sources, competitor gaps and human-reviewed content draft generation.",
+          "zh": "需要每周四引擎引用监测并结合 Search Console 流量排序、自动化外链外联与免密钥 MCP 工具时可选 Amarkos（79 美元/站/月起，无免费持续监测档）；侧重提示词研究、竞品缺口分析与人工审阅内容草稿生成工作流时可选 Cognizo（Growth 499 美元/月、Pro 999 美元/月）。"
+        },
+        "alternativeSlug": "cognizo",
+        "sourceUrls": [
+          "https://amarkos.com/ai-search",
+          "https://amarkos.com/pricing",
+          "https://amarkos.com/mcp",
+          "https://www.cognizo.ai/",
+          "https://www.cognizo.ai/pricing"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "platforms": [
+      "ChatGPT",
+      "Claude",
+      "Gemini",
+      "Perplexity",
+      "Google AI Overviews"
+    ],
+    "pricing": "Freemium",
+    "sources": [
+      {
+        "label": {
+          "en": "Amarkos AI search page",
+          "zh": "Amarkos AI 搜索产品页"
+        },
+        "url": "https://amarkos.com/ai-search"
+      },
+      {
+        "label": {
+          "en": "Amarkos pricing",
+          "zh": "Amarkos 定价"
+        },
+        "url": "https://amarkos.com/pricing"
+      },
+      {
+        "label": {
+          "en": "Amarkos MCP server documentation",
+          "zh": "Amarkos MCP 文档"
+        },
+        "url": "https://amarkos.com/mcp"
+      },
+      {
+        "label": {
+          "en": "Amarkos terms of use",
+          "zh": "Amarkos 服务条款"
+        },
+        "url": "https://amarkos.com/terms"
+      },
+      {
+        "label": {
+          "en": "Amarkos privacy policy",
+          "zh": "Amarkos 隐私政策"
+        },
+        "url": "https://amarkos.com/privacy"
+      },
+      {
+        "label": {
+          "en": "Amarkos cancellation and refunds",
+          "zh": "Amarkos 取消与退款政策"
+        },
+        "url": "https://amarkos.com/refunds"
+      },
+      {
+        "label": {
+          "en": "Cognizo homepage comparison evidence",
+          "zh": "Cognizo 首页比较依据"
+        },
+        "url": "https://www.cognizo.ai/"
+      },
+      {
+        "label": {
+          "en": "Cognizo pricing comparison evidence",
+          "zh": "Cognizo 定价比较依据"
+        },
+        "url": "https://www.cognizo.ai/pricing"
+      }
+    ],
+    "verifiedAt": "2026-12-22",
+    "status": "published",
+    "featuredOrder": 308,
+    "sponsored": false
+  },
+  {
+    "slug": "orima-website-check",
+    "name": "Orima Website Check",
+    "category": "geo-audit",
+    "website": "https://orima.tech/ai-readiness-check/",
+    "logo": null,
+    "description": {
+      "en": "Free, no-signup single-homepage technical check covering AI crawler reachability, Google indexing signals, speed and mobile setup, security/privacy basics, links/media and email sender trust.",
+      "zh": "免注册的免费单页首页技术检查工具，涵盖 AI 爬虫可达性、Google 索引信号、速度与移动端适配、安全与隐私基础、链接与媒体及邮件发信信任记录。"
+    },
+    "tags": {
+      "en": [
+        "AI readiness",
+        "AI crawler access"
+      ],
+      "zh": [
+        "AI 就绪度",
+        "AI 爬虫权限"
+      ]
+    },
+    "features": {
+      "en": [
+        "Check whether major AI crawlers can reach a public homepage, read its content and extract core business signals without requiring an account.",
+        "Inspect Google indexing signals, canonical tags, page title, meta description and main heading on the entered homepage.",
+        "Review server response time, HTML weight, mobile viewport, HTTPS, security headers, visible privacy/consent basics, broken links, image attributes and domain email authentication records."
+      ],
+      "zh": [
+        "免注册检测主流 AI 爬虫能否访问公开首页、读取正文并识别核心业务信息。",
+        "检查输入首页的 Google 索引信号、规范链接标签、页面标题、元描述与主标题。",
+        "检测服务器响应时间、HTML 体积、移动端视口、HTTPS 与安全响应头、可见隐私与同意提示、失效链接、图片描述及域名邮件认证记录。"
+      ]
+    },
+    "audience": {
+      "en": "Small business owners and web managers looking for a quick, no-account homepage health snapshot across AI crawler access and basic technical SEO.",
+      "zh": "希望无需注册即可快速检查首页 AI 爬虫可达性与基础技术 SEO 状态的小微企业主与网站管理员。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Run an instant one-off check on a public homepage to spot AI-crawler blockers, missing canonical/title/H1 signals, slow response times or missing HTTPS/email trust records.",
+          "zh": "对公开首页执行即时单次体检，快速发现 AI 爬虫访问阻碍、缺失规范标签/标题/主标题、响应缓慢或缺少 HTTPS 与邮件认证记录等问题。"
+        },
+        "summary": {
+          "en": "Instant no-signup homepage snapshot across AI access and SEO basics.",
+          "zh": "免注册即时检查首页 AI 访问与基础 SEO 状态。"
+        },
+        "sourceUrls": [
+          "https://orima.tech/ai-readiness-check/"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "The standalone Orima Website Check is free (€0 EUR) with no sign-up required. The broader Orima AI website manager (\"Ori\", which audits up to 25 URLs and prepares fixes) is listed as in development / restricted business pilot with waitlist interest registration and no published pricing.",
+          "zh": "独立版 Orima Website Check 完全免费（0 欧元），无需注册账号。母产品 Orima 网站管理助手（Ori，宣称单次审计最多 25 个 URL 并准备修复草稿）目前处于开发与受限企业试点阶段，开放意向登记且未公布定价。"
+        },
+        "summary": {
+          "en": "Free €0, no sign-up for homepage check; full Orima app is waitlist/pilot only.",
+          "zh": "单页首页检查免费免注册；完整版 Orima 仍处试点与候补阶段。"
+        },
+        "sourceUrls": [
+          "https://orima.tech/ai-readiness-check/",
+          "https://orima.tech/",
+          "https://orima.tech/privacy.html"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Audits only a single public homepage as a high-level technical snapshot; it does not crawl inner pages, track AI answers over time, or report brand mentions and citation frequency.",
+          "zh": "仅对单一公开首页做概览级技术检查；不爬取内页、不持续监测 AI 回答，也不报告品牌提及或引用频率。"
+        },
+        "summary": {
+          "en": "Single homepage snapshot only; no brand mentions, citations or ongoing tracking.",
+          "zh": "仅限单页首页快照；不含品牌提及、引用频率或持续追踪。"
+        },
+        "sourceUrls": [
+          "https://orima.tech/ai-readiness-check/"
+        ],
+        "verifiedAt": "2026-12-22"
+      },
+      {
+        "description": {
+          "en": "Operated by Maximilian Braun (Munich, Germany; § 5 DDG imprint). The full Orima platform is in restricted pilot, and its legal pages returned slow responses during verification.",
+          "zh": "由德国慕尼黑 Maximilian Braun 运营（已披露 § 5 DDG 法律声明）。完整版 Orima 仍处于受限企业试点阶段；本次核验期间其部分子页面响应较慢。"
+        },
+        "summary": {
+          "en": "German sole operator (§ 5 DDG); full Ori product not yet generally available.",
+          "zh": "德国个人主体运营（§ 5 DDG）；完整版 Ori 尚未全面开放。"
+        },
+        "sourceUrls": [
+          "https://orima.tech/imprint.html",
+          "https://orima.tech/privacy.html",
+          "https://orima.tech/"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Choose Orima Website Check for a fast, no-signup single-homepage check that pairs AI crawler reachability with security headers and email sender records; choose GeoReady if you need unlimited free readiness audits, a local MIT CLI auditor, or paid recurring checks on Perplexity and US/EN Google AI Overviews.",
+          "zh": "需要免注册快速检查单个首页的 AI 爬虫可达性、安全响应头与邮件认证记录时可选 Orima Website Check；需要无限次免费就绪度审计、开源 MIT 命令行工具或付费追踪 Perplexity 与美区英文 Google AI Overviews 时可选 GeoReady。"
+        },
+        "alternativeSlug": "geoready",
+        "sourceUrls": [
+          "https://orima.tech/ai-readiness-check/",
+          "https://geoready.dev/",
+          "https://geoready.dev/pricing/"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "platforms": [],
+    "pricing": "Free",
+    "sources": [
+      {
+        "label": {
+          "en": "Orima Website Check tool page",
+          "zh": "Orima Website Check 工具页"
+        },
+        "url": "https://orima.tech/ai-readiness-check/"
+      },
+      {
+        "label": {
+          "en": "Orima homepage",
+          "zh": "Orima 官网首页"
+        },
+        "url": "https://orima.tech/"
+      },
+      {
+        "label": {
+          "en": "Orima imprint (§ 5 DDG)",
+          "zh": "Orima 法律声明（§ 5 DDG）"
+        },
+        "url": "https://orima.tech/imprint.html"
+      },
+      {
+        "label": {
+          "en": "Orima privacy policy",
+          "zh": "Orima 隐私政策"
+        },
+        "url": "https://orima.tech/privacy.html"
+      },
+      {
+        "label": {
+          "en": "GeoReady homepage comparison evidence",
+          "zh": "GeoReady 首页比较依据"
+        },
+        "url": "https://geoready.dev/"
+      },
+      {
+        "label": {
+          "en": "GeoReady pricing comparison evidence",
+          "zh": "GeoReady 定价比较依据"
+        },
+        "url": "https://geoready.dev/pricing/"
+      }
+    ],
+    "verifiedAt": "2026-12-22",
+    "status": "published",
+    "featuredOrder": 309,
+    "sponsored": false
+  },
+  {
+    "slug": "cirarank",
+    "name": "CiraRank",
+    "category": "ai-visibility",
+    "website": "https://cirarank.com/",
+    "logo": null,
+    "description": {
+      "en": "Five-engine AI search visibility and citation tracker covering ChatGPT Search, Google AI Overviews/AI Mode, Perplexity, Gemini and Claude, with unlimited seats, monthly safety caps and white-label client portals.",
+      "zh": "覆盖 ChatGPT Search、Google AI Overviews/AI Mode、Perplexity、Gemini 与 Claude 的五引擎 AI 搜索可见度与引用追踪平台，支持无限席位、月度用量安全封顶与白标客户门户。"
+    },
+    "tags": {
+      "en": [
+        "AI visibility",
+        "Citation analysis",
+        "Prompt tracking"
+      ],
+      "zh": [
+        "AI 可见性",
+        "引用分析",
+        "提示词追踪"
+      ]
+    },
+    "features": {
+      "en": [
+        "Include all 5 AI engines on every plan (ChatGPT Search, Google AI Overviews & AI Mode, Perplexity, Google Gemini and Claude), tracking brand mentions and cited competitor URLs across 40 markets.",
+        "Invite unlimited team members and client viewers at $0/seat and enforce configurable Monthly Safety Caps with 80%/100% auto-pause alerts.",
+        "Run /llms.txt and AI readability scans, mine query fan-out sub-questions, review outreach targets, and share unauthenticated white-label report links (/report/{slug}) on Agency and Scale.",
+        "Optional 3x consensus repeat checks, Webhook/Slack alerts, 24-month evidence archiving (Scale), and first-party crawler/checkout attribution snippets."
+      ],
+      "zh": [
+        "全档位默认开放全部 5 大 AI 引擎（ChatGPT Search、Google AI Overviews 与 AI Mode、Perplexity、Google Gemini 与 Claude），支持 40 个地区的品牌提及与竞品引用 URL 监测。",
+        "不限团队成员与客户只读席位（0 美元/席位），支持可配置月度安全封顶及 80%/100% 自动暂停提醒。",
+        "内置 /llms.txt 与 AI 可读性扫描、隐藏检索词拆解、外联媒体清单，Agency 与 Scale 支持免登录白标客户报告链接（/report/{slug}）。",
+        "高阶套餐提供 3 次重复稳定校验、Webhook/Slack 告警、24 个月证据归档（Scale）及第一方爬虫与结账归因代码。"
+      ]
+    },
+    "audience": {
+      "en": "In-house SaaS and product teams, plus SEO/GEO agencies managing multiple client domains that want fixed multi-site pricing and unlimited reviewer seats.",
+      "zh": "需要固定多站点报价与无限审阅席位的 SaaS 与产品团队，以及托管多个客户域名的 SEO/GEO 代理商。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Compare how the same buyer prompt performs across ChatGPT, Google AI Overviews/AI Mode, Perplexity, Gemini and Claude, and identify the third-party URLs cited when competitors appear instead.",
+          "zh": "在 ChatGPT、Google AI Overviews/AI Mode、Perplexity、Gemini 与 Claude 上横向对比同一买家提示词的表现，并定位竞品获得引用时依赖的第三方页面。"
+        },
+        "summary": {
+          "en": "Cross-engine mention and citation tracking on shared buyer prompts.",
+          "zh": "同一买家提示词跨五引擎的品牌提及与引用追踪。"
+        },
+        "sourceUrls": [
+          "https://cirarank.com/",
+          "https://cirarank.com/pricing"
+        ],
+        "verifiedAt": "2026-12-22"
+      },
+      {
+        "description": {
+          "en": "Manage up to 25 (Agency) or 100 (Scale) isolated client websites with white-label /report/{slug} delivery links, safety caps and 3x consensus checks.",
+          "zh": "面向多客户代理商管理最多 25 个（Agency）或 100 个（Scale）独立站点工作区，通过白标报告链接、安全封顶与 3 次重复校验交付客户月报。"
+        },
+        "summary": {
+          "en": "Multi-client agency monitoring with white-label report portals.",
+          "zh": "面向代理商的多站点监测与白标报告门户交付。"
+        },
+        "sourceUrls": [
+          "https://cirarank.com/pricing",
+          "https://cirarank.com/about"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Free Sandbox: $0 USD/month, 1 tracked website, unlimited seats, /llms.txt scan and 5-engine benchmark. Note quota discrepancy: the pricing page displays 60 monthly AI checks, while the Terms of Service (effective Dec 7, 2026) list 15 monthly AI checks.",
+          "zh": "免费沙盒版：0 美元/月，含 1 个监测网站、无限席位、/llms.txt 扫描与五引擎基准对比。注意官方配额差异：定价页显示每月 60 次 AI 检查，而服务条款（2026-12-07 生效）列为每月 15 次。"
+        },
+        "summary": {
+          "en": "Free Sandbox $0/mo: 1 site, 5 engines; 60 checks on pricing page (15 in Terms).",
+          "zh": "免费沙盒 0 美元/月：1 站点、5 引擎；定价页写 60 次/月（条款写 15 次）。"
+        },
+        "sourceUrls": [
+          "https://cirarank.com/pricing",
+          "https://cirarank.com/terms"
+        ],
+        "verifiedAt": "2026-12-22"
+      },
+      {
+        "description": {
+          "en": "Paid tiers (USD, billed via Creem as Merchant of Record; annual saves 20%): Growth $39/mo ($31/mo yearly at $372/yr, 3 sites); Agency $129/mo ($103/mo yearly at $1,236/yr, 25 sites, white-label portals); Scale $299/mo ($239/mo yearly at $2,868/yr, 100 sites, 3x repeat checks, 24-month archive). Note official quota conflict: pricing page lists 1,000 / 6,000 / 25,000 monthly checks, while Terms of Service list 600 / 3,000 / 10,000 checks. First-time subscribers get a 14-day refund window if under 25% of monthly quota is used.",
+          "zh": "付费套餐（美元计价，由 Creem 作为商户记录结算；年付省 20%）：Growth 39 美元/月（年付 372 美元/年折合 31 美元/月，3 站点）；Agency 129 美元/月（年付 1,236 美元/年折合 103 美元/月，25 站点含白标门户）；Scale 299 美元/月（年付 2,868 美元/年折合 239 美元/月，100 站点含 3 次重复校验与 24 个月归档）。注意官方配额差异：定价页列为每月 1,000 / 6,000 / 25,000 次检查，服务条款列为 600 / 3,000 / 10,000 次。首次订阅 14 天内且用量低于 25% 可申请全额退款。"
+        },
+        "summary": {
+          "en": "Growth $39, Agency $129, Scale $299/mo USD (20% off yearly); check quotas differ vs Terms.",
+          "zh": "Growth 39、Agency 129、Scale 299 美元/月（年付省 20%）；月额度与条款存在差异。"
+        },
+        "sourceUrls": [
+          "https://cirarank.com/pricing",
+          "https://cirarank.com/terms"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Published monthly AI check allowances conflict between the Pricing page (60 / 1,000 / 6,000 / 25,000) and Terms of Service effective Dec 7, 2026 (15 / 600 / 3,000 / 10,000); verify the active quota at checkout. Legal pages do not name a registered corporate entity beyond the CiraRank product brand (hello@cirarank.com).",
+          "zh": "定价页公开的月度 AI 检查额度（60 / 1,000 / 6,000 / 25,000 次）与 2026-12-07 生效的服务条款（15 / 600 / 3,000 / 10,000 次）存在不一致，结账前应核实当前实际额度。法律页面仅披露 CiraRank 品牌及联系邮箱 hello@cirarank.com，未列明注册法人实体名称。"
+        },
+        "summary": {
+          "en": "Pricing vs Terms quota conflict; no corporate legal entity name listed.",
+          "zh": "定价页与条款额度冲突；未披露注册法人实体名称。"
+        },
+        "sourceUrls": [
+          "https://cirarank.com/pricing",
+          "https://cirarank.com/terms",
+          "https://cirarank.com/privacy"
+        ],
+        "verifiedAt": "2026-12-22"
+      },
+      {
+        "description": {
+          "en": "Does not list Microsoft Copilot among its 5 supported engines. Note that 1 AI Check counts as 1 prompt asked on 1 engine, so checking all 5 engines consumes 5 checks per prompt.",
+          "zh": "支持的 5 大引擎不包含 Microsoft Copilot。1 次 AI 检查指在 1 个引擎提出 1 个问题，同时检测全部 5 个引擎将消耗 5 次检查额度。"
+        },
+        "summary": {
+          "en": "No Copilot; 1 prompt across 5 engines consumes 5 checks.",
+          "zh": "不含 Copilot；单题测满 5 个引擎计 5 次检查。"
+        },
+        "sourceUrls": [
+          "https://cirarank.com/pricing",
+          "https://cirarank.com/"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Both CiraRank and GEO Tracker AI include a free starter tier alongside paid monitoring starting at $39/mo USD. Choose CiraRank for multi-site agency portfolios (up to 25 sites at $129/mo, 100 at $299/mo), Claude coverage across every plan, unlimited seats and white-label client report links; choose GEO Tracker AI for a transparent 0–100 GEO Score formula, 14-day outcome tracking, OAuth 2.1 MCP server and a disclosed Czech legal entity (limited to 1 domain per workspace).",
+          "zh": "CiraRank 与 GEO Tracker AI 均提供免费入门档与 39 美元/月起的付费监测。需要多站点代理商套餐（Agency 129 美元/月含 25 站、Scale 299 美元/月含 100 站）、全档含 Claude、无限席位及白标报告链接时可选 CiraRank；看重公开 0–100 分 GEO Score 公式、14 天效果回测、OAuth 2.1 MCP 与明确捷克运营主体信息（全套餐限 1 域名）时可选 GEO Tracker AI。"
+        },
+        "alternativeSlug": "geo-tracker-ai",
+        "sourceUrls": [
+          "https://cirarank.com/pricing",
+          "https://cirarank.com/",
+          "https://geotrackerai.com/pricing?compare=all",
+          "https://geotrackerai.com/methodology"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "platforms": [
+      "ChatGPT",
+      "Google AI Overviews",
+      "Google AI Mode",
+      "Perplexity",
+      "Gemini",
+      "Claude"
+    ],
+    "pricing": "Freemium",
+    "sources": [
+      {
+        "label": {
+          "en": "CiraRank official website",
+          "zh": "CiraRank 官网"
+        },
+        "url": "https://cirarank.com/"
+      },
+      {
+        "label": {
+          "en": "CiraRank pricing",
+          "zh": "CiraRank 定价"
+        },
+        "url": "https://cirarank.com/pricing"
+      },
+      {
+        "label": {
+          "en": "CiraRank about page",
+          "zh": "CiraRank 关于页"
+        },
+        "url": "https://cirarank.com/about"
+      },
+      {
+        "label": {
+          "en": "CiraRank terms and refund policy",
+          "zh": "CiraRank 服务条款与退款政策"
+        },
+        "url": "https://cirarank.com/terms"
+      },
+      {
+        "label": {
+          "en": "CiraRank privacy policy",
+          "zh": "CiraRank 隐私政策"
+        },
+        "url": "https://cirarank.com/privacy"
+      },
+      {
+        "label": {
+          "en": "GEO Tracker AI pricing comparison evidence",
+          "zh": "GEO Tracker AI 定价比较依据"
+        },
+        "url": "https://geotrackerai.com/pricing?compare=all"
+      },
+      {
+        "label": {
+          "en": "GEO Tracker AI methodology comparison evidence",
+          "zh": "GEO Tracker AI 方法论比较依据"
+        },
+        "url": "https://geotrackerai.com/methodology"
+      }
+    ],
+    "verifiedAt": "2026-12-22",
+    "status": "published",
+    "featuredOrder": 310,
+    "sponsored": false
+  },
+  {
+    "slug": "appliedagents-ai-visibility-checker",
+    "name": "AppliedAgents AI Visibility Checker",
+    "category": "local-geo",
+    "website": "https://www.appliedagents.com.au/ai-visibility-checker/",
+    "logo": null,
+    "description": {
+      "en": "Free local-business AI visibility checker that asks six customer questions via OpenAI web search, inspects cited sources and crawler access, and scores 32 published checks with an optional email-gated full report.",
+      "zh": "免费的本地商家 AI 可见度检查器，通过 OpenAI 联网搜索提出 6 个本地客户问题，分析引用来源与爬虫权限，并按 32 项公开评分标准输出评分及可选邮件解锁的完整报告。"
+    },
+    "tags": {
+      "en": [
+        "Local visibility",
+        "AI visibility",
+        "AI readiness"
+      ],
+      "zh": [
+        "本地曝光",
+        "AI 可见性",
+        "AI 就绪度"
+      ]
+    },
+    "features": {
+      "en": [
+        "Run six local customer questions (1 brand lookup plus 5 service-and-suburb questions) through OpenAI API with web search, listing named competitors, cited URLs and reasons given.",
+        "Score 32 published checks across four areas: ChatGPT answers, crawler/indexing access (OAI-SearchBot, Googlebot, Bingbot, PerplexityBot), local details (phone consistency, reviews, maps, service areas, schema) and optional listings.",
+        "Add 29 unscored page-by-page checks and a side-by-side comparison against the local business ChatGPT named most often, plus draft homepage rewrites in the full report."
+      ],
+      "zh": [
+        "通过带联网搜索的 OpenAI API 提出 6 个本地客户问题（1 个品牌查询加 5 个服务与地区问题），展示被提及竞品、引用来源与推荐理由。",
+        "按四领域 32 项公开标准评分：ChatGPT 回答表现、爬虫与索引权限（OAI-SearchBot、Googlebot、Bingbot、PerplexityBot）、本地信息（电话一致性、评论链接、地图、服务区域、结构化数据）及可选名录评价。",
+        "附带 29 项不计分逐页明细、与 ChatGPT 最常推荐同行的并排对比，以及完整报告中的首页改写草稿。"
+      ]
+    },
+    "audience": {
+      "en": "Local service providers and small business owners (particularly in Australia) who want a free snapshot of whether ChatGPT names them and whether their site exposes clear local signals.",
+      "zh": "希望免费快速了解 ChatGPT 是否提及自身以及网站本地信息是否清晰的本地服务商与中小企业主（主要面向澳大利亚市场）。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Enter a business name, website, main service and suburb/city to get a one-off score comparing local AI mentions, cited directories and crawler accessibility against a local competitor.",
+          "zh": "输入商家名称、网站、主营服务与所在地区，获取单次评分，对比本地 AI 推荐提及、被引目录及爬虫可达性，并与同行对比。"
+        },
+        "summary": {
+          "en": "One-off local business ChatGPT mention and crawler snapshot.",
+          "zh": "本地商家 ChatGPT 推荐与爬虫可达性单次快照。"
+        },
+        "sourceUrls": [
+          "https://www.appliedagents.com.au/ai-visibility-checker/"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Free ($0): score and summary require no email. Opening the full report (all findings, 29 page-by-page checks and draft rewrites) is also free in exchange for your name and email (no marketing unless opted in; private report link expires after 30 days). Optional consulting and managed \"Get Found Everywhere\" / AI search optimisation services are offered separately by AppliedAgents.",
+          "zh": "免费（0 费用）：评分与摘要无需提供邮箱。输入姓名与邮箱即可免费解锁完整报告（含全部发现、29 项逐页检查与改写草稿；未勾选不发送营销邮件，报告链接有效期 30 天）。另可选购 AppliedAgents 独立报价的咨询与托管 AI 搜索优化服务。"
+        },
+        "summary": {
+          "en": "Free score (no email); free full report (email required, 30-day link); agency services separate.",
+          "zh": "评分免费免留邮；完整报告免费需留邮（30 天有效）；代运营服务另计。"
+        },
+        "sourceUrls": [
+          "https://www.appliedagents.com.au/ai-visibility-checker/",
+          "https://www.appliedagents.com.au/privacy.html"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Runs live answer checks only via OpenAI API with web search (no Google AI Overviews, Perplexity, Gemini or Copilot answer testing), and API responses can differ from the ChatGPT consumer app. Each run is a single snapshot and answers vary between runs.",
+          "zh": "仅通过带联网搜索的 OpenAI API 执行实时回答检测（不含 Google AI Overviews、Perplexity、Gemini 或 Copilot 回答实测），且 API 输出可能与 ChatGPT 消费端应用存在差异。每次检测仅为单次快照，结果会随运行波动。"
+        },
+        "summary": {
+          "en": "OpenAI API snapshots only; no recurring tracking or multi-engine answers.",
+          "zh": "仅限 OpenAI API 单次快照；不含持续监测与多引擎回答检测。"
+        },
+        "sourceUrls": [
+          "https://www.appliedagents.com.au/ai-visibility-checker/"
+        ],
+        "verifiedAt": "2026-12-22"
+      },
+      {
+        "description": {
+          "en": "Operated by Flourish Ventures Holdings Pty Ltd (ABN 81 643 999 642, Sydney, Australia). Sends business details and up to ~12,000 characters of public page text from the checked site to OpenAI (requesting no application-state storage; abuse-monitoring retention still applies). Full report links remain accessible for 30 days.",
+          "zh": "由澳大利亚悉尼 Flourish Ventures Holdings Pty Ltd（ABN 81 643 999 642）运营。检测时会将商家信息及受检站点约 12,000 字符公开页面摘要发送至 OpenAI（请求不作应用状态存储，但仍受滥用监控留存规则约束）。完整报告链接保留 30 天。"
+        },
+        "summary": {
+          "en": "Australian agency operator; sends page digest to OpenAI; 30-day report link.",
+          "zh": "澳大利亚机构运营；页面摘要送至 OpenAI；报告链接保留 30 天。"
+        },
+        "sourceUrls": [
+          "https://www.appliedagents.com.au/privacy.html",
+          "https://www.appliedagents.com.au/about/"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Choose AppliedAgents AI Visibility Checker for a free, zero-commitment single-run snapshot of whether ChatGPT web search names a local business alongside 32 scored website/local checks (no ongoing monitoring); choose BrightLocal Local AI Visibility for paid ongoing local tracking across ChatGPT, Google AI Mode and Google AI Overviews with up to 20 editable prompts per location (from USD 41/month on Track).",
+          "zh": "需要免费免订阅快速诊断本地商家在 ChatGPT 联网搜索中的提及与 32 项本地站点信号时可选 AppliedAgents AI Visibility Checker（无持续监测）；需要按门店持续追踪 ChatGPT、Google AI Mode 与 Google AI Overviews 且支持每门店最多 20 条可编辑提示词时可选 BrightLocal Local AI Visibility（Track 41 美元/月起）。"
+        },
+        "alternativeSlug": "brightlocal-ai-visibility",
+        "sourceUrls": [
+          "https://www.appliedagents.com.au/ai-visibility-checker/",
+          "https://www.brightlocal.com/local-seo-tools/local-ai-visibility/",
+          "https://www.brightlocal.com/pricing/"
+        ],
+        "verifiedAt": "2026-12-22"
+      }
+    ],
+    "platforms": [
+      "ChatGPT"
+    ],
+    "pricing": "Free",
+    "sources": [
+      {
+        "label": {
+          "en": "AppliedAgents AI Visibility Checker",
+          "zh": "AppliedAgents AI 可见度检查器"
+        },
+        "url": "https://www.appliedagents.com.au/ai-visibility-checker/"
+      },
+      {
+        "label": {
+          "en": "AppliedAgents privacy policy",
+          "zh": "AppliedAgents 隐私政策"
+        },
+        "url": "https://www.appliedagents.com.au/privacy.html"
+      },
+      {
+        "label": {
+          "en": "AppliedAgents about page",
+          "zh": "AppliedAgents 关于页"
+        },
+        "url": "https://www.appliedagents.com.au/about/"
+      },
+      {
+        "label": {
+          "en": "AppliedAgents website terms",
+          "zh": "AppliedAgents 网站条款"
+        },
+        "url": "https://www.appliedagents.com.au/terms.html"
+      },
+      {
+        "label": {
+          "en": "BrightLocal Local AI Visibility comparison evidence",
+          "zh": "BrightLocal 本地 AI 可见度比较依据"
+        },
+        "url": "https://www.brightlocal.com/local-seo-tools/local-ai-visibility/"
+      },
+      {
+        "label": {
+          "en": "BrightLocal pricing comparison evidence",
+          "zh": "BrightLocal 定价比较依据"
+        },
+        "url": "https://www.brightlocal.com/pricing/"
+      }
+    ],
+    "verifiedAt": "2026-12-22",
+    "status": "published",
+    "featuredOrder": 311,
     "sponsored": false
   }
 ]
