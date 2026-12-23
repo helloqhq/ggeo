@@ -58505,51 +58505,51 @@
     "pricingDetails": [
       {
         "description": {
-          "en": "Free Sandbox: $0 USD/month, 1 tracked website, unlimited seats, /llms.txt scan and 5-engine benchmark. Note quota discrepancy: the pricing page displays 60 monthly AI checks, while the Terms of Service (effective Dec 7, 2026) list 15 monthly AI checks.",
-          "zh": "免费沙盒版：0 美元/月，含 1 个监测网站、无限席位、/llms.txt 扫描与五引擎基准对比。注意官方配额差异：定价页显示每月 60 次 AI 检查，而服务条款（2026-12-07 生效）列为每月 15 次。"
+          "en": "Free Sandbox: $0 USD/month, 1 tracked website, unlimited seats, 60 monthly AI checks across all 5 engines, /llms.txt scan and 5-engine benchmark. Both the pricing cards and Terms of Service list 60 monthly checks (the feature comparison table lower on /pricing still displays an older 15-check entry).",
+          "zh": "免费沙盒版：0 美元/月，含 1 个监测网站、无限席位、每月 60 次全五引擎 AI 检查、/llms.txt 扫描与五引擎基准对比。定价页卡片与服务条款均已标为每月 60 次检查（定价页下方功能对比表中仍残留旧的 15 次标注）。"
         },
         "summary": {
-          "en": "Free Sandbox $0/mo: 1 site, 5 engines; 60 checks on pricing page (15 in Terms).",
-          "zh": "免费沙盒 0 美元/月：1 站点、5 引擎；定价页写 60 次/月（条款写 15 次）。"
+          "en": "Free Sandbox $0/mo: 1 site, 5 engines, 60 monthly checks (legacy 15 still shown in pricing table).",
+          "zh": "免费沙盒 0 美元/月：1 站点、5 引擎、每月 60 次检查（定价页下方表格仍残留 15 次）。"
         },
         "sourceUrls": [
           "https://cirarank.com/pricing",
           "https://cirarank.com/terms"
         ],
-        "verifiedAt": "2026-12-22"
+        "verifiedAt": "2026-12-23"
       },
       {
         "description": {
-          "en": "Paid tiers (USD, billed via Creem as Merchant of Record; annual saves 20%): Growth $39/mo ($31/mo yearly at $372/yr, 3 sites); Agency $129/mo ($103/mo yearly at $1,236/yr, 25 sites, white-label portals); Scale $299/mo ($239/mo yearly at $2,868/yr, 100 sites, 3x repeat checks, 24-month archive). Note official quota conflict: pricing page lists 1,000 / 6,000 / 25,000 monthly checks, while Terms of Service list 600 / 3,000 / 10,000 checks. First-time subscribers get a 14-day refund window if under 25% of monthly quota is used.",
-          "zh": "付费套餐（美元计价，由 Creem 作为商户记录结算；年付省 20%）：Growth 39 美元/月（年付 372 美元/年折合 31 美元/月，3 站点）；Agency 129 美元/月（年付 1,236 美元/年折合 103 美元/月，25 站点含白标门户）；Scale 299 美元/月（年付 2,868 美元/年折合 239 美元/月，100 站点含 3 次重复校验与 24 个月归档）。注意官方配额差异：定价页列为每月 1,000 / 6,000 / 25,000 次检查，服务条款列为 600 / 3,000 / 10,000 次。首次订阅 14 天内且用量低于 25% 可申请全额退款。"
+          "en": "Paid tiers (USD, billed via Creem as Merchant of Record; annual saves 20% with identical monthly check allowances): Growth $39/mo ($31/mo yearly at $372/yr, 3 sites, 1,000 monthly checks); Agency $129/mo ($103/mo yearly at $1,236/yr, 25 sites, 6,000 monthly checks, white-label portals); Scale $299/mo ($239/mo yearly at $2,868/yr, 100 sites, 25,000 monthly checks, 3x repeat checks, 24-month archive). Pricing cards and Terms of Service match on 1,000 / 6,000 / 25,000 checks (the feature comparison table lower on /pricing still displays older 600 / 3,000 / 10,000 figures). First-time subscribers get a 14-day refund window if under 25% of monthly quota is used.",
+          "zh": "付费套餐（美元计价，由 Creem 作为商户记录结算；年付省 20% 且月度检查额度不变）：Growth 39 美元/月（年付 372 美元/年折合 31 美元/月，3 站点、1,000 次/月）；Agency 129 美元/月（年付 1,236 美元/年折合 103 美元/月，25 站点、6,000 次/月、含白标门户）；Scale 299 美元/月（年付 2,868 美元/年折合 239 美元/月，100 站点、25,000 次/月、含 3 次重复校验与 24 个月归档）。定价页卡片与服务条款均已统一为 1,000 / 6,000 / 25,000 次/月（定价页下方功能对比表仍残留 600 / 3,000 / 10,000 次旧值）。首次订阅 14 天内且用量低于 25% 可申请全额退款。"
         },
         "summary": {
-          "en": "Growth $39, Agency $129, Scale $299/mo USD (20% off yearly); check quotas differ vs Terms.",
-          "zh": "Growth 39、Agency 129、Scale 299 美元/月（年付省 20%）；月额度与条款存在差异。"
+          "en": "Growth $39 (1,000 checks), Agency $129 (6,000), Scale $299/mo USD (25,000; 20% off yearly); legacy table row still differs.",
+          "zh": "Growth 39（1,000 次）、Agency 129（6,000 次）、Scale 299 美元/月（25,000 次，年付省 20%）；定价页对比表仍留旧值。"
         },
         "sourceUrls": [
           "https://cirarank.com/pricing",
           "https://cirarank.com/terms"
         ],
-        "verifiedAt": "2026-12-22"
+        "verifiedAt": "2026-12-23"
       }
     ],
     "limitations": [
       {
         "description": {
-          "en": "Published monthly AI check allowances conflict between the Pricing page (60 / 1,000 / 6,000 / 25,000) and Terms of Service effective Dec 7, 2026 (15 / 600 / 3,000 / 10,000); verify the active quota at checkout. Legal pages do not name a registered corporate entity beyond the CiraRank product brand (hello@cirarank.com).",
-          "zh": "定价页公开的月度 AI 检查额度（60 / 1,000 / 6,000 / 25,000 次）与 2026-12-07 生效的服务条款（15 / 600 / 3,000 / 10,000 次）存在不一致，结账前应核实当前实际额度。法律页面仅披露 CiraRank 品牌及联系邮箱 hello@cirarank.com，未列明注册法人实体名称。"
+          "en": "Although Terms of Service and Pricing cards now align on 60 / 1,000 / 6,000 / 25,000 monthly AI checks, the Feature-by-Feature Capability Matrix lower on /pricing still displays the older 15 / 600 / 3,000 / 10,000 row. Legal pages (/terms and /privacy) still identify only the CiraRank product brand and hello@cirarank.com without naming a registered corporate legal entity.",
+          "zh": "服务条款与定价页顶部卡片现已统一为每月 60 / 1,000 / 6,000 / 25,000 次 AI 检查，但定价页下方功能对比矩阵仍残留 15 / 600 / 3,000 / 10,000 次旧数据。法律页面（条款与隐私政策）仍仅披露 CiraRank 品牌及联系邮箱 hello@cirarank.com，未列明注册法人实体名称。"
         },
         "summary": {
-          "en": "Pricing vs Terms quota conflict; no corporate legal entity name listed.",
-          "zh": "定价页与条款额度冲突；未披露注册法人实体名称。"
+          "en": "Legacy 15/600/3,000/10,000 row remains in pricing matrix; no corporate legal entity name listed.",
+          "zh": "定价页功能表仍残留 15/600/3,000/10,000 旧值；未披露注册法人实体名称。"
         },
         "sourceUrls": [
           "https://cirarank.com/pricing",
           "https://cirarank.com/terms",
           "https://cirarank.com/privacy"
         ],
-        "verifiedAt": "2026-12-22"
+        "verifiedAt": "2026-12-23"
       },
       {
         "description": {
@@ -58816,6 +58816,258 @@
     "verifiedAt": "2026-12-22",
     "status": "published",
     "featuredOrder": 311,
+    "sponsored": false
+  },
+  {
+    "slug": "geordy",
+    "name": "Geordy",
+    "category": "content-geo",
+    "website": "https://geordy.ai/",
+    "logo": null,
+    "description": {
+      "en": "Hosted GEO platform by Sorezki Ltd. that turns each website page into eight AI-ready file formats and a read-only MCP catalog, tracks 27 AI crawlers, and checks citation links in Google AI Mode, Perplexity and ChatGPT.",
+      "zh": "由 Sorezki Ltd. 开发的托管式 GEO 平台，将网站页面自动生成并同步为 8 种 AI 可读文件与只读 MCP 目录，监测 27 种 AI 爬虫访问，并追踪 Google AI Mode、Perplexity 与 ChatGPT 回答中的网站链接引用。"
+    },
+    "tags": {
+      "en": [
+        "llms.txt",
+        "AI crawler analytics",
+        "MCP"
+      ],
+      "zh": [
+        "llms.txt",
+        "AI 爬虫分析",
+        "MCP"
+      ]
+    },
+    "features": {
+      "en": [
+        "Generates and hosts 8 synced AI-ready formats (page-level Markdown, JSON-LD, YAML and Open Graph JSON plus site-level llms.txt, RSS, Manifest and humans.txt), returning 410 Gone when pages are removed.",
+        "Publishes a per-site ai-catalog.json and read-only MCP server for verified domains, alongside a free keyless diagnostic MCP server at https://geordy.ai/mcp with 8 site-check tools.",
+        "Logs fetches of hosted AI files by 27 recognized AI and search crawlers (such as GPTBot, ClaudeBot and PerplexityBot) by bot, page, file format and HTTP status with 90-day request detail and CSV export.",
+        "Tracks buyer questions for linked citations in Google AI Mode, Perplexity and ChatGPT by country and language, with any-platform link tags, a free WordPress plugin, custom subdomains (Pro+) and a files API (Business+)."
+      ],
+      "zh": [
+        "自动生成并托管 8 种同步更新的 AI 可读格式（页面级 Markdown、JSON-LD、YAML、Open Graph JSON 及全站级 llms.txt、RSS、Manifest、humans.txt），下线页面返回 410 Gone 状态。",
+        "为完成域名验证的站点发布专属 ai-catalog.json 与只读 MCP 服务，同时提供免登录、免密钥的公共检测 MCP 服务（https://geordy.ai/mcp），内置 8 项站点检查工具。",
+        "按爬虫名称、页面、文件格式与 HTTP 状态记录 27 种已识别 AI 与搜索爬虫（如 GPTBot、ClaudeBot、PerplexityBot）对托管文件的抓取日志，保留 90 天明细并支持 CSV 导出。",
+        "按国家与语言定期检测 Google AI Mode、Perplexity 与 ChatGPT 回答中是否附带网站链接引用，支持任意建站平台标签接入、免费 WordPress 插件、自定义子域名（Pro 及以上）与文件 API（Business 及以上）。"
+      ]
+    },
+    "audience": {
+      "en": "Website owners, digital marketing teams and agencies on WordPress or custom platforms that want hosted AI-readable page copies, crawler logs and scheduled citation tracking without rebuilding their existing pages.",
+      "zh": "希望在不重构现有网页的前提下，为 WordPress 或各类建站平台部署托管式 AI 可读文件副本、记录 AI 爬虫访问并定期监测回答链接引用的网站运营者、营销团队与代理商。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Publish and continuously sync 8 machine-readable file formats plus a verified-site ai-catalog.json and read-only MCP server so AI crawlers and assistants read clean page facts without changing human-facing HTML.",
+          "zh": "在不改动面向访客的 HTML 页面前提下，持续生成并同步 8 种机器可读文件以及已验证站点的 ai-catalog.json 与只读 MCP 服务，供 AI 爬虫与助手直接读取结构化事实。"
+        },
+        "summary": {
+          "en": "Host 8 synced AI-ready formats and a read-only MCP catalog per verified site.",
+          "zh": "为站点托管 8 种同步 AI 可读格式与只读 MCP 目录。"
+        },
+        "sourceUrls": [
+          "https://geordy.ai/formats",
+          "https://geordy.ai/ai-agents",
+          "https://geordy.ai/wordpress"
+        ],
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "description": {
+          "en": "Audit which of 27 recognized AI crawlers fetch hosted Markdown, schema or llms.txt files per page, then track whether Google AI Mode, Perplexity and ChatGPT answers link back to your domain for buyer questions.",
+          "zh": "通过托管文件抓取日志核查 27 种 AI 爬虫读取各页面 Markdown、结构化数据或 llms.txt 的情况，并按国家和语言定期核验 Google AI Mode、Perplexity 与 ChatGPT 回答是否链接到本域名。"
+        },
+        "summary": {
+          "en": "Log 27 AI crawlers on hosted files and track linked citations across 3 engines.",
+          "zh": "监测 27 种 AI 爬虫文件抓取并追踪三引擎网站链接引用。"
+        },
+        "sourceUrls": [
+          "https://geordy.ai/bot-analytics",
+          "https://geordy.ai/ai-answers",
+          "https://geordy.ai/methodology"
+        ],
+        "verifiedAt": "2026-12-23"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Free plan: $0 USD/month with no card required, covering 1 site, 5 pages, 2 tracked questions, all 8 formats with monthly page refresh, bot analytics, verified-site MCP/AI catalog, and Google AI Mode checks when opening the report (about once every 30 days). Every new account starts with a 7-day cardless Pro trial (trial answer tracking stays limited to 2 Google AI Mode questions); accounts that do not upgrade revert to Free with excess items paused and restorable within 90 days.",
+          "zh": "免费版：0 美元/月，免绑卡，含 1 个站点、5 个页面、2 个追踪问题、全套 8 种格式（每月刷新）、AI 爬虫分析、已验证站点 MCP 与 AI 目录，以及打开报告时约每 30 天执行一次的 Google AI Mode 检查。每个新账号附带免绑卡 7 天 Pro 试用（试用期间回答追踪仍限 2 个 Google AI Mode 问题）；到期未升级则转为免费版，超出内容暂停保留并在 90 天内升级可恢复。"
+        },
+        "summary": {
+          "en": "Free $0/mo (1 site, 5 pages, 2 Google AI Mode questions/30d); 7-day cardless Pro trial.",
+          "zh": "免费版 0 美元/月（1 站、5 页、每 30 天 2 个 Google AI Mode 问题）；免绑卡 7 天 Pro 试用。"
+        },
+        "sourceUrls": [
+          "https://geordy.ai/pricing"
+        ],
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "description": {
+          "en": "Paid plans (USD, billed via Paddle; Israeli customers pay 18% VAT on top; annual billing saves 20%): Pro $49/mo ($39/mo yearly at $468/yr; 3 sites, 500 pages, 15 questions, weekly refresh plus 10 pages daily, custom subdomain); Business $149/mo ($119/mo yearly at $1,428/yr; 10 sites, 5,000 pages, 60 questions, 100 pages daily, files API); Agency $399/mo ($319/mo yearly at $3,828/yr; 40 sites with extra sites $5/mo each on request, 25,000 pages, 150 questions, 500 pages daily, API). Initial subscription payments have a 14-day refund window (may be prorated if used). A temporary holiday promotion (50% off first 3 months or first year through Christmas Day) was observed on Dec 23, 2026 and is not permanent pricing.",
+          "zh": "付费套餐（美元计价，通过 Paddle 结算，以色列客户另加 18% 增值税；年付省 20%）：Pro 49 美元/月（年付 468 美元/年折合 39 美元/月；3 站点、500 页、15 个问题、周更并每日刷新 10 页、含自定义子域名）；Business 149 美元/月（年付 1,428 美元/年折合 119 美元/月；10 站点、5,000 页、60 个问题、每日刷新 100 页、含文件 API）；Agency 399 美元/月（年付 3,828 美元/年折合 319 美元/月；40 站点，额外站点按需 5 美元/月/站、25,000 页、150 个问题、每日刷新 500 页、含 API）。首次订阅付款 14 天内可申请退款（若已使用可能按周期比例折算）。2026-12-23 观察到圣诞限时 5 折活动（首 3 个月或年付首年，圣诞节截止），属临时促销而非标准常设价。"
+        },
+        "summary": {
+          "en": "Pro $49, Business $149, Agency $399/mo USD (20% off yearly; +18% VAT in Israel; extra sites $5/mo on Agency; 14-day first-payment refund).",
+          "zh": "Pro 49、Business 149、Agency 399 美元/月（年付省 20%；以色列另加 18% 增值税；Agency 加站 5 美元/月；首付 14 天退款）。"
+        },
+        "sourceUrls": [
+          "https://geordy.ai/pricing",
+          "https://geordy.ai/terms",
+          "https://geordy.ai/privacy"
+        ],
+        "verifiedAt": "2026-12-23"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "AI Answer Tracking covers only Google AI Mode, Perplexity and ChatGPT (not Claude or Gemini). Free and trial accounts are limited to up to 2 Google AI Mode questions checked about once every 30 days on report open; paid plans check Google AI Mode and Perplexity weekly but ChatGPT only monthly. Custom subdomains require Pro+, API access requires Business+, and adding sites beyond Agency's 40-site cap costs $5/mo each on request.",
+          "zh": "AI 回答追踪仅覆盖 Google AI Mode、Perplexity 与 ChatGPT（不含 Claude 或 Gemini）。免费版与 7 天试用仅在打开报告时约每 30 天检测最多 2 个 Google AI Mode 问题；付费档每周检测 Google AI Mode 与 Perplexity，但 ChatGPT 仅每月检测一次。自定义子域名需 Pro 及以上，API 访问需 Business 及以上，Agency 超出 40 个站点后每增 1 站需 5 美元/月并联系开通。"
+        },
+        "summary": {
+          "en": "3 answer engines only (no Claude/Gemini); Free/trial limited to 2 Google AI Mode questions/30d; ChatGPT checked monthly; API needs Business+.",
+          "zh": "回答追踪仅限三引擎（不含 Claude/Gemini）；免费与试用限每 30 天 2 个 Google AI Mode 问题；ChatGPT 仅月检；API 需 Business 及以上。"
+        },
+        "sourceUrls": [
+          "https://geordy.ai/pricing",
+          "https://geordy.ai/ai-answers"
+        ],
+        "verifiedAt": "2026-12-23"
+      },
+      {
+        "description": {
+          "en": "Per Geordy's methodology, AI Bot Analytics only logs requests to Geordy-hosted files, AI catalogs and MCP servers (not visits to your origin website), does not store IP addresses and identifies 27 crawlers strictly by User-Agent without verifying origin authenticity (request details kept 90 days, daily totals longer). Answer tracking counts only responses that link to your domain or subdomain and excludes unlinked brand mentions; per-site MCP servers require domain verification and currently must be added manually in an MCP client.",
+          "zh": "据官方方法论说明，AI 爬虫分析仅记录对 Geordy 托管文件、AI 目录与 MCP 服务的请求（不统计主站原始页面访问），不保存 IP 地址且仅凭 User-Agent 识别 27 种爬虫，无法核实请求真伪（明细保留 90 天，日汇总长期保留）。回答追踪仅统计附带本域名或子域名链接的引用，不计无链接品牌提及；站点专属只读 MCP 须完成域名验证，且目前需用户在 MCP 客户端手动添加地址。"
+        },
+        "summary": {
+          "en": "Logs only hosted files/MCP (no origin HTML visits or IP verification, 90-day detail); answers count links only; MCP requires manual setup.",
+          "zh": "爬虫日志仅限托管文件与 MCP（不含主站访问、不验 IP、明细保留 90 天）；回答仅计链接引用；MCP 需手动添加。"
+        },
+        "sourceUrls": [
+          "https://geordy.ai/methodology",
+          "https://geordy.ai/ai-agents",
+          "https://geordy.ai/bot-analytics"
+        ],
+        "verifiedAt": "2026-12-23"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Both Geordy and Dualmark serve clean AI-readable copies and llms.txt alongside existing web pages without redesigning human HTML. Choose Geordy for a hosted, no-code SaaS platform (tag snippet or WordPress plugin) with 8 synced formats, per-site MCP catalogs, a 27-crawler dashboard and scheduled Google AI Mode/Perplexity/ChatGPT citation checks (Free tier plus $49–$399/mo paid plans); choose Dualmark when an engineering team on Astro, Next.js, SvelteKit, Nuxt or edge runtimes wants free Apache-2.0 open-source HTTP content negotiation on its own origin with CI conformance verification.",
+          "zh": "Geordy 与 Dualmark 均可在不改版人类访客 HTML 页面的前提下，向 AI 提供纯净可读副本与 llms.txt。需要托管式低代码 SaaS 平台（贴标签或装 WordPress 插件即用）、8 种同步格式、站点专属只读 MCP 目录、27 种爬虫仪表盘以及定期 Google AI Mode/Perplexity/ChatGPT 链接引用追踪（含免费档及 49–399 美元/月付费方案）时可选 Geordy；由前端工程团队维护 Astro、Next.js、SvelteKit、Nuxt 或边缘计算站点，希望在自有域名采用 Apache-2.0 免费开源 HTTP 内容协商与 CI 合规校验时可选 Dualmark。"
+        },
+        "alternativeSlug": "dualmark",
+        "sourceUrls": [
+          "https://geordy.ai/pricing",
+          "https://geordy.ai/formats",
+          "https://geordy.ai/ai-answers",
+          "https://github.com/dodopayments/dualmark"
+        ],
+        "verifiedAt": "2026-12-23"
+      }
+    ],
+    "platforms": [
+      "Google AI Mode",
+      "Perplexity",
+      "ChatGPT"
+    ],
+    "pricing": "Freemium",
+    "sources": [
+      {
+        "label": {
+          "en": "Geordy official website",
+          "zh": "Geordy 官网"
+        },
+        "url": "https://geordy.ai/"
+      },
+      {
+        "label": {
+          "en": "Geordy pricing",
+          "zh": "Geordy 定价"
+        },
+        "url": "https://geordy.ai/pricing"
+      },
+      {
+        "label": {
+          "en": "Geordy AI-optimized file formats",
+          "zh": "Geordy AI 文件格式库"
+        },
+        "url": "https://geordy.ai/formats"
+      },
+      {
+        "label": {
+          "en": "Geordy AI Agent Access",
+          "zh": "Geordy AI 代理访问与目录"
+        },
+        "url": "https://geordy.ai/ai-agents"
+      },
+      {
+        "label": {
+          "en": "Geordy AI Bot Analytics",
+          "zh": "Geordy AI 爬虫分析"
+        },
+        "url": "https://geordy.ai/bot-analytics"
+      },
+      {
+        "label": {
+          "en": "Geordy AI Answer Tracking",
+          "zh": "Geordy AI 回答追踪"
+        },
+        "url": "https://geordy.ai/ai-answers"
+      },
+      {
+        "label": {
+          "en": "Geordy measurement methodology",
+          "zh": "Geordy 测量方法论"
+        },
+        "url": "https://geordy.ai/methodology"
+      },
+      {
+        "label": {
+          "en": "Geordy WordPress plugin",
+          "zh": "Geordy WordPress 插件"
+        },
+        "url": "https://geordy.ai/wordpress"
+      },
+      {
+        "label": {
+          "en": "Geordy MCP server",
+          "zh": "Geordy MCP 服务"
+        },
+        "url": "https://geordy.ai/mcp-server"
+      },
+      {
+        "label": {
+          "en": "Geordy terms of service",
+          "zh": "Geordy 服务条款"
+        },
+        "url": "https://geordy.ai/terms"
+      },
+      {
+        "label": {
+          "en": "Geordy privacy policy",
+          "zh": "Geordy 隐私政策"
+        },
+        "url": "https://geordy.ai/privacy"
+      },
+      {
+        "label": {
+          "en": "Dualmark GitHub repository comparison evidence",
+          "zh": "Dualmark GitHub 仓库比较依据"
+        },
+        "url": "https://github.com/dodopayments/dualmark"
+      }
+    ],
+    "verifiedAt": "2026-12-23",
+    "status": "published",
+    "featuredOrder": 312,
     "sponsored": false
   }
 ]
