@@ -58843,13 +58843,13 @@
     "features": {
       "en": [
         "Generates and hosts 8 synced AI-ready formats (page-level Markdown, JSON-LD, YAML and Open Graph JSON plus site-level llms.txt, RSS, Manifest and humans.txt), returning 410 Gone when pages are removed.",
-        "Publishes a per-site ai-catalog.json and read-only MCP server for verified domains, alongside a free keyless diagnostic MCP server at https://geordy.ai/mcp with 8 site-check tools.",
+        "Publishes a per-site ai-catalog.json and read-only MCP server for verified domains.",
         "Logs fetches of hosted AI files by 27 recognized AI and search crawlers (such as GPTBot, ClaudeBot and PerplexityBot) by bot, page, file format and HTTP status with 90-day request detail and CSV export.",
         "Tracks buyer questions for linked citations in Google AI Mode, Perplexity and ChatGPT by country and language, with any-platform link tags, a free WordPress plugin, custom subdomains (Pro+) and a files API (Business+)."
       ],
       "zh": [
         "自动生成并托管 8 种同步更新的 AI 可读格式（页面级 Markdown、JSON-LD、YAML、Open Graph JSON 及全站级 llms.txt、RSS、Manifest、humans.txt），下线页面返回 410 Gone 状态。",
-        "为完成域名验证的站点发布专属 ai-catalog.json 与只读 MCP 服务，同时提供免登录、免密钥的公共检测 MCP 服务（https://geordy.ai/mcp），内置 8 项站点检查工具。",
+        "为完成域名验证的站点发布专属 ai-catalog.json 与只读 MCP 服务。",
         "按爬虫名称、页面、文件格式与 HTTP 状态记录 27 种已识别 AI 与搜索爬虫（如 GPTBot、ClaudeBot、PerplexityBot）对托管文件的抓取日志，保留 90 天明细并支持 CSV 导出。",
         "按国家与语言定期检测 Google AI Mode、Perplexity 与 ChatGPT 回答中是否附带网站链接引用，支持任意建站平台标签接入、免费 WordPress 插件、自定义子域名（Pro 及以上）与文件 API（Business 及以上）。"
       ]
@@ -59038,13 +59038,6 @@
       },
       {
         "label": {
-          "en": "Geordy MCP server",
-          "zh": "Geordy MCP 服务"
-        },
-        "url": "https://geordy.ai/mcp-server"
-      },
-      {
-        "label": {
           "en": "Geordy terms of service",
           "zh": "Geordy 服务条款"
         },
@@ -59068,6 +59061,445 @@
     "verifiedAt": "2026-12-23",
     "status": "published",
     "featuredOrder": 312,
+    "sponsored": false
+  },
+  {
+    "slug": "agent-brennan-geo-lab",
+    "name": "Agent Brennan GEO Lab",
+    "category": "geo-audit",
+    "website": "https://agentbrennan.com/geo-evidence-lab/",
+    "logo": null,
+    "description": {
+      "en": "Free evidence-first GEO audit workspace and read-only ChatGPT/MCP toolset by UK agency LB Marketing, separating live web-search samples, API answers and optional Search Console metrics from unavailable checks.",
+      "zh": "由英国代理商 LB Marketing 推出的免费证据优先 GEO 审计工作台与只读 ChatGPT/MCP 工具集，将实时网页搜索样本、独立 API 回答及可选 Google Search Console 指标与未测项明确区分展示。"
+    },
+    "tags": {
+      "en": [
+        "AI readiness",
+        "MCP",
+        "Evidence audit"
+      ],
+      "zh": [
+        "AI 就绪度",
+        "MCP",
+        "证据审计"
+      ]
+    },
+    "features": {
+      "en": [
+        "Runs free website readiness audits and live public web-search sampling for buyer questions, marking unavailable or incomplete checks as unmeasured instead of zero.",
+        "Separates ordinary web-search source links from independently retrieved API answers (via Groq browser-search or Exa Answer where enabled) and lets users inspect cited URLs and domain gaps.",
+        "Supports optional signed-in private project history, matched baseline comparisons, JSON/HTML browser exports and opt-in approximately weekly checks subject to shared capacity.",
+        "Connects read-only Google Search Console overall and AI-feature performance inside the browser session, and provides a published ChatGPT app (v2.4.13, 19 read-only tools) plus a public remote MCP endpoint for Claude and VS Code/Copilot.",
+        "Publishes an optional WordPress plugin preview (Pro) for individually approved Yoast SEO title and meta description edits with local verification and rollback (new paid subscriptions currently closed)."
+      ],
+      "zh": [
+        "提供免费的网站 AI 就绪度审计与围绕真实买家问题的实时网页搜索采样，将无法完成或不完整的检查标注为未测量，而非计为零分。",
+        "将普通网页搜索来源链接与独立获取的 API 回答（启用时经 Groq 网页搜索或 Exa Answer 返回）分开展示，便于核查引用网址与域名缺口。",
+        "支持可选登录的私有项目历史、同题基线对比、浏览器端 JSON/HTML 导出，以及受共享容量限制、需主动开启的约每周一次复查。",
+        "可在浏览器会话内以只读方式接入 Google Search Console 官方整体与 AI 功能表现数据，并提供已上架的 ChatGPT 应用（v2.4.13，19 项只读工具）及面向 Claude 与 VS Code/Copilot 的公共远程 MCP 端点。",
+        "提供可选 WordPress 插件预览版（Pro），支持管理员逐条审核后修改 Yoast SEO 标题与描述并保留本地核验与回滚记录（目前暂未开放新付费订阅）。"
+      ]
+    },
+    "audience": {
+      "en": "Small business owners, UK marketers, SEO practitioners and consultants who want transparent, no-cost GEO audits and source evidence without synthetic rankings or unattended site edits.",
+      "zh": "希望在不依赖合成评分或无人值守改动网站的前提下，免费开展透明 GEO 审计并核查来源证据的中小企业主、英国营销团队、SEO 从业者与顾问。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Enter a public website URL and genuine buyer questions to inspect observed web-search sources, compare competing domains on matching queries, and separate measured evidence from unmeasured checks before prioritizing site fixes.",
+          "zh": "输入公开网址与真实买家问题，核查实时网页搜索返回来源、在相同问题下对比其他出现域名，并将已获证据与未测项区分开，再安排网站改进优先级。"
+        },
+        "summary": {
+          "en": "Audit public URLs and buyer questions with unmeasured checks labelled separately.",
+          "zh": "按真实买家问题审计公开网址并明确区分未测项。"
+        },
+        "sourceUrls": [
+          "https://agentbrennan.com/geo-evidence-lab/",
+          "https://agent-brennan-mcp.onrender.com/platform"
+        ],
+        "verifiedAt": "2026-12-25"
+      },
+      {
+        "description": {
+          "en": "Connect Agent Brennan GEO in ChatGPT (19 read-only tools) or via its public Streamable HTTP MCP endpoint in Claude or VS Code, and optionally connect read-only Google Search Console data in the browser to review baselines over time.",
+          "zh": "在 ChatGPT（19 项只读工具）中直接连接，或通过公共远程 MCP 端点接入 Claude 与 VS Code，也可在浏览器端按需授权只读 Google Search Console 数据，配合私有项目基线长期复查变化。"
+        },
+        "summary": {
+          "en": "Run read-only audits inside ChatGPT/MCP clients with optional GSC session data.",
+          "zh": "经 ChatGPT 或 MCP 开展只读审计并可选接入 GSC 会话数据。"
+        },
+        "sourceUrls": [
+          "https://agentbrennan.com/agent-brennan-geo-install/",
+          "https://agentbrennan.com/privacy/"
+        ],
+        "verifiedAt": "2026-12-25"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Free edition: free public GEO Lab workspace, free ChatGPT app directory listing (v2.4.13, 19 read-only tools), and free Streamable HTTP MCP endpoint with no LB Marketing installation fee (subject to shared research capacity and third-party client limits). Signed-in workspace users can save private projects and opt into approximately weekly checks without paid overage.",
+          "zh": "免费版：公开 GEO Lab 工作台、已上架的 ChatGPT 应用（v2.4.13，19 项只读工具）及公共 Streamable HTTP MCP 端点均不收取 LB Marketing 安装费（受共享研究容量与第三方客户端限额制约）。登录后可保存私有项目并自愿开启约每周一次复查，无自动超额扣费。"
+        },
+        "summary": {
+          "en": "Free workspace, ChatGPT app and MCP endpoint (shared free capacity, no overages).",
+          "zh": "免费工作台、ChatGPT 应用与 MCP 端点（共享容量，无超额扣费）。"
+        },
+        "sourceUrls": [
+          "https://agentbrennan.com/geo-evidence-lab/",
+          "https://agentbrennan.com/agent-brennan-geo-install/",
+          "https://agent-brennan-mcp.onrender.com/geo-terms"
+        ],
+        "verifiedAt": "2026-12-25"
+      },
+      {
+        "description": {
+          "en": "Optional Pro WordPress plugin: listed at £19.99 GBP/month (20 checks per billing month, resetting on paid renewal) with optional packs of 10 extra checks for £5.99 GBP (carrying forward on an active subscription); approved SEO repair previews do not consume AI checks. As of 2026-12-25, the official /pro page marks this as an installation preview and states that new subscriptions and paid checks are currently closed.",
+          "zh": "可选 Pro WordPress 插件：官网标注 19.99 英镑/月（每计费月 20 次检查，续费重置），在订会员可按需加购 10 次/5.99 英镑（当期有效订阅内结转）；已审核的 SEO 修复预览不消耗 AI 检查次数。截至 2026-12-25，官方 /pro 页面显示仍为安装预览阶段，暂未开放新订阅与付费检查。"
+        },
+        "summary": {
+          "en": "Pro plugin listed at £19.99 GBP/mo (20 checks; +10 for £5.99), currently closed to new sign-ups.",
+          "zh": "Pro 插件标价 19.99 英镑/月（20 次；加购 10 次 5.99 英镑），暂未开放新订阅。"
+        },
+        "sourceUrls": [
+          "https://agent-brennan-mcp.onrender.com/pro"
+        ],
+        "verifiedAt": "2026-12-25"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Live automatic checks rely on shared free-tier capacity across web search (Tavily or configured providers) and optional API answers (Groq browser-search and Exa Answer); per the official terms, these are not consumer ChatGPT, Google AI Overviews, Gemini, Claude or Copilot answers. Scheduled checks run approximately weekly subject to capacity, and unavailable checks remain unmeasured rather than scored zero.",
+          "zh": "实时自动检查依赖共享免费容量（网页搜索经 Tavily 或已配置服务，独立 API 回答在启用时经 Groq 网页搜索或 Exa Answer 返回）；官方条款明确声明此类结果不等同于消费端 ChatGPT、Google AI Overviews、Gemini、Claude 或 Copilot 回答。定时复查约每周一次且视容量而定，不可用检查保持未测量而非计为零分。"
+        },
+        "summary": {
+          "en": "Web/API samples only (not consumer AI answers); shared capacity; weekly checks best-effort.",
+          "zh": "仅测网页与 API 样本（非消费端 AI 回答）；共享容量，周更视可用性而定。"
+        },
+        "sourceUrls": [
+          "https://agent-brennan-mcp.onrender.com/geo-terms",
+          "https://agentbrennan.com/geo-evidence-lab/"
+        ],
+        "verifiedAt": "2026-12-25"
+      },
+      {
+        "description": {
+          "en": "Operated by UK agency LB Marketing without a published company registration number or governing-law clause on /geo-terms; the marketing page's Workspace terms link still points to an older copy on agent-brennan-geo-elite-free.onrender.com/geo-terms (mentioning only Tavily and no accounts), whereas the live platform links to agent-brennan-mcp.onrender.com/geo-terms. WordPress Pro edits require admin access, PHP 8+, HTTPS and Yoast SEO; Google Search Console tokens stay in browser memory only. Claude and VS Code/Copilot integrations are manual remote MCP setups with independent Claude answer testing and Copilot end-to-end testing still pending.",
+          "zh": "由英国代理商 LB Marketing 运营，条款页未披露公司注册号与适用管辖法域；营销落地页的 Workspace terms 链接仍指向旧域名 agent-brennan-geo-elite-free.onrender.com/geo-terms（仅提及 Tavily 且无账号），而实时工作台指向更新版 agent-brennan-mcp.onrender.com/geo-terms。WordPress Pro 修复需管理员权限、PHP 8+、HTTPS 与 Yoast SEO；Google Search Console 令牌仅保存在浏览器会话内存中。Claude 与 VS Code/Copilot 需手动配置远程 MCP，官方文档注明部分独立测试仍待完成。"
+        },
+        "summary": {
+          "en": "LB Marketing lacks company reg. no.; two /geo-terms URLs differ; manual Claude/VS Code MCP; Pro closed.",
+          "zh": "未披露公司注册号；两处条款链接版本不一致；Claude/VS Code 需手动配 MCP；Pro 暂未开放。"
+        },
+        "sourceUrls": [
+          "https://agent-brennan-mcp.onrender.com/geo-terms",
+          "https://agentbrennan.com/geo-evidence-lab/",
+          "https://agentbrennan.com/agent-brennan-geo-install/",
+          "https://agent-brennan-mcp.onrender.com/pro",
+          "https://agentbrennan.com/privacy/"
+        ],
+        "verifiedAt": "2026-12-25"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Both Agent Brennan GEO Lab and Lumina GEO Readiness offer free entry-level GEO auditing without mandatory paid subscriptions. Choose Agent Brennan GEO Lab for a read-only ChatGPT/MCP audit workflow, live buyer-question web/API evidence separation, optional saved project baselines and in-browser Google Search Console reporting (noting Pro WordPress edits are currently closed); choose Lumina GEO Readiness for immediate no-signup per-page diagnostics with 66 structured checks across seven GEO categories, 24-bot crawler checks, section-level citability heatmaps and 50-URL batch mode.",
+          "zh": "Agent Brennan GEO Lab 与 Lumina GEO Readiness 均提供无需强制付费的免费 GEO 审计入口。希望结合 ChatGPT/MCP 只读工作流、区分网页搜索与 API 回答证据、保存私有基线项目并在浏览器会话中查看 Google Search Console 官方报告时可选 Agent Brennan GEO Lab（Pro 插件修复暂未开放新订阅）；需要免注册即用的单页深度体检（每页 66 项检查、24 种爬虫权限检测、段落可引用度热力图与 50 网址批量分析）时可选 Lumina GEO Readiness。"
+        },
+        "alternativeSlug": "lumina-geo-readiness",
+        "sourceUrls": [
+          "https://agentbrennan.com/geo-evidence-lab/",
+          "https://agentbrennan.com/agent-brennan-geo-install/",
+          "https://lumina-seo.com/tools/geo-readiness/"
+        ],
+        "verifiedAt": "2026-12-25"
+      }
+    ],
+    "platforms": [],
+    "pricing": "Freemium",
+    "sources": [
+      {
+        "label": {
+          "en": "Agent Brennan GEO Lab official page",
+          "zh": "Agent Brennan GEO Lab 官网"
+        },
+        "url": "https://agentbrennan.com/geo-evidence-lab/"
+      },
+      {
+        "label": {
+          "en": "Agent Brennan GEO Lab web workspace",
+          "zh": "Agent Brennan GEO Lab 网页工作台"
+        },
+        "url": "https://agent-brennan-mcp.onrender.com/platform"
+      },
+      {
+        "label": {
+          "en": "Agent Brennan GEO install & MCP docs",
+          "zh": "Agent Brennan GEO 安装与 MCP 文档"
+        },
+        "url": "https://agentbrennan.com/agent-brennan-geo-install/"
+      },
+      {
+        "label": {
+          "en": "Agent Brennan GEO Pro preview page",
+          "zh": "Agent Brennan GEO Pro 预览页"
+        },
+        "url": "https://agent-brennan-mcp.onrender.com/pro"
+      },
+      {
+        "label": {
+          "en": "Agent Brennan GEO terms of use",
+          "zh": "Agent Brennan GEO 使用条款"
+        },
+        "url": "https://agent-brennan-mcp.onrender.com/geo-terms"
+      },
+      {
+        "label": {
+          "en": "LB Marketing privacy notice",
+          "zh": "LB Marketing 隐私声明"
+        },
+        "url": "https://agentbrennan.com/privacy/"
+      },
+      {
+        "label": {
+          "en": "Lumina GEO Readiness comparison evidence",
+          "zh": "Lumina GEO Readiness 比较依据"
+        },
+        "url": "https://lumina-seo.com/tools/geo-readiness/"
+      }
+    ],
+    "verifiedAt": "2026-12-25",
+    "status": "published",
+    "featuredOrder": 313,
+    "sponsored": false
+  },
+  {
+    "slug": "rankrush",
+    "name": "RankRush",
+    "category": "ai-visibility",
+    "website": "https://rankrush.ai/",
+    "logo": null,
+    "description": {
+      "en": "AI visibility and SEO agent platform by Rankrush Limited that tracks citations across ChatGPT, Gemini and Google AI Overviews (Perplexity and Claude as add-ons), runs ~50–60 site audit checks, drafts articles for WordPress or Shopify, and offers MCP, CLI and HTTP API access.",
+      "zh": "由 Rankrush Limited 运营的 AI 曝光与 SEO Agent 平台，追踪 ChatGPT、Gemini 与 Google AI Overviews 的品牌引用（Perplexity 与 Claude 为付费加购），执行约 50–60 项网站审计检查，起草可发布至 WordPress 或 Shopify 的文章，并提供 MCP、CLI 与 HTTP API 接入。"
+    },
+    "tags": {
+      "en": [
+        "Brand mentions",
+        "Content workflow",
+        "MCP"
+      ],
+      "zh": [
+        "品牌提及监测",
+        "内容工作流",
+        "MCP"
+      ]
+    },
+    "features": {
+      "en": [
+        "Monitors brand citations, mentions and competing domains across ChatGPT, Gemini and Google AI Overviews on base plans, with Perplexity and Claude offered as paid add-ons.",
+        "Runs site audits across around 50–60 schema, content and authority checkpoints and builds prioritized action plans tied to tracked buyer keywords.",
+        "Drafts blog posts, FAQ content and page updates engineered for AI citation and sends them to WordPress or Shopify for human approval before publishing.",
+        "Exposes around 50 tools over a local npx MCP server (@rankrush.ai/mcp), CLI (@rankrush.ai/cli) and HTTP API using a single rr_live_ API key that draws from the same monthly plan allowance.",
+        "Includes optional Google Search Console OAuth integration, a free llms.txt validator, and an optional Buzz module for drafting and scheduling community posts such as Reddit."
+      ],
+      "zh": [
+        "基础套餐监测品牌与竞品在 ChatGPT、Gemini 及 Google AI Overviews 中的提及与引用来源，Perplexity 与 Claude 作为付费加购项提供。",
+        "围绕约 50–60 项结构化数据、内容与权威性检查点执行网站审计，并结合追踪关键词生成优先行动清单。",
+        "起草面向 AI 引用的博客文章、常见问题与页面改写方案，支持推送至 WordPress 或 Shopify 并在发布前交由人工审核。",
+        "通过单一 rr_live_ API 密钥提供本地 npx MCP 服务（约 50 项工具）、命令行工具与 HTTP API，与网页端共享同一月度套餐额度。",
+        "支持可选的 Google Search Console 只读连接、免费 llms.txt 验证工具，以及用于起草和排期 Reddit 等社区发帖的可选 Buzz 模块。"
+      ]
+    },
+    "audience": {
+      "en": "Brands, ecommerce stores, marketers and SEO/GEO agencies on WordPress or Shopify that want AI visibility monitoring paired with audit checklists, content drafting and MCP/CLI automation.",
+      "zh": "希望将 AI 曝光监测与网站审计清单、内容起草发布以及 MCP/CLI 自动化整合在同一平台的 WordPress/Shopify 品牌、电商团队与 SEO/GEO 代理商。"
+    },
+    "useCases": [
+      {
+        "description": {
+          "en": "Track keyword-level brand mentions, URL citations and competitors across ChatGPT, Gemini and Google AI Overviews (plus optional Perplexity/Claude add-ons), then review prioritized site audit findings and draft page or blog updates for WordPress or Shopify.",
+          "zh": "按关键词追踪品牌与竞品在 ChatGPT、Gemini 和 Google AI Overviews（及可选 Perplexity/Claude 加购）中的提及与链接引用，结合网站审计结果起草页面与博客更新并送往 WordPress 或 Shopify 审核发布。"
+        },
+        "summary": {
+          "en": "Monitor 3 base engines (+2 add-ons), audit sites and draft CMS updates.",
+          "zh": "监测三基础引擎（可选加购两引擎），审计站点并起草 CMS 内容。"
+        },
+        "sourceUrls": [
+          "https://rankrush.ai/",
+          "https://rankrush.ai/pricing/"
+        ],
+        "verifiedAt": "2026-12-25"
+      },
+      {
+        "description": {
+          "en": "Connect RankRush to Claude Code, Claude Desktop or Cursor via its local npx MCP server (or script via CLI/HTTP API) to query visibility changes, audit failures and action plans across client profiles from one assistant workflow.",
+          "zh": "通过本地 npx MCP 服务（或 CLI/HTTP API）将 RankRush 接入 Claude Code、Claude Desktop 或 Cursor，在同一助手工作流中跨客户查询曝光变化、审计问题与行动计划。"
+        },
+        "summary": {
+          "en": "Query multi-client scans, audits and actions via MCP, CLI or HTTP API.",
+          "zh": "通过 MCP、CLI 或 HTTP API 查询多客户监测、审计与行动计划。"
+        },
+        "sourceUrls": [
+          "https://rankrush.ai/mcp/",
+          "https://rankrush.ai/docs/getting-started/cli-api-mcp/"
+        ],
+        "verifiedAt": "2026-12-25"
+      }
+    ],
+    "pricingDetails": [
+      {
+        "description": {
+          "en": "Monthly EUR self-serve plans (Stripe billing, no lock-in, non-refundable except where required by law; currency confirmed via JSON-LD offers): Starter €59/mo (1 website, 50 keywords, 4 AI visibility scans/mo, 20 web audits/mo, 30 articles/mo, 0 lead reports/mo); Pro €139/mo (3 websites, 150 keywords, 12 scans, 90 audits, 90 articles, 100 lead reports); Growth €399/mo (10 websites, 500 keywords, 40 scans, 400 audits, 450 articles, 500 lead reports); Agency €1,159/mo (30 websites, 1,500 keywords, 120 scans, 1,500 audits, 900 articles, 1,000 lead reports); Enterprise €1,899/mo (50 websites, 2,500 keywords, 200 scans, 2,500 audits, 1,500 articles, 2,000 lead reports, API access, dedicated support and SSO).",
+          "zh": "自助月付欧元套餐（经 Stripe 扣费、无长期绑定、除法律要求外不退款，币种由官方 JSON-LD 确认为 EUR）：Starter 59 欧元/月（1 站、50 词、4 次 AI 曝光扫描/月、20 次审计/月、30 篇文章/月、0 份线索报告）；Pro 139 欧元/月（3 站、150 词、12 次扫描、90 次审计、90 篇文章、100 份线索报告）；Growth 399 欧元/月（10 站、500 词、40 次扫描、400 次审计、450 篇文章、500 份线索报告）；Agency 1,159 欧元/月（30 站、1,500 词、120 次扫描、1,500 次审计、900 篇文章、1,000 份线索报告）；Enterprise 1,899 欧元/月（50 站、2,500 词、200 次扫描、2,500 次审计、1,500 篇文章、2,000 份线索报告、API、专属支持与 SSO）。"
+        },
+        "summary": {
+          "en": "Paid EUR/mo: Starter €59, Pro €139, Growth €399, Agency €1,159, Enterprise €1,899.",
+          "zh": "月付欧元：Starter €59、Pro €139、Growth €399、Agency €1,159、Enterprise €1,899。"
+        },
+        "sourceUrls": [
+          "https://rankrush.ai/pricing/",
+          "https://rankrush.ai/terms-and-conditions/"
+        ],
+        "verifiedAt": "2026-12-25"
+      },
+      {
+        "description": {
+          "en": "Every self-serve plan includes a 3-day free trial (card required at checkout; not charged if cancelled before trial ends; one trial per customer). Perplexity and Claude are listed as add-ons at €45/month (the pricing page does not state whether €45/mo covers each engine separately or both together, or whether VAT is included). Done-for-you GEO services start from €1,500/month.",
+          "zh": "各自助套餐均含 3 天免费试用（结账须绑卡，到期前取消不扣费，每客户限一次）。Perplexity 与 Claude 标注为付费加购 45 欧元/月（定价页未明示该价格为单引擎还是双引擎合计，也未注明是否含增值税）。代运营 GEO 服务起价 1,500 欧元/月。"
+        },
+        "summary": {
+          "en": "3-day card-required trial; Perplexity/Claude add-on €45/mo (unit/VAT unstated); managed from €1,500/mo.",
+          "zh": "3 天绑卡试用；Perplexity/Claude 加购 €45/月（计费粒度与税费未明）；代运营 €1,500/月起。"
+        },
+        "sourceUrls": [
+          "https://rankrush.ai/pricing/",
+          "https://rankrush.ai/geo-services/"
+        ],
+        "verifiedAt": "2026-12-25"
+      }
+    ],
+    "limitations": [
+      {
+        "description": {
+          "en": "Base tiers cover only ChatGPT, Gemini and Google AI Overviews; Perplexity and Claude require the paid €45/mo add-on (per-engine vs combined pricing and VAT treatment are not clarified on the pricing page). Every action executed via MCP, CLI or API consumes the same monthly plan allowance as the web app, and Node.js 18+ is required to run the local npx MCP server.",
+          "zh": "基础档位仅涵盖 ChatGPT、Gemini 与 Google AI Overviews，Perplexity 与 Claude 需额外购买 45 欧元/月加购项（定价页未说明是单引擎还是合并计价及是否含税）。通过 MCP、CLI 或 API 执行的操作与网页端共用同一月度额度，运行本地 npx MCP 服务需 Node.js 18 及以上环境。"
+        },
+        "summary": {
+          "en": "Perplexity/Claude cost extra (unit/VAT unstated); MCP/CLI shares plan quota; Node.js 18+ needed.",
+          "zh": "Perplexity/Claude 需加购（粒度/税费未明）；MCP/CLI 共用额度；需 Node.js 18+。"
+        },
+        "sourceUrls": [
+          "https://rankrush.ai/pricing/",
+          "https://rankrush.ai/docs/getting-started/cli-api-mcp/"
+        ],
+        "verifiedAt": "2026-12-25"
+      },
+      {
+        "description": {
+          "en": "Minor documentation discrepancies observed on 2026-12-25: the site footer displays copyright RankRush Inc., while Terms & Conditions and Privacy Policy identify the operating entity and data controller as Rankrush Limited (UK Companies House no. 11997028, London, England and Wales law); Terms section 3 lists Starter, Growth, Agency and Enterprise and omits the Pro (€139/mo) tier shown on /pricing/. Note that automated Buzz community drafts remain the user's responsibility to comply with platform rules and advertising disclosures.",
+          "zh": "截至 2026-12-25 观察到两处轻量文档差异：页脚版权标注 RankRush Inc.，而服务条款与隐私政策载明的运营主体及数据控制者为英国公司 Rankrush Limited（公司注册号 11997028，适用英格兰与威尔士法律）；条款第 3 节仅列 Starter、Growth、Agency 与 Enterprise，未同步列出定价页中的 Pro（139 欧元/月）档位。此外，使用可选 Buzz 模块向 Reddit 等社区发布内容时，用户须自行遵守平台规则与广告披露义务。"
+        },
+        "summary": {
+          "en": "Footer says Inc. vs UK Ltd in legal docs; Terms omit Pro tier; Buzz posting compliance is user-owned.",
+          "zh": "页脚与法务主体名略有差异；条款漏列 Pro 档；Buzz 社区发帖合规由用户自负。"
+        },
+        "sourceUrls": [
+          "https://rankrush.ai/terms-and-conditions/",
+          "https://rankrush.ai/privacy-policy/",
+          "https://rankrush.ai/pricing/"
+        ],
+        "verifiedAt": "2026-12-25"
+      }
+    ],
+    "selectionNotes": [
+      {
+        "description": {
+          "en": "Both RankRush and Peec AI are paid SaaS platforms for tracking brand visibility and citations across AI answers without a free tier. Choose RankRush if you want monitoring (3 base engines in EUR plans from €59/mo, Perplexity/Claude add-ons) combined in one workflow with ~50–60 site audit checks, WordPress/Shopify article drafting and a local MCP/CLI/API (3-day card-required trial); choose Peec AI for dedicated monitoring and recurring brand mention/sentiment reporting across 9 AI platforms (USD plans from $95/mo Starter for 50 prompts to $495/mo Advanced).",
+          "zh": "RankRush 与 Peec AI 均为无永久免费档的付费 AI 曝光监测 SaaS。希望将监测（基础三引擎欧元套餐 59 欧元/月起，Perplexity/Claude 需加购）与约 50–60 项网站审计、WordPress/Shopify 文章起草及本地 MCP/CLI/API 整合在同一工作流中（含 3 天绑卡试用）时可选 RankRush；侧重覆盖 9 大 AI 平台的专注监测与周期性品牌提及/情绪报表（美元套餐 Starter 95 美元/月含 50 词至 Advanced 495 美元/月）时可选 Peec AI。"
+        },
+        "alternativeSlug": "peec-ai",
+        "sourceUrls": [
+          "https://rankrush.ai/pricing/",
+          "https://rankrush.ai/docs/getting-started/cli-api-mcp/",
+          "https://peec.ai/pricing"
+        ],
+        "verifiedAt": "2026-12-25"
+      }
+    ],
+    "platforms": [
+      "ChatGPT",
+      "Gemini",
+      "Google AI Overviews",
+      "Perplexity",
+      "Claude"
+    ],
+    "pricing": "Paid",
+    "sources": [
+      {
+        "label": {
+          "en": "RankRush official website",
+          "zh": "RankRush 官网"
+        },
+        "url": "https://rankrush.ai/"
+      },
+      {
+        "label": {
+          "en": "RankRush pricing",
+          "zh": "RankRush 定价"
+        },
+        "url": "https://rankrush.ai/pricing/"
+      },
+      {
+        "label": {
+          "en": "RankRush MCP server",
+          "zh": "RankRush MCP 服务"
+        },
+        "url": "https://rankrush.ai/mcp/"
+      },
+      {
+        "label": {
+          "en": "RankRush CLI, API & MCP docs",
+          "zh": "RankRush CLI、API 与 MCP 文档"
+        },
+        "url": "https://rankrush.ai/docs/getting-started/cli-api-mcp/"
+      },
+      {
+        "label": {
+          "en": "RankRush done-for-you GEO services",
+          "zh": "RankRush 代运营 GEO 服务"
+        },
+        "url": "https://rankrush.ai/geo-services/"
+      },
+      {
+        "label": {
+          "en": "RankRush terms and conditions",
+          "zh": "RankRush 服务条款"
+        },
+        "url": "https://rankrush.ai/terms-and-conditions/"
+      },
+      {
+        "label": {
+          "en": "RankRush privacy policy",
+          "zh": "RankRush 隐私政策"
+        },
+        "url": "https://rankrush.ai/privacy-policy/"
+      },
+      {
+        "label": {
+          "en": "Peec AI pricing comparison evidence",
+          "zh": "Peec AI 定价比较依据"
+        },
+        "url": "https://peec.ai/pricing"
+      }
+    ],
+    "verifiedAt": "2026-12-25",
+    "status": "published",
+    "featuredOrder": 314,
     "sponsored": false
   }
 ]
