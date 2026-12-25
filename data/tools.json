@@ -59369,51 +59369,50 @@
       },
       {
         "description": {
-          "en": "Every self-serve plan includes a 3-day free trial (card required at checkout; not charged if cancelled before trial ends; one trial per customer). Perplexity and Claude are listed as add-ons at €45/month (the pricing page does not state whether €45/mo covers each engine separately or both together, or whether VAT is included). Done-for-you GEO services start from €1,500/month.",
-          "zh": "各自助套餐均含 3 天免费试用（结账须绑卡，到期前取消不扣费，每客户限一次）。Perplexity 与 Claude 标注为付费加购 45 欧元/月（定价页未明示该价格为单引擎还是双引擎合计，也未注明是否含增值税）。代运营 GEO 服务起价 1,500 欧元/月。"
+          "en": "Every self-serve plan includes a 3-day free trial (card required at checkout; not charged if cancelled before trial ends; one trial per customer). Perplexity and Claude are optional add-ons at €45/month each, priced per engine, per website. Prices are in euros, and nothing is added at checkout (no separate VAT line is displayed). Done-for-you GEO services start from €1,500/month.",
+          "zh": "各自助套餐均含 3 天免费试用（结账须绑卡，到期前取消不扣费，每客户限一次）。Perplexity 与 Claude 为可选付费加购，各 45 欧元/月（按引擎、按网站计费）。定价页说明价格以欧元计价且结账时不再额外加价（未单独列出增值税明细）。代运营 GEO 服务起价 1,500 欧元/月。"
         },
         "summary": {
-          "en": "3-day card-required trial; Perplexity/Claude add-on €45/mo (unit/VAT unstated); managed from €1,500/mo.",
-          "zh": "3 天绑卡试用；Perplexity/Claude 加购 €45/月（计费粒度与税费未明）；代运营 €1,500/月起。"
+          "en": "3-day card-required trial; Perplexity/Claude add-ons €45/mo per engine, per website; nothing added at checkout; managed from €1,500/mo.",
+          "zh": "3 天绑卡试用；Perplexity/Claude 加购各 €45/月（按引擎、按网站）；结账不再加价；代运营 €1,500/月起。"
         },
         "sourceUrls": [
           "https://rankrush.ai/pricing/",
           "https://rankrush.ai/geo-services/"
         ],
-        "verifiedAt": "2026-12-25"
+        "verifiedAt": "2026-12-26"
       }
     ],
     "limitations": [
       {
         "description": {
-          "en": "Base tiers cover only ChatGPT, Gemini and Google AI Overviews; Perplexity and Claude require the paid €45/mo add-on (per-engine vs combined pricing and VAT treatment are not clarified on the pricing page). Every action executed via MCP, CLI or API consumes the same monthly plan allowance as the web app, and Node.js 18+ is required to run the local npx MCP server.",
-          "zh": "基础档位仅涵盖 ChatGPT、Gemini 与 Google AI Overviews，Perplexity 与 Claude 需额外购买 45 欧元/月加购项（定价页未说明是单引擎还是合并计价及是否含税）。通过 MCP、CLI 或 API 执行的操作与网页端共用同一月度额度，运行本地 npx MCP 服务需 Node.js 18 及以上环境。"
+          "en": "Base tiers cover only ChatGPT, Gemini and Google AI Overviews; Perplexity and Claude require paid add-ons at €45/month each (priced per engine, per website; prices are in euros with nothing added at checkout). Every action executed via MCP, CLI or API consumes the same monthly plan allowance as the web app, and Node.js 18+ is required to run the local npx MCP server.",
+          "zh": "基础档位仅涵盖 ChatGPT、Gemini 与 Google AI Overviews，Perplexity 与 Claude 需额外购买付费加购项（各 45 欧元/月，按引擎、按网站计费；欧元计价，结账不再额外加价）。通过 MCP、CLI 或 API 执行的操作与网页端共用同一月度额度，运行本地 npx MCP 服务需 Node.js 18 及以上环境。"
         },
         "summary": {
-          "en": "Perplexity/Claude cost extra (unit/VAT unstated); MCP/CLI shares plan quota; Node.js 18+ needed.",
-          "zh": "Perplexity/Claude 需加购（粒度/税费未明）；MCP/CLI 共用额度；需 Node.js 18+。"
+          "en": "Perplexity/Claude add-ons €45/mo per engine, per website; MCP/CLI shares plan quota; Node.js 18+ needed.",
+          "zh": "Perplexity/Claude 加购各 €45/月（按引擎、按网站）；MCP/CLI 共用额度；需 Node.js 18+。"
         },
         "sourceUrls": [
           "https://rankrush.ai/pricing/",
           "https://rankrush.ai/docs/getting-started/cli-api-mcp/"
         ],
-        "verifiedAt": "2026-12-25"
+        "verifiedAt": "2026-12-26"
       },
       {
         "description": {
-          "en": "Minor documentation discrepancies observed on 2026-12-25: the site footer displays copyright RankRush Inc., while Terms & Conditions and Privacy Policy identify the operating entity and data controller as Rankrush Limited (UK Companies House no. 11997028, London, England and Wales law); Terms section 3 lists Starter, Growth, Agency and Enterprise and omits the Pro (€139/mo) tier shown on /pricing/. Note that automated Buzz community drafts remain the user's responsibility to comply with platform rules and advertising disclosures.",
-          "zh": "截至 2026-12-25 观察到两处轻量文档差异：页脚版权标注 RankRush Inc.，而服务条款与隐私政策载明的运营主体及数据控制者为英国公司 Rankrush Limited（公司注册号 11997028，适用英格兰与威尔士法律）；条款第 3 节仅列 Starter、Growth、Agency 与 Enterprise，未同步列出定价页中的 Pro（139 欧元/月）档位。此外，使用可选 Buzz 模块向 Reddit 等社区发布内容时，用户须自行遵守平台规则与广告披露义务。"
+          "en": "When using the optional Buzz module to post to communities such as Reddit, users remain responsible for complying with platform rules and advertising disclosures. The pricing page states prices are in euros with nothing added at checkout, without displaying a separate VAT breakdown.",
+          "zh": "使用可选 Buzz 模块向 Reddit 等社区发布内容时，用户须自行遵守平台规则与广告披露义务。定价页说明价格以欧元计价且结账时不再额外加价，但未单独列出增值税明细。"
         },
         "summary": {
-          "en": "Footer says Inc. vs UK Ltd in legal docs; Terms omit Pro tier; Buzz posting compliance is user-owned.",
-          "zh": "页脚与法务主体名略有差异；条款漏列 Pro 档；Buzz 社区发帖合规由用户自负。"
+          "en": "Buzz posting compliance is user-owned; pricing states nothing added at checkout without a separate VAT line.",
+          "zh": "Buzz 社区发帖合规由用户自负；结账不再加价但未单独标注增值税明细。"
         },
         "sourceUrls": [
           "https://rankrush.ai/terms-and-conditions/",
-          "https://rankrush.ai/privacy-policy/",
           "https://rankrush.ai/pricing/"
         ],
-        "verifiedAt": "2026-12-25"
+        "verifiedAt": "2026-12-26"
       }
     ],
     "selectionNotes": [
